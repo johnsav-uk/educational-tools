@@ -10,6 +10,9 @@
 export const SYNC = {
   supabaseUrl: 'https://fqvuwhzrdbtpqbwvlfir.supabase.co',
   supabaseAnonKey: 'sb_publishable_Tfxoch4SI_IZCaU7RCeCNQ_mFQxJiHc',
+  // true once the Azure (Microsoft) provider is switched on in Supabase Auth.
+  // Until then staff sign in with the email and password set up for them.
+  microsoftSignIn: false,
 };
 
 export const SCHOOL = {
