@@ -6,6 +6,8 @@ import { CARDS } from './cards.js';
 import * as store from './store.js';
 import { EQUATIONS, forTier, subjectOf, makeQuestion, check, working, fmt } from './equations.js';
 import { INTERNAL } from './links.js';
+import { LABS } from './labs.js';
+import { renderLabList, renderLab as runLab } from './lab.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const SUBJECT = { biology: 'Biology', chemistry: 'Chemistry', physics: 'Physics' };
@@ -18,6 +20,10 @@ for (const e of EQUATIONS) {
 
 INTERNAL.any.push({ title: 'Flashcards', url: '#/flashcards', note: 'Key words for the topics you have reached, with the ones you miss coming back sooner.' });
 
+for (const l of LABS) {
+  (INTERNAL.byPractical[l.id] ??= []).push({ title: 'Virtual practical', url: `#/lab/${l.id}`, note: 'Order the method, take readings, plot the graph and answer exam-style questions.' });
+}
+
 let ctx; // { main, D, profile }
 export function setContext(c) { ctx = c; }
 
@@ -29,8 +35,16 @@ export function renderPractise() {
   <div class="hub">
     <a class="card hub-card" href="#/equations"><h2>Equation trainer</h2><p>Recall every equation you need, then use it: rearranging, unit conversions and worked answers.</p></a>
     <a class="card hub-card" href="#/flashcards"><h2>Flashcards</h2><p>Key words and definitions. Cards you get wrong, or topics you dropped marks on, come back sooner.</p></a>
+    <a class="card hub-card" href="#/lab"><h2>Virtual practicals</h2><p>Run the required practicals on screen: method, readings, anomalies, graphs and exam-style questions.</p></a>
     ${extra.map((x) => `<a class="card hub-card" href="${x.url}"><h2>${esc(x.title)}</h2><p>${esc(x.note)}</p></a>`).join('')}
   </div>`;
+}
+
+// ---------- virtual practicals ----------
+export function renderLab(arg) {
+  const lab = LABS.find((l) => l.id === arg);
+  const tier = ctx.profile?.tier || 'F';
+  return lab ? runLab(ctx.main, lab, tier) : renderLabList(ctx.main, LABS, tier);
 }
 
 // ---------- equation trainer ----------
