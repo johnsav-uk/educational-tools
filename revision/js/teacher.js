@@ -1,0 +1,351 @@
+// Teacher dashboard. Zero admin: it reads what students already send (or files
+// they hand in) and turns it into Red/Amber/Green lists, weak topics and a
+// fast way to type in paper slips. Student names are only ever shown from a
+// names file opened on this computer; they are never uploaded.
+
+import { loadData, esc, fmtDate, todayIso } from './core.js';
+import * as D from './dash-data.js';
+import { SCHOOL } from '../config.js';
+
+// Approved thresholds (Phase 1): completion G>=80 A>=50; accuracy G>=70 A>=50.
+export const RAG = { completion: [80, 50], accuracy: [70, 50] };
+const ragOf = (v, [g, a]) => (v == null ? 'none' : v >= g ? 'g' : v >= a ? 'a' : 'r');
+const RAG_WORD = { g: 'Green', a: 'Amber', r: 'Red', none: 'No data' };
+const worst = (...xs) => (xs.includes('r') ? 'r' : xs.includes('a') ? 'a' : xs.every((x) => x === 'none') ? 'none' : xs.includes('none') ? (xs.includes('g') ? 'g' : 'none') : 'g');
+const pct = (n, d) => (d ? Math.round((100 * n) / d) : null);
+
+const $ = (s, el = document) => el.querySelector(s);
+const ui = { tab: 'class', cls: 'all', tier: 'all', rag: 'all', sort: 'rag', student: null, asOf: null, slipDay: null, slipCls: null };
+let ctx; let data = D.emptyData(); const names = new Map(); let source = 'none'; let session = null; const localSlips = []; let importMsgs = '';
+
+const nameOf = (code) => names.get(code) || '';
+const label = (code) => (names.has(code) ? `${esc(names.get(code))} <span class="code">${code}</span>` : `<span class="code">${code}</span>`);
+
+// ---------- analysis ----------
+function buildCtx(base) {
+  const dateOf = (n) => base.map.days[n - 1].date;
+  const countable = base.map.days.filter((d) => d.countsForCompletion);
+  const dueDays = (asOf) => countable.filter((d) => d.date <= asOf).map((d) => d.dayNumber);
+  return { ...base, dateOf, dueDays, countable };
+}
+
+function analyse() {
+  const due = ctx.dueDays(ui.asOf); const dueSet = new Set(due);
+  const recent = due.slice(-8); // about two weeks of sessions
+  const byStu = new Map();
+  for (const s of data.students.values()) byStu.set(s.code, { ...s, comps: [], atts: [] });
+  for (const c of data.completions) {
+    if (!byStu.has(c.studentId)) byStu.set(c.studentId, { code: c.studentId, classId: '?', tier: 'H', comps: [], atts: [] });
+    if (ctx.dateOf(c.dayNumber) <= ui.asOf) byStu.get(c.studentId).comps.push(c);
+  }
+  for (const a of data.attempts) byStu.get(a.studentId)?.atts.push(a);
+  const rows = [];
+  for (const s of byStu.values()) {
+    const done = s.comps.filter((c) => dueSet.has(c.dayNumber));
+    const doneSet = new Set(done.map((c) => c.dayNumber));
+    const score = s.comps.reduce((t, c) => t + Number(c.totalScore), 0);
+    const max = s.comps.reduce((t, c) => t + Number(c.maxScore), 0);
+    const comp = due.length ? pct(done.length, due.length) : null;
+    const acc = max ? pct(score, max) : null;
+    const recentComp = recent.length ? pct(recent.filter((n) => doneSet.has(n)).length, recent.length) : null;
+    const confs = s.comps.flatMap((c) => (c.mode === 'web' ? (c.confidence || []).map((x) => x.rating) : c.overallConfidence ? [c.overallConfidence] : []));
+    const conf = confs.length ? confs.reduce((a, b) => a + b, 0) / confs.length : null;
+    const last = s.comps.map((c) => c.recordedAt).sort().pop() || null;
+    const rc = ragOf(comp, RAG.completion); const ra = done.length ? ragOf(acc, RAG.accuracy) : 'none';
+    const flags = [];
+    if (due.length >= 4 && !s.comps.length) flags.push('Not started');
+    else if (comp != null && recentComp != null && comp - recentComp >= 30) flags.push('Dropping off');
+    if (done.length >= 4 && conf != null && conf >= 2.5 && acc != null && acc < 50) flags.push('Overconfident');
+    if (done.length >= 4 && conf != null && conf < 1.6 && acc != null && acc >= 70) flags.push('Underconfident');
+    rows.push({ ...s, due: due.length, done: done.length, doneSet, comp, acc, recentComp, conf, last, rc, ra, overall: worst(rc, ra), flags,
+      paper: done.filter((c) => c.mode === 'paper').length });
+  }
+  return { due, rows };
+}
+
+function unitStats(rows) {
+  const u = {};
+  const add = (id, s, m, paper) => { if (!id) return; u[id] ??= { score: 0, max: 0, paperMax: 0 }; u[id].score += s; u[id].max += m; if (paper) u[id].paperMax += m; };
+  for (const r of rows) {
+    const webDays = new Set();
+    r.atts.forEach((a) => { if (ctx.dateOf(a.dayNumber) <= ui.asOf) { add(a.unitId, Number(a.score), Number(a.maxScore)); webDays.add(a.dayNumber); } });
+    // Paper slips only give a day total: credit it to that day's focus units.
+    r.comps.filter((c) => c.mode === 'paper' && !webDays.has(c.dayNumber)).forEach((c) => {
+      const fu = ctx.map.days[c.dayNumber - 1].focusUnits;
+      fu.forEach((id) => add(id, c.totalScore / fu.length, c.maxScore / fu.length, true));
+    });
+  }
+  return Object.entries(u).map(([id, v]) => ({ id, unit: ctx.units[id], acc: pct(v.score, v.max), max: v.max, paperShare: v.max ? v.paperMax / v.max : 0 }))
+    .filter((x) => x.unit);
+}
+
+function nextVisit(unitId) {
+  const d = ctx.map.days.find((x) => x.date > ui.asOf && (x.focusUnits.includes(unitId) || (x.reviews || []).some((r) => r.unitId === unitId)));
+  return d ? `Day ${d.dayNumber} (${fmtDate(d.date)})` : 'not scheduled again';
+}
+
+// ---------- rendering ----------
+const filtered = (rows) => rows.filter((r) => (ui.cls === 'all' || r.classId === ui.cls) && (ui.tier === 'all' || r.tier === ui.tier) && (ui.rag === 'all' || r.overall === ui.rag || (ui.rag === 'flag' && r.flags.length)));
+const ORDER = { r: 0, a: 1, none: 2, g: 3 };
+const SORTS = {
+  rag: (a, b) => ORDER[a.overall] - ORDER[b.overall] || (a.comp ?? -1) - (b.comp ?? -1),
+  name: (a, b) => (nameOf(a.code) || a.code).localeCompare(nameOf(b.code) || b.code),
+  comp: (a, b) => (a.comp ?? -1) - (b.comp ?? -1),
+  acc: (a, b) => (a.acc ?? -1) - (b.acc ?? -1),
+};
+const chip = (rag, text) => `<span class="rag rag-${rag}"><span class="dot" aria-hidden="true"></span>${text ?? RAG_WORD[rag]}</span>`;
+const num = (v, rag) => (v == null ? '<span class="muted">—</span>' : chip(rag, v + '%'));
+
+function render() {
+  if (!ctx) return;
+  const main = $('#main');
+  if (source === 'none') { main.innerHTML = startView(); if (importMsgs) $('#file-msg').innerHTML = importMsgs; importMsgs = ''; bindStart(); return; }
+  const a = analyse();
+  const classes = [...new Set(a.rows.map((r) => r.classId))].sort();
+  $('#tabs').hidden = false;
+  document.querySelectorAll('#tabs button').forEach((b) => b.setAttribute('aria-current', b.dataset.tab === ui.tab ? 'page' : 'false'));
+  const bar = `<div class="filters">
+    <label>Class <select id="f-cls"><option value="all">All classes</option>${classes.map((c) => `<option ${c === ui.cls ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
+    <label>Tier <select id="f-tier">${[['all', 'Both'], ['F', 'Foundation'], ['H', 'Higher']].map(([v, t]) => `<option value="${v}" ${v === ui.tier ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
+    <label>Up to <input type="date" id="f-asof" value="${ui.asOf}" min="${ctx.map.calendar.day1}" max="${ctx.map.days[99].date}"></label>
+    <span class="src">${sourceText()}</span></div>`;
+  const body = { class: classView, topics: topicsView, student: studentView, slips: slipsView, data: dataView }[ui.tab](a, classes);
+  main.innerHTML = (importMsgs ? `<ul class="file-msg card" role="status">${importMsgs}</ul>` : '') + bar + body;
+  importMsgs = '';
+  bindCommon(); bindTab(a, classes);
+}
+
+function sourceText() {
+  return { cloud: 'Live data', files: 'Data from files', demo: 'Demo data (made up)' }[source] + (names.size ? ` · names on` : '');
+}
+
+function startView() {
+  return `<section class="card"><h1>Teacher dashboard</h1>
+  <p>See who is keeping up, who is slipping and which topics need reteaching. Students are shown by their code. Names only appear if you open your names file on this computer, and they are never uploaded.</p>
+  ${D.cloudConfigured() ? `<h2>Sign in</h2>
+    <p><a class="btn primary" href="${D.microsoftSignInUrl()}">Sign in with Microsoft</a></p>
+    <details><summary>Sign in with email and password instead</summary>
+    <form id="pw" class="stack"><label>Email <input name="email" type="email" autocomplete="username" required></label>
+    <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn" type="submit">Sign in</button><p id="pw-msg" class="status" role="status"></p></form></details>`
+    : `<p class="note">Live data is not switched on yet (no Supabase project in <code>config.js</code>). You can still use files that students hand in, or try the demo.</p>`}
+  <h2>Or use files</h2>
+  <p>Drop in student export files, a paper-slip spreadsheet saved as CSV, or your class list.</p>
+  ${dropZone()}
+  <h2>Just looking?</h2>
+  <p><button class="btn" id="demo" type="button">Try it with demo data</button></p></section>`;
+}
+const dropZone = () => `<label class="drop" id="drop"><input type="file" id="files" multiple accept=".json,.csv,.txt"><span>Choose files, or drag them here</span></label><ul id="file-msg" class="file-msg" aria-live="polite"></ul>`;
+
+function bindStart() {
+  $('#demo')?.addEventListener('click', () => {
+    source = 'demo'; ui.asOf = '2027-02-12'; data = D.demoData(ctx, ui.asOf); render();
+  });
+  $('#pw')?.addEventListener('submit', async (e) => {
+    e.preventDefault(); const f = e.target;
+    try { session = await D.passwordSignIn(f.email.value, f.password.value); await loadCloud(); } catch (err) { $('#pw-msg').textContent = err.message; $('#pw-msg').className = 'status error'; }
+  });
+  bindFiles();
+}
+
+function bindFiles() {
+  const input = $('#files'); if (!input) return;
+  const handle = async (files) => {
+    const msgs = [];
+    for (const f of files) {
+      try { const r = D.importFile(f.name, await f.text(), data, names, ctx); msgs.push(`<li class="ok">${esc(f.name)}: ${r.kind}, ${r.count} rows</li>`); } catch (e) { msgs.push(`<li class="error">${esc(e.message)}</li>`); }
+    }
+    if (source === 'none' && (data.completions.length || data.students.size)) source = 'files';
+    importMsgs = msgs.join('');
+    render();
+  };
+  input.addEventListener('change', () => handle([...input.files]));
+  const drop = $('#drop');
+  drop.addEventListener('dragover', (e) => { e.preventDefault(); drop.classList.add('over'); });
+  drop.addEventListener('dragleave', () => drop.classList.remove('over'));
+  drop.addEventListener('drop', (e) => { e.preventDefault(); drop.classList.remove('over'); handle([...e.dataTransfer.files]); });
+}
+
+async function loadCloud() {
+  $('#main').innerHTML = '<p class="loading">Loading live data…</p>';
+  try { data = await D.fromSupabase(session); source = 'cloud'; } catch (e) { signOutNow(); $('#main').insertAdjacentHTML('afterbegin', `<p class="status error">${esc(e.message)}</p>`); return; }
+  render();
+}
+function signOutNow() { D.signOut(); session = null; source = 'none'; data = D.emptyData(); render(); }
+
+function tiles(rows) {
+  const n = rows.length; const count = (k) => rows.filter((r) => r.overall === k).length;
+  const avg = (k) => { const v = rows.map((r) => r[k]).filter((x) => x != null); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : null; };
+  const c = avg('comp'); const ac = avg('acc');
+  return `<div class="tiles">
+    <div class="tile"><span class="t-label">Students</span><span class="t-val">${n}</span></div>
+    <div class="tile"><span class="t-label">Average completion</span><span class="t-val">${c ?? '—'}${c != null ? '%' : ''}</span>${c != null ? chip(ragOf(c, RAG.completion)) : ''}</div>
+    <div class="tile"><span class="t-label">Average score</span><span class="t-val">${ac ?? '—'}${ac != null ? '%' : ''}</span>${ac != null ? chip(ragOf(ac, RAG.accuracy)) : ''}</div>
+    <div class="tile split"><span class="t-label">Overall</span><span>${chip('r', count('r') + ' Red')} ${chip('a', count('a') + ' Amber')} ${chip('g', count('g') + ' Green')}</span></div>
+  </div>`;
+}
+
+function classView(a) {
+  const rows = filtered(a.rows).sort(SORTS[ui.sort]);
+  const th = (k, t) => `<th scope="col"><button class="sort" data-sort="${k}" aria-pressed="${ui.sort === k}">${t}</button></th>`;
+  return `${tiles(filtered(a.rows))}
+  <section class="card"><div class="row-head"><h2>Students</h2>
+    <label>Show <select id="f-rag">${[['all', 'Everyone'], ['r', 'Red only'], ['a', 'Amber only'], ['g', 'Green only'], ['flag', 'Flagged']].map(([v, t]) => `<option value="${v}" ${v === ui.rag ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
+    <button class="btn small" id="csv" type="button">Download CSV</button></div>
+  <p class="muted small">${a.due.length} sessions were due by ${fmtDate(ui.asOf)}. Completion: Green from ${RAG.completion[0]}%, Amber from ${RAG.completion[1]}%. Score: Green from ${RAG.accuracy[0]}%, Amber from ${RAG.accuracy[1]}%.</p>
+  <div class="table-wrap"><table class="grid"><caption class="sr">Students, worst first</caption>
+  <thead><tr>${th('name', 'Student')}<th scope="col">Class</th><th scope="col">Tier</th>${th('rag', 'Overall')}${th('comp', 'Completion')}<th scope="col">Last 2 weeks</th>${th('acc', 'Score')}<th scope="col">Confidence</th><th scope="col">Last active</th><th scope="col">Notes</th></tr></thead>
+  <tbody>${rows.map((r) => `<tr>
+    <th scope="row"><a href="#" data-stu="${r.code}">${label(r.code)}</a></th><td>${esc(r.classId)}</td><td>${r.tier}</td>
+    <td>${chip(r.overall)}</td><td>${num(r.comp, r.rc)} <span class="muted small">${r.done}/${r.due}</span></td>
+    <td>${r.recentComp == null ? '—' : r.recentComp + '%'}</td><td>${num(r.acc, r.ra)}</td>
+    <td>${r.conf == null ? '—' : r.conf.toFixed(1) + ' / 3'}</td><td>${r.last ? fmtDate(r.last.slice(0, 10)) : 'never'}</td>
+    <td>${r.flags.map((f) => `<span class="flag">${f}</span>`).join(' ')}${r.paper ? ` <span class="muted small">${r.paper} on paper</span>` : ''}</td></tr>`).join('') || '<tr><td colspan="10">No students match.</td></tr>'}</tbody></table></div></section>`;
+}
+
+function topicsView(a) {
+  const rows = filtered(a.rows);
+  const stats = unitStats(rows).sort((x, y) => x.acc - y.acc);
+  const subj = { biology: 'Biology', chemistry: 'Chemistry', physics: 'Physics' };
+  const weakest = stats.filter((s) => s.max >= 20).slice(0, 5);
+  const bar = (s) => `<div class="bar"><span class="fill rag-bg-${ragOf(s.acc, RAG.accuracy)}" style="width:${s.acc}%"></span></div>`;
+  return `<section class="card"><h2>Reteach first</h2>
+  <p class="muted small">The five lowest-scoring topics for the students shown, counting only topics with enough marks to be fair.</p>
+  <ol class="reteach">${weakest.map((s) => `<li><strong>${esc(s.unit.title)}</strong> ${chip(ragOf(s.acc, RAG.accuracy), s.acc + '%')}<br><span class="muted small">${subj[s.unit.subject]} · next in the plan: ${nextVisit(s.id)}</span></li>`).join('') || '<li>Not enough data yet.</li>'}</ol></section>
+  ${Object.entries(subj).map(([k, t]) => { const list = stats.filter((s) => s.unit.subject === k).sort((x, y) => x.id.localeCompare(y.id)); return list.length ? `<section class="card"><h2>${t}</h2>
+    <table class="grid topics"><thead><tr><th scope="col">Topic</th><th scope="col">Score</th><th scope="col" class="w-bar"><span class="sr">Bar</span></th></tr></thead><tbody>
+    ${list.map((s) => `<tr><th scope="row">${esc(s.unit.title)}${s.paperShare > 0.5 ? ' <span class="muted small">(mostly paper)</span>' : ''}</th><td>${chip(ragOf(s.acc, RAG.accuracy), s.acc + '%')}</td><td>${bar(s)}</td></tr>`).join('')}</tbody></table></section>` : ''; }).join('')}
+  <p class="muted small">Online sessions are scored per question. Paper slips only give a day total, so that score is shared across the day's main topic.</p>`;
+}
+
+function studentView(a) {
+  const r = a.rows.find((x) => x.code === ui.student) || filtered(a.rows).sort(SORTS.rag)[0];
+  if (!r) return '<section class="card"><p>No students yet.</p></section>';
+  ui.student = r.code;
+  const opts = filtered(a.rows).sort(SORTS.name).map((x) => `<option value="${x.code}" ${x.code === r.code ? 'selected' : ''}>${esc(nameOf(x.code) || x.code)}${nameOf(x.code) ? ' (' + x.code + ')' : ''}</option>`).join('');
+  const byDay = new Map(r.comps.map((c) => [c.dayNumber, c]));
+  const cells = ctx.map.days.map((d) => {
+    const c = byDay.get(d.dayNumber); const past = d.date <= ui.asOf;
+    const st = !d.countsForCompletion ? 'off' : c ? c.mode : past ? 'miss' : 'future';
+    const word = { off: 'catch-up', web: 'done online', paper: 'done on paper', miss: 'missed', future: 'to come' }[st];
+    return `<li class="day-cell s-${st}" title="Day ${d.dayNumber}, ${fmtDate(d.date)}: ${word}${c ? `, ${c.totalScore}/${c.maxScore}` : ''}"><span class="sr">Day ${d.dayNumber}: ${word}</span></li>`;
+  }).join('');
+  const us = unitStats([r]).sort((x, y) => x.acc - y.acc);
+  const conf = {};
+  r.comps.forEach((c) => (c.confidence || []).forEach((x) => { (conf[x.unitId] ??= []).push(x.rating); }));
+  return `<section class="card"><div class="row-head"><label>Student <select id="f-stu">${opts}</select></label></div>
+  <h2>${label(r.code)} <span class="muted small">${esc(r.classId)} · ${r.tier === 'F' ? 'Foundation' : 'Higher'}</span></h2>
+  <div class="tiles">
+    <div class="tile"><span class="t-label">Overall</span>${chip(r.overall)}</div>
+    <div class="tile"><span class="t-label">Completion</span><span class="t-val">${r.comp ?? '—'}${r.comp != null ? '%' : ''}</span><span class="muted small">${r.done} of ${r.due} sessions</span></div>
+    <div class="tile"><span class="t-label">Score</span><span class="t-val">${r.acc ?? '—'}${r.acc != null ? '%' : ''}</span></div>
+    <div class="tile"><span class="t-label">Last 2 weeks</span><span class="t-val">${r.recentComp ?? '—'}${r.recentComp != null ? '%' : ''}</span></div>
+  </div>
+  ${r.flags.length ? `<p>${r.flags.map((f) => `<span class="flag">${f}</span>`).join(' ')}</p>` : ''}
+  <h3>All 100 days</h3>
+  <ol class="days" aria-label="Day by day">${cells}</ol>
+  <p class="legend"><span class="day-cell s-web"></span> online <span class="day-cell s-paper"></span> paper <span class="day-cell s-miss"></span> missed <span class="day-cell s-future"></span> to come <span class="day-cell s-off"></span> catch-up week</p>
+  <h3>Topics, weakest first</h3>
+  ${us.length ? `<table class="grid topics"><thead><tr><th scope="col">Topic</th><th scope="col">Score</th><th scope="col">Their confidence</th></tr></thead><tbody>
+  ${us.map((s) => { const c = conf[s.id]; const cv = c ? c.reduce((x, y) => x + y, 0) / c.length : null; return `<tr><th scope="row">${esc(s.unit.title)}</th><td>${chip(ragOf(s.acc, RAG.accuracy), s.acc + '%')}</td><td>${cv == null ? '—' : cv.toFixed(1) + ' / 3'}${cv >= 2.5 && s.acc < 50 ? ' <span class="flag">Overconfident</span>' : ''}</td></tr>`; }).join('')}</tbody></table>` : '<p>No scores yet.</p>'}</section>`;
+}
+
+function slipsView(a, classes) {
+  const cls = ui.slipCls && classes.includes(ui.slipCls) ? ui.slipCls : classes[0];
+  const due = ctx.countable.filter((d) => d.date <= ui.asOf);
+  const day = ui.slipDay || (due.length ? due[due.length - 1].dayNumber : 1);
+  const stu = a.rows.filter((r) => r.classId === cls).sort(SORTS.name);
+  const content = ctx.content[day];
+  return `<section class="card"><h2>Enter paper slips</h2>
+  <p class="muted small">Type each score from the slip and press Enter to move down. Leave a row blank if there is no slip. Students who did the day online are already counted.</p>
+  <div class="filters"><label>Class <select id="s-cls">${classes.map((c) => `<option ${c === cls ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
+  <label>Day <select id="s-day">${ctx.countable.map((d) => `<option value="${d.dayNumber}" ${d.dayNumber === day ? 'selected' : ''}>Day ${d.dayNumber} · ${fmtDate(d.date)} · ${esc(d.title)}</option>`).join('')}</select></label></div>
+  <form id="slips"><table class="grid slips"><thead><tr><th scope="col">Student</th><th scope="col">Score</th><th scope="col">Confidence</th></tr></thead><tbody>
+  ${stu.map((r, i) => { const done = r.comps.find((c) => c.dayNumber === day); const max = content.marksAvailable[r.tier];
+    return `<tr><th scope="row">${label(r.code)} <span class="muted small">${r.tier}</span></th>
+    <td>${done?.mode === 'web' ? '<span class="muted">done online</span>' : `<input class="score" inputmode="numeric" pattern="[0-9]*" size="3" aria-label="Score for ${r.code}, out of ${max}" data-code="${r.code}" data-max="${max}" data-i="${i}" data-orig="${done ? done.totalScore : ''}" data-oconf="${done?.overallConfidence ?? ''}" value="${done ? done.totalScore : ''}"> / ${max}`}</td>
+    <td>${done?.mode === 'web' ? '' : `<span class="conf" role="radiogroup" aria-label="Confidence for ${r.code}">${[1, 2, 3].map((v) => `<label><input type="radio" name="c-${r.code}" value="${v}" ${done?.overallConfidence === v ? 'checked' : ''}> ${v}</label>`).join('')}</span>`}</td></tr>`; }).join('') || '<tr><td colspan="3">No students in this class yet. Add a class list under Data.</td></tr>'}
+  </tbody></table>
+  <p><button class="btn primary" type="submit">Save slips</button> <span id="slip-msg" class="status" role="status"></span></p></form>
+  ${localSlips.length ? `<p><button class="btn small" id="slip-csv" type="button">Download the ${localSlips.length} slips typed here (CSV)</button></p>` : ''}</section>`;
+}
+
+function dataView() {
+  return `<section class="card"><h2>Data</h2><p>Using: <strong>${sourceText()}</strong>. ${source === 'cloud' ? '<button class="btn small" id="signout" type="button">Sign out</button> <button class="btn small" id="reload" type="button">Refresh</button>' : ''}</p>
+  <h3>Add files</h3>${dropZone()}
+  <details><summary>What files work?</summary><ul>
+  <li><strong>Student export</strong>: the file a student downloads from Settings in the app (for when live data is off).</li>
+  <li><strong>Paper slips</strong>: a CSV with columns <code>code, day, score, confidence</code>.</li>
+  <li><strong>Class list</strong>: a CSV with <code>code, class, tier</code>. Add a <code>name</code> column to see names. Names stay on this computer and are cleared when you close the tab.</li></ul></details>
+  ${names.size ? `<p>${names.size} names loaded on this computer. <button class="btn small" id="forget" type="button">Forget names</button></p>` : ''}
+  <p><button class="btn small" id="restart" type="button">Start again</button></p></section>`;
+}
+
+// ---------- events ----------
+function bindCommon() {
+  $('#f-cls')?.addEventListener('change', (e) => { ui.cls = e.target.value; render(); });
+  $('#f-tier')?.addEventListener('change', (e) => { ui.tier = e.target.value; render(); });
+  $('#f-asof')?.addEventListener('change', (e) => { if (e.target.value) { ui.asOf = e.target.value; render(); } });
+}
+function bindTab(a) {
+  $('#f-rag')?.addEventListener('change', (e) => { ui.rag = e.target.value; render(); });
+  document.querySelectorAll('.sort').forEach((b) => b.addEventListener('click', () => { ui.sort = b.dataset.sort; render(); }));
+  document.querySelectorAll('[data-stu]').forEach((l) => l.addEventListener('click', (e) => { e.preventDefault(); ui.student = l.dataset.stu; ui.tab = 'student'; render(); }));
+  $('#f-stu')?.addEventListener('change', (e) => { ui.student = e.target.value; render(); });
+  $('#csv')?.addEventListener('click', () => download('class-rag.csv', classCsv(filtered(a.rows))));
+  $('#s-cls')?.addEventListener('change', (e) => { ui.slipCls = e.target.value; render(); });
+  $('#s-day')?.addEventListener('change', (e) => { ui.slipDay = Number(e.target.value); render(); });
+  document.querySelectorAll('input.score').forEach((inp) => inp.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { e.preventDefault(); const nx = document.querySelector(`input.score[data-i="${Number(inp.dataset.i) + 1}"]`); (nx || $('#slips button[type=submit]')).focus(); }
+  }));
+  $('#slips')?.addEventListener('submit', saveSlips);
+  $('#slip-csv')?.addEventListener('click', () => download('paper-slips.csv', D.slipsCsv(localSlips)));
+  $('#signout')?.addEventListener('click', signOutNow);
+  $('#reload')?.addEventListener('click', loadCloud);
+  $('#forget')?.addEventListener('click', () => { names.clear(); render(); });
+  $('#restart')?.addEventListener('click', () => { names.clear(); localSlips.length = 0; signOutNow(); });
+  bindFiles();
+}
+
+async function saveSlips(e) {
+  e.preventDefault();
+  const day = Number($('#s-day').value); const msg = $('#slip-msg'); const rows = []; const bad = [];
+  document.querySelectorAll('input.score').forEach((inp) => {
+    const v = inp.value.trim(); if (!v) return;
+    const max = Number(inp.dataset.max); const n = Number(v);
+    if (!/^\d{1,3}$/.test(v) || n > max) { bad.push(inp.dataset.code); inp.setAttribute('aria-invalid', 'true'); return; }
+    inp.removeAttribute('aria-invalid');
+    const c = document.querySelector(`input[name="c-${inp.dataset.code}"]:checked`);
+    if (v === inp.dataset.orig && String(c ? c.value : '') === inp.dataset.oconf) return; // unchanged
+    rows.push({ studentId: inp.dataset.code, dayNumber: day, mode: 'paper', completed: true, totalScore: n, maxScore: max, overallConfidence: c ? Number(c.value) : null, source: 'teacher-slip-entry', enteredBy: 'staff', recordedAt: new Date().toISOString() });
+  });
+  if (bad.length) { msg.textContent = `Check the score for ${bad.join(', ')}: it must be a whole number up to the maximum.`; msg.className = 'status error'; return; }
+  if (!rows.length) { msg.textContent = 'Nothing new to save.'; msg.className = 'status'; return; }
+  try {
+    if (source === 'cloud') await D.saveSlipsToSupabase(session, rows);
+    else rows.forEach((r) => { const i = localSlips.findIndex((x) => x.studentId === r.studentId && x.dayNumber === r.dayNumber); if (i >= 0) localSlips[i] = r; else localSlips.push(r); });
+    rows.forEach((r) => { const i = data.completions.findIndex((x) => x.studentId === r.studentId && x.dayNumber === r.dayNumber); if (i >= 0) data.completions[i] = r; else data.completions.push(r); });
+    ui.slipDay = day; render();
+    const m = $('#slip-msg'); m.textContent = `Saved ${rows.length} slips for Day ${day}.${source === 'cloud' ? '' : ' Download the CSV to keep them.'}`; m.className = 'status ok';
+  } catch (err) { msg.textContent = err.message; msg.className = 'status error'; }
+}
+
+function classCsv(rows) {
+  const q = (s) => `"${String(s ?? '').replace(/"/g, '""')}"`;
+  return ['code,name,class,tier,overall,completion,sessions_done,sessions_due,last_2_weeks,score,confidence,last_active,notes',
+    ...rows.map((r) => [r.code, q(nameOf(r.code)), r.classId, r.tier, RAG_WORD[r.overall], r.comp ?? '', r.done, r.due, r.recentComp ?? '', r.acc ?? '', r.conf?.toFixed(1) ?? '', r.last?.slice(0, 10) ?? '', q(r.flags.join('; '))].join(','))].join('\n') + '\n';
+}
+function download(name, text) {
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv' })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+// ---------- start ----------
+(async () => {
+  $('#school').textContent = SCHOOL.name;
+  try { ctx = buildCtx(await loadData()); } catch (e) { $('#main').innerHTML = `<p class="status error">${esc(e.message)}</p>`; return; }
+  const t = todayIso(); const first = ctx.map.calendar.day1; const last = ctx.map.days[99].date;
+  ui.asOf = t < first ? first : t > last ? last : t;
+  document.querySelectorAll('#tabs button').forEach((b) => b.addEventListener('click', () => { ui.tab = b.dataset.tab; render(); $('#main').focus(); }));
+  session = D.cloudConfigured() ? D.getSession() : null;
+  if (session) await loadCloud(); else render();
+})();
