@@ -4,6 +4,7 @@
 // Left out on purpose: Titration Lab, the simple-cells part of Electrochemical
 // Cells and most of the Molecule Builder (Triple-only), Plate Tectonics (not on
 // the spec) and every A-level tool.
+import { subjTier } from './core.js';
 
 const SST = 'https://www.johnsav.co.uk/visualisations/';
 const T = {
@@ -40,10 +41,10 @@ export function goFurther(md, tier) {
   const ext = [...keys].map((k) => T[k]);
   const own = [];
   const seen = new Set();
-  const add = (x) => { if (x && !seen.has(x.url) && (!x.tier || x.tier === tier)) { seen.add(x.url); own.push(x); } };
-  (md.practicalIds || []).forEach((p) => (INTERNAL.byPractical[p] || []).forEach(add));
-  (md.focusUnits || []).forEach((u) => (INTERNAL.byUnit[u] || []).forEach(add));
-  INTERNAL.any.forEach(add);
+  const add = (x, unit) => { if (x && !seen.has(x.url) && (!x.tier || x.tier === subjTier(tier, unit || 'P'))) { seen.add(x.url); own.push(x); } };
+  (md.practicalIds || []).forEach((p) => (INTERNAL.byPractical[p] || []).forEach((x) => add(x)));
+  (md.focusUnits || []).forEach((u) => (INTERNAL.byUnit[u] || []).forEach((x) => add(x, u)));
+  INTERNAL.any.forEach((x) => add(x));
   if (!ext.length && !own.length) return '';
   const li = (x, extl) => `<li><a href="${x.url}"${extl ? ' target="_blank" rel="noopener"' : ''}>${x.title}</a><span class="meta"> · ${x.note}</span></li>`;
   return `<section class="card go-further" aria-labelledby="gf-h"><h2 id="gf-h">Go further</h2>

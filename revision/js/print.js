@@ -1,4 +1,4 @@
-import { loadData, esc, rich, para, fmtDate, blocksFor, BLOCK_LABEL, stimulusHtml, clozeParts, answerText } from './core.js';
+import { loadData, esc, rich, para, fmtDate, blocksFor, BLOCK_LABEL, stimulusHtml, clozeParts, answerText, isSeparate, tierLabel, tierWord, marksFor, minutesFor } from './core.js';
 import { SCHOOL } from '../config.js';
 
 const $ = (s) => document.querySelector(s);
@@ -33,7 +33,7 @@ function slip(md, content, tier) {
     <div class="slip-row">
       <div><span class="lbl">Day</span><span class="val">${md.dayNumber}</span></div>
       <div><span class="lbl">Student code</span><span class="code-boxes">${'<span></span>'.repeat(8)}</span></div>
-      <div><span class="lbl">Total score</span><span class="val"><span class="fill short"></span> / ${content.marksAvailable[tier]}</span></div>
+      <div><span class="lbl">Total score</span><span class="val"><span class="fill short"></span> / ${marksFor(content, tier)}</span></div>
       <div><span class="lbl">How sure? (circle)</span><span class="circles"><span>1</span><span>2</span><span>3</span></span></div>
     </div></div>`;
 }
@@ -43,12 +43,12 @@ function dayPack(md, content, tier) {
   let n = 0;
   return `<section class="day">
     <header class="day-head">
-      <div><p class="eyebrow">${esc(SCHOOL.name)} · ${tier === 'F' ? 'Foundation' : 'Higher'} · ${fmtDate(md.date, { weekday: 'long', day: 'numeric', month: 'long' })}</p>
+      <div><p class="eyebrow">${esc(SCHOOL.name)} · ${esc(tierLabel(tier, true))} · ${fmtDate(md.date, { weekday: 'long', day: 'numeric', month: 'long' })}</p>
       <h1>Day ${md.dayNumber}: ${esc(content.title)}</h1>
-      <p class="meta">About ${content.estimatedMinutes[tier]} minutes · ${content.marksAvailable[tier]} marks · Mark it yourself with the answer booklet</p></div>
+      <p class="meta">About ${minutesFor(content, tier)} minutes · ${marksFor(content, tier)} marks · Mark it yourself with the answer booklet</p></div>
     </header>
     ${content.studentIntro ? `<p class="intro">${rich(content.studentIntro)}</p>` : ''}
-    ${content.tierNotes?.[tier] ? `<p class="tier-note">${rich(content.tierNotes[tier])}</p>` : ''}
+    ${!isSeparate(tier) && content.tierNotes?.[tier] ? `<p class="tier-note">${rich(content.tierNotes[tier])}</p>` : ''}
     ${blocks.map((b) => `<div class="block"><h2>${esc(b.title)} <span class="mins">${b.minutes} min</span></h2>${b.instructions ? `<p class="block-title">${rich(b.instructions)}</p>` : ''}
       ${b.tasks.map((t) => taskPaper(t, ++n)).join('')}
       ${b.confidenceCheck ? `<p class="help">How confident do you feel? Circle 1, 2 or 3 on your slip.</p>` : ''}</div>`).join('')}
@@ -60,7 +60,7 @@ function dayAnswers(md, content, tier) {
   const blocks = blocksFor(content, tier);
   let n = 0;
   return `<section class="day answers">
-    <header class="day-head"><div><p class="eyebrow">Answer booklet · ${tier === 'F' ? 'Foundation' : 'Higher'}</p><h1>Day ${md.dayNumber}: ${esc(content.title)}</h1><p class="meta">Total ${content.marksAvailable[tier]} marks. Add up your marks and write the total on your slip.</p></div></header>
+    <header class="day-head"><div><p class="eyebrow">Answer booklet · ${esc(tierLabel(tier, true))}</p><h1>Day ${md.dayNumber}: ${esc(content.title)}</h1><p class="meta">Total ${marksFor(content, tier)} marks. Add up your marks and write the total on your slip.</p></div></header>
     ${blocks.map((b) => `<div class="block"><h2>${esc(b.title)}</h2>${b.tasks.map((t) => {
       n++;
       let a = '';
@@ -98,6 +98,9 @@ async function render() {
   history.replaceState(null, '', `?from=${from}&to=${to}&tier=${tier}&mode=${mode}`);
 }
 
+// Separate-science students can sit each science at its own tier: one option per mix.
+document.getElementById('sep-opts').innerHTML = ['HHH', 'FFF', 'HHF', 'HFH', 'FHH', 'HFF', 'FHF', 'FFH']
+  .map((k) => `<option value="${k}">${esc(tierLabel(k, true).replace('Separate sciences, ', 'All '))}</option>`).join('');
 for (const k of ['from', 'to', 'tier', 'mode']) if (q.get(k)) form[k].value = q.get(k);
 form.addEventListener('change', render);
 form.addEventListener('submit', (e) => { e.preventDefault(); render().then(() => window.print()); });

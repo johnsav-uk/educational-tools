@@ -49,7 +49,31 @@ export function todayIso() {
 }
 
 // ---------- tiers ----------
-export const forTier = (task, tier) => task.tiers.includes(tier);
+// A "tier key" says what a student sits. Combined Science: 'F' or 'H' (one tier
+// for every paper). Separate sciences: three letters for Biology, Chemistry and
+// Physics, e.g. 'HFH', because each subject can be entered at its own tier.
+export const SUBJECTS = [['B', 'Biology'], ['C', 'Chemistry'], ['P', 'Physics']];
+export const isSeparate = (key) => typeof key === 'string' && key.length === 3;
+export const validTierKey = (key) => /^([FH]|[FH]{3})$/.test(key || '');
+export const subjTier = (key, unitId) => (isSeparate(key) ? key['BCP'.indexOf((unitId || 'B')[0])] || 'H' : key);
+// One letter for day-level wording (notes, timings): the tier most papers are at.
+export const mainTier = (key) => (isSeparate(key) ? ([...key].filter((x) => x === 'H').length >= 2 ? 'H' : 'F') : key);
+export const tierWord = (t) => (t === 'F' ? 'Foundation' : 'Higher');
+export function tierLabel(key, short = false) {
+  if (!isSeparate(key)) return tierWord(key);
+  if (key === 'HHH' || key === 'FFF') return `Separate sciences, ${tierWord(key[0])}`;
+  return SUBJECTS.map(([, name], i) => `${short ? name.slice(0, short === 'tiny' ? 1 : 4) : name} ${short ? key[i] : tierWord(key[i])}`).join(short ? ' · ' : ', ');
+}
+export const forTier = (task, key) => task.tiers.includes(subjTier(key, task.unitId));
+export function marksFor(day, key) {
+  if (!isSeparate(key) && day.marksAvailable?.[key] != null) return day.marksAvailable[key];
+  return day.blocks.reduce((s, b) => s + b.tasks.filter((t) => forTier(t, key)).reduce((a, t) => a + (t.marks || 0), 0), 0);
+}
+export function minutesFor(day, key) {
+  const m = day.estimatedMinutes || {};
+  if (!isSeparate(key)) return m[key];
+  return key.includes('H') ? (key.includes('F') ? Math.round((m.F + m.H) / 2) : m.H) : m.F;
+}
 export function blocksFor(day, tier) {
   return day.blocks
     .map((b) => ({ ...b, tasks: b.tasks.filter((t) => forTier(t, tier)) }))

@@ -172,7 +172,9 @@ export const EQUATIONS = [
     steps: { M: 'magnification = image ÷ real', I: 'image = magnification × real', A: 'real = image ÷ magnification' } },
 ];
 
-export const forTier = (tier) => EQUATIONS.filter((e) => !e.tier || e.tier === tier);
+// tier: 'F'/'H' (Combined) or three letters for Biology, Chemistry, Physics (separates).
+const subjT = (tier, unit) => (tier && tier.length === 3 ? tier['BCP'.indexOf(unit[0])] : tier);
+export const forTier = (tier) => EQUATIONS.filter((e) => !e.tier || e.tier === subjT(tier, e.unit));
 const subjectOf = (e) => e.subject || 'physics';
 export { subjectOf };
 
@@ -193,7 +195,8 @@ export function fmt(x) {
 
 // One calculation question. Values shown are rounded; the answer is worked out
 // from the shown values so a student's careful working always matches.
-export function makeQuestion(eq, tier) {
+export function makeQuestion(eq, tierKey) {
+  const tier = subjT(tierKey, eq.unit);
   const vars = Object.keys(eq.v);
   const solvable = Object.keys(eq.solve);
   const main = vars[0];

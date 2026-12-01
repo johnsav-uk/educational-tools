@@ -3,7 +3,7 @@
 // fast way to type in paper slips. Student names are only ever shown from a
 // names file opened on this computer; they are never uploaded.
 
-import { loadData, esc, fmtDate, todayIso } from './core.js';
+import { loadData, esc, fmtDate, todayIso, isSeparate, tierLabel, marksFor } from './core.js';
 import * as D from './dash-data.js';
 import { SCHOOL } from '../config.js';
 import { applyBrand } from './brand.js';
@@ -86,7 +86,11 @@ function nextVisit(unitId) {
 }
 
 // ---------- rendering ----------
-const filtered = (rows) => rows.filter((r) => (ui.cls === 'all' || r.classId === ui.cls) && (ui.tier === 'all' || r.tier === ui.tier) && (ui.rag === 'all' || r.overall === ui.rag || (ui.rag === 'flag' && r.flags.length)));
+// Course and tier: F / H are Combined Science; three letters (Biology, Chemistry,
+// Physics) are separate sciences, which can mix tiers.
+const tierCell = (t) => (isSeparate(t) ? `<abbr title="${esc(tierLabel(t))}">Sep ${t[0]}${t[1]}${t[2]}</abbr>` : t);
+const tierMatch = (t) => ({ all: true, F: t === 'F', H: t === 'H', SEP: isSeparate(t), MIX: isSeparate(t) && t.includes('F') && t.includes('H') }[ui.tier]);
+const filtered = (rows) => rows.filter((r) => (ui.cls === 'all' || r.classId === ui.cls) && tierMatch(r.tier) && (ui.rag === 'all' || r.overall === ui.rag || (ui.rag === 'flag' && r.flags.length)));
 const ORDER = { r: 0, a: 1, none: 2, g: 3 };
 const SORTS = {
   rag: (a, b) => ORDER[a.overall] - ORDER[b.overall] || (a.comp ?? -1) - (b.comp ?? -1),
@@ -107,7 +111,7 @@ function render() {
   document.querySelectorAll('#tabs button').forEach((b) => b.setAttribute('aria-current', b.dataset.tab === ui.tab ? 'page' : 'false'));
   const bar = `<div class="filters">
     <label>Class <select id="f-cls"><option value="all">All classes</option>${classes.map((c) => `<option ${c === ui.cls ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
-    <label>Tier <select id="f-tier">${[['all', 'Both'], ['F', 'Foundation'], ['H', 'Higher']].map(([v, t]) => `<option value="${v}" ${v === ui.tier ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
+    <label>Course and tier <select id="f-tier">${[['all', 'Everyone'], ['F', 'Combined Foundation'], ['H', 'Combined Higher'], ['SEP', 'Separate sciences'], ['MIX', 'Separates, mixed tiers']].map(([v, t]) => `<option value="${v}" ${v === ui.tier ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
     <label>Up to <input type="date" id="f-asof" value="${ui.asOf}" min="${ctx.map.calendar.day1}" max="${ctx.map.days[99].date}"></label>
     <span class="src">${sourceText()}</span></div>`;
   const body = { class: classView, topics: topicsView, student: studentView, slips: slipsView, data: dataView }[ui.tab](a, classes);
@@ -195,9 +199,9 @@ function classView(a) {
     <button class="btn small" id="csv" type="button">Download CSV</button></div>
   <p class="muted small">${a.due.length} sessions were due by ${fmtDate(ui.asOf)}. Completion: Green from ${RAG.completion[0]}%, Amber from ${RAG.completion[1]}%. Score: Green from ${RAG.accuracy[0]}%, Amber from ${RAG.accuracy[1]}%.</p>
   <div class="table-wrap"><table class="grid"><caption class="sr">Students, worst first</caption>
-  <thead><tr>${th('name', 'Student')}<th scope="col">Class</th><th scope="col">Tier</th>${th('rag', 'Overall')}${th('comp', 'Completion')}<th scope="col">Last 2 weeks</th>${th('acc', 'Score')}<th scope="col">Confidence</th><th scope="col">Last active</th><th scope="col">Notes</th></tr></thead>
+  <thead><tr>${th('name', 'Student')}<th scope="col">Class</th><th scope="col">Course / tier</th>${th('rag', 'Overall')}${th('comp', 'Completion')}<th scope="col">Last 2 weeks</th>${th('acc', 'Score')}<th scope="col">Confidence</th><th scope="col">Last active</th><th scope="col">Notes</th></tr></thead>
   <tbody>${rows.map((r) => `<tr>
-    <th scope="row"><a href="#" data-stu="${r.code}">${label(r.code)}</a></th><td>${esc(r.classId)}</td><td>${r.tier}</td>
+    <th scope="row"><a href="#" data-stu="${r.code}">${label(r.code)}</a></th><td>${esc(r.classId)}</td><td>${tierCell(r.tier)}</td>
     <td>${chip(r.overall)}</td><td>${num(r.comp, r.rc)} <span class="muted small">${r.done}/${r.due}</span></td>
     <td>${r.recentComp == null ? '—' : r.recentComp + '%'}</td><td>${num(r.acc, r.ra)}</td>
     <td>${r.conf == null ? '—' : r.conf.toFixed(1) + ' / 3'}</td><td>${r.last ? fmtDate(r.last.slice(0, 10)) : 'never'}</td>
@@ -235,7 +239,7 @@ function studentView(a) {
   const conf = {};
   r.comps.forEach((c) => (c.confidence || []).forEach((x) => { (conf[x.unitId] ??= []).push(x.rating); }));
   return `<section class="card"><div class="row-head"><label>Student <select id="f-stu">${opts}</select></label></div>
-  <h2>${label(r.code)} <span class="muted small">${esc(r.classId)} · ${r.tier === 'F' ? 'Foundation' : 'Higher'}</span></h2>
+  <h2>${label(r.code)} <span class="muted small">${esc(r.classId)} · ${esc(isSeparate(r.tier) ? 'Separate sciences: ' + tierLabel(r.tier) : 'Combined, ' + tierLabel(r.tier))}</span></h2>
   <div class="tiles">
     <div class="tile"><span class="t-label">Overall</span>${chip(r.overall)}</div>
     <div class="tile"><span class="t-label">Completion</span><span class="t-val">${r.comp ?? '—'}${r.comp != null ? '%' : ''}</span><span class="muted small">${r.done} of ${r.due} sessions</span></div>
@@ -262,8 +266,8 @@ function slipsView(a, classes) {
   <div class="filters"><label>Class <select id="s-cls">${classes.map((c) => `<option ${c === cls ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
   <label>Day <select id="s-day">${ctx.countable.map((d) => `<option value="${d.dayNumber}" ${d.dayNumber === day ? 'selected' : ''}>Day ${d.dayNumber} · ${fmtDate(d.date)} · ${esc(d.title)}</option>`).join('')}</select></label></div>
   <form id="slips"><table class="grid slips"><thead><tr><th scope="col">Student</th><th scope="col">Score</th><th scope="col">Confidence</th></tr></thead><tbody>
-  ${stu.map((r, i) => { const done = r.comps.find((c) => c.dayNumber === day); const max = content.marksAvailable[r.tier];
-    return `<tr><th scope="row">${label(r.code)} <span class="muted small">${r.tier}</span></th>
+  ${stu.map((r, i) => { const done = r.comps.find((c) => c.dayNumber === day); const max = marksFor(content, r.tier);
+    return `<tr><th scope="row">${label(r.code)} <span class="muted small">${tierCell(r.tier)}</span></th>
     <td>${done?.mode === 'web' ? '<span class="muted">done online</span>' : `<input class="score" inputmode="numeric" pattern="[0-9]*" size="3" aria-label="Score for ${r.code}, out of ${max}" data-code="${r.code}" data-max="${max}" data-i="${i}" data-orig="${done ? done.totalScore : ''}" data-oconf="${done?.overallConfidence ?? ''}" value="${done ? done.totalScore : ''}"> / ${max}`}</td>
     <td>${done?.mode === 'web' ? '' : `<span class="conf" role="radiogroup" aria-label="Confidence for ${r.code}">${[1, 2, 3].map((v) => `<label><input type="radio" name="c-${r.code}" value="${v}" ${done?.overallConfidence === v ? 'checked' : ''}> ${v}</label>`).join('')}</span>`}</td></tr>`; }).join('') || '<tr><td colspan="3">No students in this class yet. Add a class list under Data.</td></tr>'}
   </tbody></table>
@@ -277,7 +281,7 @@ function dataView() {
   <details><summary>What files work?</summary><ul>
   <li><strong>Student export</strong>: the file a student downloads from Settings in the app (for when live data is off).</li>
   <li><strong>Paper slips</strong>: a CSV with columns <code>code, day, score, confidence</code>.</li>
-  <li><strong>Class list</strong>: a CSV with <code>code, class, tier</code>. Add a <code>name</code> column to see names. Names stay on this computer and are cleared when you close the tab.</li></ul></details>
+  <li><strong>Class list</strong>: a CSV with <code>code, class, tier</code>. Tier is F or H for Combined Science, or three letters for Biology, Chemistry and Physics on separates, such as HFH. Add a <code>name</code> column to see names. Names stay on this computer and are cleared when you close the tab.</li></ul></details>
   ${names.size ? `<p>${names.size} names loaded on this computer. <button class="btn small" id="forget" type="button">Forget names</button></p>` : ''}
   <p><button class="btn small" id="restart" type="button">Start again</button></p></section>`;
 }

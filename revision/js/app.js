@@ -2,7 +2,7 @@ import { goFurther } from './links.js';
 import * as P from './practise.js';
 import {
   loadData, esc, rich, para, fmtDate, todayIso, blocksFor, BLOCK_LABEL, stimulusHtml, clozeParts,
-  mark, isAutoMarked,
+  mark, isAutoMarked, SUBJECTS, isSeparate, subjTier, mainTier, tierWord, tierLabel, validTierKey, marksFor, minutesFor,
 } from './core.js';
 import * as store from './store.js';
 import { SCHOOL } from '../config.js';
@@ -65,6 +65,7 @@ window.addEventListener('hashchange', route);
 // ---------- setup ----------
 function renderSetup(editing = false) {
   const p = store.getProfile() || {};
+  const sep = isSeparate(p.tier);
   main.innerHTML = `
   <section class="card narrow">
     <h1>${editing ? 'Your details' : 'Welcome to 100 Days of Science'}</h1>
@@ -75,25 +76,42 @@ function renderSetup(editing = false) {
       <p id="code-help" class="help">6 to 12 letters and numbers, for example K7Q2MX.</p>
       <label for="cls">Class</label>
       <input id="cls" name="cls" maxlength="12" value="${esc(p.classId || '')}" placeholder="for example 11X/Sc1" required>
-      <fieldset class="choice-row"><legend>Which tier are you sitting?</legend>
-        <label class="pill"><input type="radio" name="tier" value="F" ${p.tier === 'F' ? 'checked' : ''} required> Foundation</label>
+      <fieldset class="choice-row"><legend>Which science course are you on?</legend>
+        <label class="pill"><input type="radio" name="course" value="combined" ${p.tier && !sep ? 'checked' : ''} required> Combined Science (two GCSEs)</label>
+        <label class="pill"><input type="radio" name="course" value="separate" ${sep ? 'checked' : ''}> Separate sciences: Biology, Chemistry and Physics</label>
+      </fieldset>
+      <fieldset class="choice-row" id="tier-combined" ${sep ? 'hidden' : ''}><legend>Which tier are you sitting?</legend>
+        <label class="pill"><input type="radio" name="tier" value="F" ${p.tier === 'F' ? 'checked' : ''}> Foundation</label>
         <label class="pill"><input type="radio" name="tier" value="H" ${p.tier === 'H' ? 'checked' : ''}> Higher</label>
       </fieldset>
+      <div id="tier-separate" ${sep ? '' : 'hidden'}>
+        <p class="help">Each science is a separate GCSE, so you can be on a different tier in each one.</p>
+        ${SUBJECTS.map(([k, name], i) => `<fieldset class="choice-row"><legend>${name} tier</legend>
+          <label class="pill"><input type="radio" name="tier${k}" value="F" ${sep && p.tier[i] === 'F' ? 'checked' : ''}> Foundation</label>
+          <label class="pill"><input type="radio" name="tier${k}" value="H" ${sep && p.tier[i] === 'H' ? 'checked' : ''}> Higher</label></fieldset>`).join('')}
+      </div>
       <p class="help">Not sure? Ask your science teacher.</p>
       <p id="setup-err" class="error" role="alert"></p>
       <button class="btn primary" type="submit">${editing ? 'Save' : 'Start'}</button>
     </form>
   </section>`;
+  $('#setup').addEventListener('change', (e) => {
+    if (e.target.name !== 'course') return;
+    $('#tier-combined').hidden = e.target.value !== 'combined';
+    $('#tier-separate').hidden = e.target.value !== 'separate';
+  });
   $('#setup').addEventListener('submit', (e) => {
     e.preventDefault();
     const f = e.target;
     const studentId = f.code.value.trim().toUpperCase().replace(/\s/g, '');
     const classId = f.cls.value.trim();
-    const tier = f.tier.value;
+    const course = f.course.value;
+    const tier = course === 'separate' ? SUBJECTS.map(([k]) => f['tier' + k].value || '?').join('') : f.tier.value;
     const err = [];
     if (!store.CODE_RE.test(studentId)) err.push('Your code should be 6 to 12 letters and numbers.');
     if (!/^[0-9A-Za-z/-]{2,12}$/.test(classId)) err.push('Enter your class, for example 11X/Sc1.');
-    if (!tier) err.push('Choose Foundation or Higher.');
+    if (!course) err.push('Choose Combined Science or separate sciences.');
+    else if (!validTierKey(tier)) err.push(course === 'separate' ? 'Choose a tier for each science.' : 'Choose Foundation or Higher.');
     if (err.length) { $('#setup-err').textContent = err.join(' '); return; }
     store.setProfile({ studentId, classId, tier });
     location.hash = '#/';
@@ -109,12 +127,11 @@ function renderHome() {
   const done = counted.filter((d) => store.getCompletion(d.dayNumber)).length;
   const lead = { before: `Starts ${fmtDate(md.date, { weekday: 'long', day: 'numeric', month: 'long' })}`, today: 'Today', next: `Next session: ${fmtDate(md.date, { weekday: 'long', day: 'numeric', month: 'short' })}`, after: 'The 100 days are finished. Good luck in your exams!' }[state];
   const week = mapDays().filter((d) => d.week === md.week);
-  const tierWord = p.tier === 'F' ? 'Foundation' : 'Higher';
   main.innerHTML = `
   <section class="card today">
     <p class="eyebrow">${esc(lead)}</p>
     <h1>Day ${md.dayNumber}: ${esc(md.title)}</h1>
-    <p class="meta">${md.countsForCompletion ? `${md.byTier[p.tier].minutes} minutes · ${tierWord}` : 'Catch-up day: no new work. Finish any day you missed.'}</p>
+    <p class="meta">${md.countsForCompletion ? `${D.content[md.dayNumber] ? minutesFor(D.content[md.dayNumber], p.tier) : md.byTier[mainTier(p.tier)].minutes} minutes · ${tierLabel(p.tier, true)}` : 'Catch-up day: no new work. Finish any day you missed.'}</p>
     <div class="actions">
       ${md.countsForCompletion ? `<a class="btn primary" href="#/day/${md.dayNumber}">${store.getCompletion(md.dayNumber) ? 'Look back at this day' : 'Start online'}</a>` : ''}
       <a class="btn" href="print.html?from=${md.dayNumber}&to=${md.dayNumber}&tier=${p.tier}" target="_blank" rel="noopener">Print this day</a>
@@ -162,7 +179,7 @@ function bindLogPaper() {
     const dayNumber = Number(f.day.value);
     const content = D.content[dayNumber];
     const tier = store.getProfile().tier;
-    const max = content ? content.marksAvailable[tier] : null;
+    const max = content ? marksFor(content, tier) : null;
     const score = Number(f.score.value);
     const msg = $('#lp-msg');
     if (!/^\d{1,3}$/.test(f.score.value) || (max != null && score > max)) { msg.textContent = max != null ? `Enter your total, from 0 to ${max}.` : 'Enter your total score.'; msg.className = 'status error'; return; }
@@ -215,10 +232,11 @@ function renderDay(n) {
   main.innerHTML = `
   <article class="session" data-day="${n}">
     <header class="card">
-      <p class="eyebrow">Day ${n} · ${fmtDate(md.date)} · about ${content.estimatedMinutes[tier]} minutes</p>
+      <p class="eyebrow">Day ${n} · ${fmtDate(md.date)} · about ${minutesFor(content, tier)} minutes</p>
       <h1>${esc(content.title)}</h1>
       ${content.studentIntro ? para(content.studentIntro) : ''}
-      ${content.tierNotes?.[tier] ? `<p class="tier-note"><strong>${tier === 'F' ? 'Foundation' : 'Higher'}:</strong> ${rich(content.tierNotes[tier])}</p>` : ''}
+      ${isSeparate(tier) && tier.includes('F') && tier.includes('H') ? `<p class="tier-note"><strong>Your tiers:</strong> ${tierLabel(tier)}. Each question is set at the tier for its science.</p>` : ''}
+      ${!isSeparate(tier) && content.tierNotes?.[tier] ? `<p class="tier-note"><strong>${tierWord(tier)}:</strong> ${rich(content.tierNotes[tier])}</p>` : ''}
       ${done ? `<p class="status ok">You finished this day ${done.mode === 'paper' ? 'on paper' : 'online'}: ${done.totalScore} out of ${done.maxScore}.</p>` : ''}
     </header>
     ${(() => { let n = 0; return blocks.map((b) => { const h = blockHtml(b, tier, n); n += b.tasks.length; return h; }).join(''); })()}
@@ -246,7 +264,7 @@ function blockHtml(b, tier, start = 0) {
 function taskHtml(t, num, tier) {
   const id = t.taskId;
   const marks = `<span class="marks">[${t.marks} mark${t.marks > 1 ? 's' : ''}]</span>`;
-  const hint = t.hint ? (tier === 'F' ? `<p class="hint"><strong>Hint:</strong> ${rich(t.hint)}</p>` : `<details class="hint"><summary>Show a hint</summary>${para(t.hint)}</details>`) : '';
+  const hint = t.hint ? (subjTier(tier, t.unitId) === 'F' ? `<p class="hint"><strong>Hint:</strong> ${rich(t.hint)}</p>` : `<details class="hint"><summary>Show a hint</summary>${para(t.hint)}</details>`) : '';
   const head = `<div class="q-head"><span class="q-num">${num}</span><div class="q-prompt" id="${id}-p">${para(t.prompt)}</div>${marks}</div>${stimulusHtml(t.stimulus)}${hint}`;
   let body = '';
   if (t.type === 'mcq') {
@@ -459,8 +477,8 @@ function renderSettings() {
       ${window.SST_THEME ? '' : `<fieldset class="choice-row"><legend>Theme</legend>${radio('theme', 'auto', 'Match my device')}${radio('theme', 'light', 'Light')}${radio('theme', 'dark', 'Dark')}</fieldset>`}
     </form>
   </section>
-  ${p ? `<section class="card narrow"><h2>Your details</h2><p>Code <strong>${esc(p.studentId)}</strong> · class ${esc(p.classId)} · ${p.tier === 'F' ? 'Foundation' : 'Higher'}</p>
-    <p><button class="btn" id="edit-profile" type="button">Change details or tier</button></p>
+  ${p ? `<section class="card narrow"><h2>Your details</h2><p>Code <strong>${esc(p.studentId)}</strong> · class ${esc(p.classId)} · ${esc(isSeparate(p.tier) ? 'Separate sciences: ' + tierLabel(p.tier) : 'Combined Science, ' + tierWord(p.tier))}</p>
+    <p><button class="btn" id="edit-profile" type="button">Change details, course or tier</button></p>
     <h2>Your saved work</h2>
     <p class="help">${store.syncEnabled() ? `Your work is sent to school automatically. ${store.pendingCount() ? `${store.pendingCount()} items are waiting to send.` : 'Everything has been sent.'}` : 'Your work is saved in this browser only. If your teacher asks, download it and hand it in on Teams or OneDrive.'}</p>
     <p><button class="btn" id="export" type="button">Download my progress</button></p>

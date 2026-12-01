@@ -14,7 +14,7 @@
   <div class="row">
     <label>From day <input name="from" type="number" min="1" max="100" value="1"></label>
     <label>To day <input name="to" type="number" min="1" max="100" value="5"></label>
-    <label>Tier <select name="tier"><option value="F">Foundation</option><option value="H">Higher</option></select></label>
+    <label>Course and tier <select name="tier"><optgroup label="Combined Science"><option value="F">Foundation</option><option value="H">Higher</option></optgroup><optgroup label="Separate sciences (Biology, Chemistry, Physics)" id="sep-opts"></optgroup></select></label>
     <label>Print <select name="mode"><option value="pack">Student pack</option><option value="answers">Answer booklet</option></select></label>
     <button type="submit">Print</button>
   </div>

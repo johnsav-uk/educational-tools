@@ -5,7 +5,7 @@
 // Modes: 'series' (an independent variable with repeat readings), 'rows'
 // (named samples, one or more readings each), 'qual' (observations), 'none'.
 
-import { esc, rich, parseNumber } from './core.js';
+import { esc, rich, parseNumber, subjTier } from './core.js';
 import * as store from './store.js';
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -26,7 +26,7 @@ export function renderLabList(main, LABS, tier) {
 // ---------- one practical ----------
 export function renderLab(main, lab, tier) {
   const state = { score: 0, max: 0 };
-  const qs = lab.questions.filter((q) => !q.h || tier === 'H');
+  const qs = lab.questions.filter((q) => !q.h || subjTier(tier, lab.unit) === 'H');
   main.innerHTML = `<article class="lab">
   <section class="card"><p class="eyebrow"><a href="#/lab">Virtual practicals</a> · Required practical ${Number(lab.id.slice(2))}</p>
     <h1>${esc(lab.title)}</h1><p><strong>Aim:</strong> ${rich(lab.aim)}</p>

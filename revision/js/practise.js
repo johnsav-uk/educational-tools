@@ -1,7 +1,7 @@
 // Practice tools: equation trainer, flashcards and virtual practicals.
 // Everything is saved on this device only (store.getPractice / savePractice).
 
-import { esc, rich, parseNumber, todayIso } from './core.js';
+import { esc, rich, parseNumber, todayIso, subjTier, isSeparate } from './core.js';
 import { CARDS } from './cards.js';
 import * as store from './store.js';
 import { EQUATIONS, forTier, subjectOf, makeQuestion, check, working, fmt } from './equations.js';
@@ -71,7 +71,7 @@ export function renderEquations(arg) {
   ctx.main.innerHTML = `<section class="card"><p class="eyebrow"><a href="#/practise">Practise</a></p><h1>Equation trainer</h1>
     <div class="chip-row" aria-label="Mode">${chip('calc', 'Calculate', mode, (v) => `${subj}:${v}`)}${chip('recall', 'Recall the equation', mode, (v) => `${subj}:${v}`)}</div>
     <div class="chip-row" aria-label="Subject">${['all', 'physics', 'chemistry', 'biology'].map((v) => chip(v, v === 'all' ? 'All' : SUBJECT[v], subj, (x) => `${x}:${mode}`)).join('')}</div>
-    <p class="meta">Questions favour the equations you get wrong most.${tier === 'F' ? '' : ' Higher-only equations are included.'}</p></section>
+    <p class="meta">Questions favour the equations you get wrong most.${pool.some((e) => e.tier === 'H') ? ' Higher-only equations are included.' : ''}</p></section>
     <section class="card" id="eq-q" aria-live="polite"></section>
     <section class="card"><h2>Your equations</h2><div id="eq-table"></div></section>`;
   const next = () => (mode === 'recall' ? recallQ(list) : calcQ(list, tier));
@@ -186,7 +186,7 @@ export function renderFlashcards(arg) {
   const scope = scopeArg || (reached.size ? 'reached' : 'all');
   const unitsOf = (s) => Object.values(ctx.D.units).filter((u) => s === 'all' || u.subject === s).map((u) => u.unitId);
   const allowed = new Set(unitsOf(subj).filter((u) => scope === 'all' || reached.has(u)));
-  const pool = CARDS.filter((c) => allowed.has(c.unit) && (tier === 'H' || !c.h));
+  const pool = CARDS.filter((c) => allowed.has(c.unit) && (!c.h || subjTier(tier, c.unit) === 'H'));
   const st = store.getPractice('cards'); const today = todayIso(); const weak = weakUnits();
   const due = pool.filter((c) => st[c.id] && st[c.id].due <= today);
   const fresh = pool.filter((c) => !st[c.id]);

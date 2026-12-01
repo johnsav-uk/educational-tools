@@ -6,6 +6,17 @@
 // Names never come from Supabase. A names file is read in this browser only.
 
 import { SYNC } from '../config.js';
+import { forTier, marksFor } from './core.js';
+
+// Reads a tier from a class list: F or H for Combined, three letters (Biology,
+// Chemistry, Physics) such as HFH for separate sciences, or words.
+export function parseTier(v) {
+  const t = String(v || '').toUpperCase().replace(/[^A-Z]/g, '');
+  if (/^[FH]{3}$/.test(t)) return t;
+  if (t.startsWith('F')) return 'F';
+  if (t.startsWith('H')) return 'H';
+  return null;
+}
 
 export const emptyData = () => ({ students: new Map(), completions: [], attempts: [] });
 
@@ -115,7 +126,7 @@ export function importFile(name, text, data, names, ctx) {
       const c = code(r); const day = Number(pick(r, 'day', 'daynumber')); const score = Number(pick(r, 'score', 'totalscore', 'total'));
       if (!c || !day || Number.isNaN(score)) continue;
       const tier = data.students.get(c)?.tier || 'H';
-      const max = ctx.content[day]?.marksAvailable[tier] ?? score;
+      const max = ctx.content[day] ? marksFor(ctx.content[day], tier) : score;
       const conf = Number(pick(r, 'confidence', 'conf')) || null;
       if (data.completions.some((x) => x.studentId === c && x.dayNumber === day && x.mode === 'web')) continue;
       upsert(data.completions, { studentId: c, dayNumber: day, mode: 'paper', completed: true, totalScore: score, maxScore: max, overallConfidence: conf, source: 'slip-csv', enteredBy: 'staff', recordedAt: ctx.dateOf(day) + 'T16:00:00Z' },
@@ -130,8 +141,8 @@ export function importFile(name, text, data, names, ctx) {
       const c = code(r); if (!c) continue;
       const nm = pick(r, 'name', 'studentname', 'fullname') || [pick(r, 'firstname', 'forename'), pick(r, 'surname', 'lastname')].filter(Boolean).join(' ');
       if (nm) names.set(c, nm);
-      const cls = pick(r, 'class', 'classid', 'group', 'form'); const tier = pick(r, 'tier').toUpperCase().slice(0, 1);
-      if (cls || tier) mergeStudent(data, { code: c, classId: cls || data.students.get(c)?.classId || '?', tier: tier === 'F' ? 'F' : tier === 'H' ? 'H' : data.students.get(c)?.tier || 'H' });
+      const cls = pick(r, 'class', 'classid', 'group', 'form'); const tier = parseTier(pick(r, 'tier', 'tiers'));
+      if (cls || tier) mergeStudent(data, { code: c, classId: cls || data.students.get(c)?.classId || '?', tier: tier || data.students.get(c)?.tier || 'H' });
       n++;
     }
     return { kind: names.size ? 'class list (names kept on this computer only)' : 'class list', count: n };
@@ -152,27 +163,27 @@ export function demoData(ctx, asOf) {
   let seed = 8464;
   const rnd = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
   const d = emptyData();
-  const classes = [['11X1', 'H'], ['11X2', 'H'], ['11Y3', 'F']];
+  const classes = [['11X1', 'SEP'], ['11X2', 'H'], ['11Y3', 'F']];
   const hard = { C05: 0.15, C06: 0.2, P04: 0.12, P06: 0.15, B11: 0.1, C10: 0.1, MS: 0.05 };
   const due = ctx.dueDays(asOf);
   let k = 0;
   for (const [cls, mainTier] of classes) {
     for (let i = 0; i < 24; i++) {
       const code = 'WA' + String(2700 + (k++ * 37) % 9000).padStart(4, '0');
-      const tier = mainTier === 'H' && rnd() < 0.12 ? 'F' : mainTier;
+      const tier = mainTier === 'SEP' ? (rnd() < 0.7 ? 'HHH' : ['HHF', 'HFH', 'FHH', 'HFF'][Math.floor(rnd() * 4)]) : mainTier === 'H' && rnd() < 0.12 ? 'F' : mainTier;
       d.students.set(code, { code, classId: cls, tier });
       const r = rnd();
       const habit = r < 0.05 ? 0 : r < 0.15 ? 0.35 : r < 0.38 ? 0.68 : 0.93; // chance of doing a day
       const fade = rnd() < 0.18; // tails off in the new year
       const paperFan = rnd() < 0.35;
-      const ability = Math.min(0.92, Math.max(0.25, (tier === 'H' ? 0.68 : 0.62) + (rnd() - 0.5) * 0.45));
+      const ability = Math.min(0.92, Math.max(0.25, (tier.includes('H') ? 0.68 : 0.62) + (rnd() - 0.5) * 0.45));
       for (const n of due) {
         const date = ctx.dateOf(n);
         const p = habit * (fade && date > '2027-01-10' ? 0.4 : 1);
         if (rnd() > p) continue;
         const day = ctx.content[n];
         const web = paperFan ? rnd() < 0.25 : rnd() < 0.7;
-        const tasks = day.blocks.flatMap((b) => b.tasks.filter((t) => t.tiers.includes(tier)));
+        const tasks = day.blocks.flatMap((b) => b.tasks.filter((t) => forTier(t, tier)));
         let total = 0; let max = 0;
         const attempts = tasks.map((t) => {
           const pen = hard[t.unitId] || (t.mathsSkillIds?.length ? hard.MS : 0);
@@ -187,7 +198,7 @@ export function demoData(ctx, asOf) {
           d.attempts.push(...attempts);
           d.completions.push({ studentId: code, dayNumber: n, mode: 'web', completed: true, totalScore: total, maxScore: max, confidence: day.focusUnits.map((u) => ({ unitId: u, rating: conf })), recordedAt: at });
         } else {
-          d.completions.push({ studentId: code, dayNumber: n, mode: 'paper', completed: true, totalScore: total, maxScore: day.marksAvailable[tier], overallConfidence: conf, recordedAt: at });
+          d.completions.push({ studentId: code, dayNumber: n, mode: 'paper', completed: true, totalScore: total, maxScore: marksFor(day, tier), overallConfidence: conf, recordedAt: at });
         }
       }
     }
