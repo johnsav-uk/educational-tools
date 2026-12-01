@@ -6,7 +6,7 @@
 // Names never come from Supabase. A names file is read in this browser only.
 
 import { SYNC } from '../config.js';
-import { forTier, marksFor } from './core.js';
+import { forTier, marksFor, blocksFor } from './core.js';
 
 // Reads a tier from a class list: F or H for Combined, three letters (Biology,
 // Chemistry, Physics) such as HFH for separate sciences, or words.
@@ -183,7 +183,7 @@ export function demoData(ctx, asOf) {
         if (rnd() > p) continue;
         const day = ctx.content[n];
         const web = paperFan ? rnd() < 0.25 : rnd() < 0.7;
-        const tasks = day.blocks.flatMap((b) => b.tasks.filter((t) => forTier(t, tier)));
+        const tasks = blocksFor(day, tier).flatMap((b) => b.tasks);
         let total = 0; let max = 0;
         const attempts = tasks.map((t) => {
           const pen = hard[t.unitId] || (t.mathsSkillIds?.length ? hard.MS : 0);

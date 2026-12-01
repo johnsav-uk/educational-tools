@@ -31,6 +31,7 @@ h2 { break-after: avoid; font-size: 12pt; margin: 0 0 2pt; border-bottom: 1.5pt 
   .controls { display: none; }
   .day { break-before: page; }
   .day:first-child, .day.answers { break-before: auto; }
+  .sep-extra { break-before: page; }
   .day.answers + .day.answers { border-top: 2pt solid #000; margin-top: 10pt; padding-top: 6pt; }
 }
 

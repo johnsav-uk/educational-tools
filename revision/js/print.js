@@ -49,7 +49,7 @@ function dayPack(md, content, tier) {
     </header>
     ${content.studentIntro ? `<p class="intro">${rich(content.studentIntro)}</p>` : ''}
     ${!isSeparate(tier) && content.tierNotes?.[tier] ? `<p class="tier-note">${rich(content.tierNotes[tier])}</p>` : ''}
-    ${blocks.map((b) => `<div class="block"><h2>${esc(b.title)} <span class="mins">${b.minutes} min</span></h2>${b.instructions ? `<p class="block-title">${rich(b.instructions)}</p>` : ''}
+    ${blocks.map((b) => `<div class="block${b.kind === 'separates' ? ' sep-extra' : ''}">${b.kind === 'separates' ? `<p class="eyebrow">Day ${md.dayNumber} continued · separate sciences only</p>` : ''}<h2>${esc(b.title)} <span class="mins">${b.minutes} min</span></h2>${b.instructions ? `<p class="block-title">${rich(b.instructions)}</p>` : ''}
       ${b.tasks.map((t) => taskPaper(t, ++n)).join('')}
       ${b.confidenceCheck ? `<p class="help">How confident do you feel? Circle 1, 2 or 3 on your slip.</p>` : ''}</div>`).join('')}
     ${slip(md, content, tier)}

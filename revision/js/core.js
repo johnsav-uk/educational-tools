@@ -6,6 +6,7 @@ const DATA = {
   catalogue: 'data/spec-catalogue-8464.json',
   map: 'data/curriculum-map-8464.json',
   days: 'data/days-8464.json',
+  separates: 'data/separates-extra.json', // separate-science route only
 };
 
 let cache = null;
@@ -20,6 +21,12 @@ export async function loadData() {
   const units = Object.fromEntries(catalogue.units.map((u) => [u.unitId, u]));
   const practicals = Object.fromEntries(catalogue.requiredPracticals.map((p) => [p.practicalId, p]));
   const content = Object.fromEntries(days.days.map((d) => [d.dayNumber, d]));
+  // Separate-science extension blocks hang off their day but are never part of
+  // day.blocks, so the Combined route cannot see them.
+  try {
+    const extra = await get(DATA.separates);
+    for (const x of extra.blocks) if (content[x.dayNumber]) Object.defineProperty(content[x.dayNumber], 'separates', { value: x.block, enumerable: false });
+  } catch { /* no extension file: separates get the shared content only */ }
   cache = { catalogue, map, days, units, practicals, content };
   return cache;
 }
@@ -64,24 +71,28 @@ export function tierLabel(key, short = false) {
   if (key === 'HHH' || key === 'FFF') return `Separate sciences, ${tierWord(key[0])}`;
   return SUBJECTS.map(([, name], i) => `${short ? name.slice(0, short === 'tiny' ? 1 : 4) : name} ${short ? key[i] : tierWord(key[i])}`).join(short ? ' · ' : ', ');
 }
-export const forTier = (task, key) => task.tiers.includes(subjTier(key, task.unitId));
+const COURSE = { B: '8461', C: '8462', P: '8463' };
+export const courseFor = (key, unitId) => (isSeparate(key) ? COURSE[(unitId || 'B')[0]] : '8464');
+export const forTier = (task, key) => task.tiers.includes(subjTier(key, task.unitId)) && (!task.courses || task.courses.includes(courseFor(key, task.unitId)));
 export function marksFor(day, key) {
   if (!isSeparate(key) && day.marksAvailable?.[key] != null) return day.marksAvailable[key];
-  return day.blocks.reduce((s, b) => s + b.tasks.filter((t) => forTier(t, key)).reduce((a, t) => a + (t.marks || 0), 0), 0);
+  return blocksFor(day, key).reduce((s, b) => s + b.tasks.reduce((a, t) => a + (t.marks || 0), 0), 0);
 }
 export function minutesFor(day, key) {
   const m = day.estimatedMinutes || {};
   if (!isSeparate(key)) return m[key];
-  return key.includes('H') ? (key.includes('F') ? Math.round((m.F + m.H) / 2) : m.H) : m.F;
+  const base = key.includes('H') ? (key.includes('F') ? Math.round((m.F + m.H) / 2) : m.H) : m.F;
+  const ext = day.separates && day.separates.tasks.some((t) => forTier(t, key)) ? day.separates.minutes : 0;
+  return base + ext;
 }
 export function blocksFor(day, tier) {
-  return day.blocks
+  return [...day.blocks, ...(isSeparate(tier) && day.separates ? [day.separates] : [])]
     .map((b) => ({ ...b, tasks: b.tasks.filter((t) => forTier(t, tier)) }))
     .filter((b) => b.tasks.length);
 }
 export const BLOCK_LABEL = {
   doNow: 'Do Now', focus: 'Focus', practical: 'Required practical', maths: 'Maths skill',
-  examSkill: 'Exam skill', checkpointQuiz: 'Sunday quiz', exitTicket: 'Exit ticket',
+  examSkill: 'Exam skill', checkpointQuiz: 'Sunday quiz', exitTicket: 'Exit ticket', separates: 'Separate sciences only',
 };
 
 export function stimulusHtml(st) {
