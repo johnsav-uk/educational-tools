@@ -2,9 +2,9 @@
    colour carries meaning, lines and boxes print as solid black at 0.5-1pt. */
 :root { --ink: #000; --quiet: #333; --line: #000; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 11pt; line-height: 1.35; color: var(--ink); background: #fff; }
+body { margin: 0; font-family: "Lato", Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 11pt; line-height: 1.35; color: var(--ink); background: #fff; }
 p { margin: 0 0 6pt; }
-h1 { font-size: 16pt; margin: 2pt 0 4pt; }
+h1 { font-family: "Bebas Neue", "Arial Narrow", sans-serif; font-weight: 400; font-size: 21pt; letter-spacing: 0.02em; line-height: 1.05; margin: 2pt 0 4pt; }
 h2 { break-after: avoid; font-size: 12pt; margin: 0 0 2pt; border-bottom: 1.5pt solid var(--line); padding-bottom: 2pt; display: flex; justify-content: space-between; }
 .mins { font-weight: 400; font-size: 10pt; }
 .eyebrow { font-size: 9pt; text-transform: uppercase; letter-spacing: 0.05em; margin: 0; }

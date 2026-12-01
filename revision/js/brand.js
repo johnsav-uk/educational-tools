@@ -14,6 +14,6 @@ export function applyBrand(SCHOOL) {
   }
   const foot = $('.foot');
   if (foot && (SCHOOL.motto || SCHOOL.tag) && !foot.querySelector('.motto')) {
-    foot.insertAdjacentHTML('afterbegin', `<p class="motto">${esc(SCHOOL.motto || '')}${SCHOOL.tag ? ` <span class="tag-line">${esc(SCHOOL.tag)}</span>` : ''}</p>`);
+    foot.insertAdjacentHTML('afterbegin', `<p class="motto">${esc(SCHOOL.motto || '')}${SCHOOL.tag ? ` <span class="tag-line">${esc(SCHOOL.tag).replace('ARE', '<b>ARE</b>')}</span>` : ''}</p>`);
   }
 }

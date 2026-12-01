@@ -10,7 +10,7 @@
   --part: var(--sst-amber); --part-soft: var(--sst-warn-bg);
   --no: var(--sst-red); --no-soft: var(--sst-bad-bg);
   --bio: var(--sst-bio); --chem: var(--sst-chem); --phys: var(--sst-phys);
-  --font: var(--sst-font);
+  --font: "Lato", var(--sst-font);
   --g: var(--sst-green); --g-soft: var(--sst-good-bg); --a: var(--sst-amber); --a-soft: var(--sst-warn-bg);
   --r: var(--sst-red); --r-soft: var(--sst-bad-bg); --n-soft: var(--sst-raised);
 }
@@ -26,6 +26,6 @@ body { background: var(--bg); color: var(--ink); }
 /* Flat surfaces and hairline borders, as on the rest of the site. */
 .card, .tile, .topbar { box-shadow: none; }
 .card { border-color: var(--sst-line); }
-.topbar { background: var(--brand); border-bottom-color: var(--brand-deep); }
+.topbar { background: var(--bar) bottom / 100% 6px no-repeat, var(--brand); border-bottom: 0; }
 .logo { border-radius: 8px; }
 .btn { border-radius: 8px; }
