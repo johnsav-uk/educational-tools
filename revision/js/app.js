@@ -6,6 +6,7 @@ import {
 } from './core.js';
 import * as store from './store.js';
 import { SCHOOL } from '../config.js';
+import { applyBrand } from './brand.js';
 
 const $ = (sel, el = document) => el.querySelector(sel);
 const main = $('#main');
@@ -477,7 +478,7 @@ function renderSettings() {
 
 // ---------- start ----------
 applySettings();
-$('#school').textContent = SCHOOL.name;
+applyBrand(SCHOOL);
 loadData().then((d) => { D = d; route(); store.flush(); }).catch((e) => {
   main.innerHTML = `<section class="card"><h1>Something went wrong</h1><p>${esc(e.message)}</p><p class="help">If you opened this file straight from a folder, it needs to be on a web server instead (see README).</p></section>`;
 });

@@ -14,4 +14,11 @@ export const SYNC = {
 export const SCHOOL = {
   name: 'Workington Academy',
   course: 'GCSE Combined Science: Trilogy (AQA 8464)',
+  // School look. The colours themselves live in css/app.css (--brand).
+  // logo: a path such as 'img/wa-logo.png' (put the file in revision/img/);
+  // leave it blank to show the short name in a badge instead.
+  short: 'WA',
+  logo: '',
+  motto: 'Respect • Responsibility • Resilience',
+  tag: '#WEAREWA',
 };

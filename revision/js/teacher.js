@@ -6,6 +6,7 @@
 import { loadData, esc, fmtDate, todayIso } from './core.js';
 import * as D from './dash-data.js';
 import { SCHOOL } from '../config.js';
+import { applyBrand } from './brand.js';
 
 // Approved thresholds (Phase 1): completion G>=80 A>=50; accuracy G>=70 A>=50.
 export const RAG = { completion: [80, 50], accuracy: [70, 50] };
@@ -341,7 +342,7 @@ function download(name, text) {
 
 // ---------- start ----------
 (async () => {
-  $('#school').textContent = SCHOOL.name;
+  applyBrand(SCHOOL);
   try { ctx = buildCtx(await loadData()); } catch (e) { $('#main').innerHTML = `<p class="status error">${esc(e.message)}</p>`; return; }
   const t = todayIso(); const first = ctx.map.calendar.day1; const last = ctx.map.days[99].date;
   ui.asOf = t < first ? first : t > last ? last : t;

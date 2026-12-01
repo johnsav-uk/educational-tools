@@ -2,7 +2,8 @@
    assets (fonts included, as school filters often block font services). */
 :root {
   --bg: #f6f7f9; --surface: #ffffff; --ink: #16202b; --quiet: #4a5866; --line: #d5dbe1;
-  --accent: #0b5cad; --accent-ink: #ffffff; --accent-soft: #e3effb;
+  --brand: #0e6b3c; --brand-deep: #0a4f2c; --brand-ink: #ffffff; /* Workington Academy green (assumed: replace with the school's exact colour) */
+  --accent: #0e6b3c; --accent-ink: #ffffff; --accent-soft: #e1f0e7;
   --ok: #17663a; --ok-soft: #e4f4ea; --part: #8a5300; --part-soft: #fbf0dc; --no: #b0262c; --no-soft: #fbe7e7;
   --bio: #1f7a4d; --chem: #8b3fb5; --phys: #b5541a;
   --radius: 12px; --gap: 16px;
@@ -13,14 +14,14 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #11161c; --surface: #1a2129; --ink: #e8edf2; --quiet: #a9b5c1; --line: #33404c;
-    --accent: #6cb2ff; --accent-ink: #0b1622; --accent-soft: #1b2e44;
+    --accent: #7fd3a2; --accent-ink: #0b1a12; --accent-soft: #183a28;
     --ok: #74d39b; --ok-soft: #173325; --part: #f0bb62; --part-soft: #3a2c14; --no: #ff8f8f; --no-soft: #3d1c1f;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #11161c; --surface: #1a2129; --ink: #e8edf2; --quiet: #a9b5c1; --line: #33404c;
-  --accent: #6cb2ff; --accent-ink: #0b1622; --accent-soft: #1b2e44;
+  --accent: #7fd3a2; --accent-ink: #0b1a12; --accent-soft: #183a28;
   --ok: #74d39b; --ok-soft: #173325; --part: #f0bb62; --part-soft: #3a2c14; --no: #ff8f8f; --no-soft: #3d1c1f;
   color-scheme: dark;
 }
@@ -240,3 +241,17 @@ a.pill { text-decoration: none; color: var(--ink); }
 .lab-table tbody th[scope="row"], .lab-table thead th:first-child { position: sticky; left: 0; z-index: 1; background: var(--surface); box-shadow: 1px 0 0 var(--line); }
 .lab-table thead th:first-child { background: var(--accent-soft); }
 @media (max-width: 480px) { .lab-table { font-size: 0.85rem; } .lab-table th, .lab-table td { padding: 3px 4px; } }
+
+/* ---------- school branding (header band, badge, motto) ---------- */
+.topbar { background: var(--brand); border-bottom: 4px solid var(--brand-deep); color: var(--brand-ink); }
+.topbar .brand { color: var(--brand-ink); }
+.topbar .brand-sub { color: var(--brand-ink); opacity: 0.88; }
+.topbar .logo { background: var(--brand-ink); color: var(--brand); border-radius: 50%; letter-spacing: 0.02em; }
+.topbar .logo.has-img { background: none; border-radius: 0; width: auto; min-width: 40px; height: 44px; }
+.topbar .logo img { height: 44px; width: auto; display: block; }
+.topbar nav a, .topbar nav button { color: var(--brand-ink) !important; }
+.topbar nav a:hover, .topbar nav button:hover { background: rgba(255, 255, 255, 0.16) !important; }
+.topbar nav a[aria-current="page"], .topbar nav button[aria-current="page"] { background: var(--brand-ink) !important; color: var(--brand) !important; }
+.topbar :focus-visible { outline-color: var(--brand-ink); }
+.foot .motto { color: var(--accent); font-weight: 700; letter-spacing: 0.04em; margin-bottom: 0.4rem; }
+.foot .tag-line { font-weight: 600; opacity: 0.8; margin-left: 0.4em; }
