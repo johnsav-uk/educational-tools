@@ -3,12 +3,13 @@
 // SYNC: leave both blank and the app runs fully local (progress is kept in the
 // student's browser, and they can export a file to hand in). To feed the
 // teacher dashboard, create a Supabase project, run tools/supabase-schema.sql,
-// and paste the project URL and the public "anon" key here. The anon key is
+// and paste the project URL and the public "publishable" (or legacy "anon")
+// key here. Never paste the secret or service_role key. The publishable key is
 // safe to publish: with it, the database only accepts checked submissions
 // and never lets anyone read data. Staff sign in on teacher.html to read.
 export const SYNC = {
-  supabaseUrl: '',
-  supabaseAnonKey: '',
+  supabaseUrl: 'https://fqvuwhzrdbtpqbwvlfir.supabase.co',
+  supabaseAnonKey: 'sb_publishable_Tfxoch4SI_IZCaU7RCeCNQ_mFQxJiHc',
 };
 
 export const SCHOOL = {
