@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Print packs</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/print.css">
+<script type="module" src="js/print.js"></script>
+</head>
+<body>
+<form id="controls" class="controls" aria-label="What to print">
+  <h1>Print packs</h1>
+  <div class="row">
+    <label>From day <input name="from" type="number" min="1" max="100" value="1"></label>
+    <label>To day <input name="to" type="number" min="1" max="100" value="5"></label>
+    <label>Course and tier <select name="tier"><optgroup label="Combined Science"><option value="F">Foundation</option><option value="H">Higher</option></optgroup><optgroup label="Separate sciences (Biology, Chemistry, Physics)" id="sep-opts"></optgroup></select></label>
+    <label>Print <select name="mode"><option value="pack">Student pack</option><option value="answers">Answer booklet</option></select></label>
+    <button type="submit">Print</button>
+  </div>
+  <p id="summary" class="help" role="status"></p>
+  <p class="help">Print the student pack and the answer booklet separately, so answers stay out of the pack. Each day starts on a new page and ends with a cut-off return slip. Use A4, portrait, “Background graphics” off.</p>
+</form>
+<main id="packs"></main>
+</body>
+</html>

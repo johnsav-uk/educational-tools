@@ -1,0 +1,5506 @@
+{
+  "schemaVersion": "1.1.0",
+  "kind": "catalogue",
+  "course": "8464",
+  "courseTitle": "AQA GCSE Combined Science: Trilogy",
+  "coursesCovered": {
+    "8464": "complete",
+    "8461": "shared content only",
+    "8462": "shared content only",
+    "8463": "shared content only"
+  },
+  "source": "AQA GCSE Combined Science: Trilogy (8464) specification, aqa.org.uk. Codes and HT flags transcribed for scheduling; check wording against the current spec version.",
+  "specPoints": [
+    {
+      "code": "4.1.1.1",
+      "title": "Eukaryotes and prokaryotes",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.1",
+      "topicTitle": "Cell biology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.1.1.1"
+      }
+    },
+    {
+      "code": "4.1.1.2",
+      "title": "Animal and plant cells",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.1",
+      "topicTitle": "Cell biology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.1.1.2"
+      }
+    },
+    {
+      "code": "4.1.1.3",
+      "title": "Cell specialisation",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.1",
+      "topicTitle": "Cell biology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.1.1.3"
+      }
+    },
+    {
+      "code": "4.1.1.4",
+      "title": "Cell differentiation",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.1",
+      "topicTitle": "Cell biology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.1.1.4"
+      }
+    },
+    {
+      "code": "4.1.1.5",
+      "title": "Microscopy",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.1",
+      "topicTitle": "Cell biology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.1.1.5"
+      }
+    },
+    {
+      "code": "4.1.2.1",
+      "title": "Chromosomes",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.1",
+      "topicTitle": "Cell biology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.1.2.1"
+      }
+    },
+    {
+      "code": "4.1.2.2",
+      "title": "Mitosis and the cell cycle",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.1",
+      "topicTitle": "Cell biology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.1.2.2"
+      }
+    },
+    {
+      "code": "4.1.2.3",
+      "title": "Stem cells",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.1",
+      "topicTitle": "Cell biology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.1.2.3"
+      }
+    },
+    {
+      "code": "4.1.3.1",
+      "title": "Diffusion",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.1",
+      "topicTitle": "Cell biology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.1.3.1"
+      }
+    },
+    {
+      "code": "4.1.3.2",
+      "title": "Osmosis",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.1",
+      "topicTitle": "Cell biology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.1.3.2"
+      }
+    },
+    {
+      "code": "4.1.3.3",
+      "title": "Active transport",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.1",
+      "topicTitle": "Cell biology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.1.3.3"
+      }
+    },
+    {
+      "code": "4.2.1",
+      "title": "Principles of organisation",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.2",
+      "topicTitle": "Organisation",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.2.1"
+      }
+    },
+    {
+      "code": "4.2.2.1",
+      "title": "The human digestive system",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.2",
+      "topicTitle": "Organisation",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.2.2.1"
+      }
+    },
+    {
+      "code": "4.2.2.2",
+      "title": "The heart and blood vessels",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.2",
+      "topicTitle": "Organisation",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.2.2.2"
+      }
+    },
+    {
+      "code": "4.2.2.3",
+      "title": "Blood",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.2",
+      "topicTitle": "Organisation",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.2.2.3"
+      }
+    },
+    {
+      "code": "4.2.2.4",
+      "title": "Coronary heart disease: a non-communicable disease",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.2",
+      "topicTitle": "Organisation",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.2.2.4"
+      }
+    },
+    {
+      "code": "4.2.2.5",
+      "title": "Health issues",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.2",
+      "topicTitle": "Organisation",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.2.2.5"
+      }
+    },
+    {
+      "code": "4.2.2.6",
+      "title": "The effect of lifestyle on some non-communicable diseases",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.2",
+      "topicTitle": "Organisation",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.2.2.6"
+      }
+    },
+    {
+      "code": "4.2.2.7",
+      "title": "Cancer",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.2",
+      "topicTitle": "Organisation",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.2.2.7"
+      }
+    },
+    {
+      "code": "4.2.3.1",
+      "title": "Plant tissues",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.2",
+      "topicTitle": "Organisation",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.2.3.1"
+      }
+    },
+    {
+      "code": "4.2.3.2",
+      "title": "Plant organ system",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.2",
+      "topicTitle": "Organisation",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.2.3.2"
+      }
+    },
+    {
+      "code": "4.3.1.1",
+      "title": "Communicable (infectious) diseases",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.3",
+      "topicTitle": "Infection and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.3.1.1"
+      }
+    },
+    {
+      "code": "4.3.1.2",
+      "title": "Viral diseases",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.3",
+      "topicTitle": "Infection and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.3.1.2"
+      }
+    },
+    {
+      "code": "4.3.1.3",
+      "title": "Bacterial diseases",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.3",
+      "topicTitle": "Infection and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.3.1.3"
+      }
+    },
+    {
+      "code": "4.3.1.4",
+      "title": "Fungal diseases",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.3",
+      "topicTitle": "Infection and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.3.1.4"
+      }
+    },
+    {
+      "code": "4.3.1.5",
+      "title": "Protist diseases",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.3",
+      "topicTitle": "Infection and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.3.1.5"
+      }
+    },
+    {
+      "code": "4.3.1.6",
+      "title": "Human defence systems",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.3",
+      "topicTitle": "Infection and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.3.1.6"
+      }
+    },
+    {
+      "code": "4.3.1.7",
+      "title": "Vaccination",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.3",
+      "topicTitle": "Infection and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.3.1.7"
+      }
+    },
+    {
+      "code": "4.3.1.8",
+      "title": "Antibiotics and painkillers",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.3",
+      "topicTitle": "Infection and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.3.1.8"
+      }
+    },
+    {
+      "code": "4.3.1.9",
+      "title": "Discovery and development of drugs",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.3",
+      "topicTitle": "Infection and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.3.1.9"
+      }
+    },
+    {
+      "code": "4.4.1.1",
+      "title": "Photosynthetic reaction",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.4",
+      "topicTitle": "Bioenergetics",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.4.1.1"
+      }
+    },
+    {
+      "code": "4.4.1.2",
+      "title": "Rate of photosynthesis",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.4",
+      "topicTitle": "Bioenergetics",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.4.1.2"
+      }
+    },
+    {
+      "code": "4.4.1.3",
+      "title": "Uses of glucose from photosynthesis",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.4",
+      "topicTitle": "Bioenergetics",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.4.1.3"
+      }
+    },
+    {
+      "code": "4.4.2.1",
+      "title": "Aerobic and anaerobic respiration",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.4",
+      "topicTitle": "Bioenergetics",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.4.2.1"
+      }
+    },
+    {
+      "code": "4.4.2.2",
+      "title": "Response to exercise",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.4",
+      "topicTitle": "Bioenergetics",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.4.2.2"
+      }
+    },
+    {
+      "code": "4.4.2.3",
+      "title": "Metabolism",
+      "subject": "biology",
+      "paper": "B1",
+      "topic": "4.4",
+      "topicTitle": "Bioenergetics",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.4.2.3"
+      }
+    },
+    {
+      "code": "4.5.1",
+      "title": "Homeostasis",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.5",
+      "topicTitle": "Homeostasis and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.5.1"
+      }
+    },
+    {
+      "code": "4.5.2",
+      "title": "The human nervous system",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.5",
+      "topicTitle": "Homeostasis and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.5.2"
+      }
+    },
+    {
+      "code": "4.5.3.1",
+      "title": "Human endocrine system",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.5",
+      "topicTitle": "Homeostasis and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.5.3.1"
+      }
+    },
+    {
+      "code": "4.5.3.2",
+      "title": "Control of blood glucose concentration",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.5",
+      "topicTitle": "Homeostasis and response",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.5.3.2"
+      }
+    },
+    {
+      "code": "4.5.3.3",
+      "title": "Hormones in human reproduction",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.5",
+      "topicTitle": "Homeostasis and response",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.5.3.3"
+      }
+    },
+    {
+      "code": "4.5.3.4",
+      "title": "Contraception",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.5",
+      "topicTitle": "Homeostasis and response",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.5.3.4"
+      }
+    },
+    {
+      "code": "4.5.3.5",
+      "title": "The use of hormones to treat infertility",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.5",
+      "topicTitle": "Homeostasis and response",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.5.3.5"
+      }
+    },
+    {
+      "code": "4.5.3.6",
+      "title": "Feedback systems",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.5",
+      "topicTitle": "Homeostasis and response",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.5.3.6"
+      }
+    },
+    {
+      "code": "4.6.1.1",
+      "title": "Sexual and asexual reproduction",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.1.1"
+      }
+    },
+    {
+      "code": "4.6.1.2",
+      "title": "Meiosis",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.1.2"
+      }
+    },
+    {
+      "code": "4.6.1.3",
+      "title": "DNA and the genome",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.1.3"
+      }
+    },
+    {
+      "code": "4.6.1.4",
+      "title": "Genetic inheritance",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.1.4"
+      }
+    },
+    {
+      "code": "4.6.1.5",
+      "title": "Inherited disorders",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.1.5"
+      }
+    },
+    {
+      "code": "4.6.1.6",
+      "title": "Sex determination",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.1.6"
+      }
+    },
+    {
+      "code": "4.6.2.1",
+      "title": "Variation",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.2.1"
+      }
+    },
+    {
+      "code": "4.6.2.2",
+      "title": "Evolution",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.2.2"
+      }
+    },
+    {
+      "code": "4.6.2.3",
+      "title": "Selective breeding",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.2.3"
+      }
+    },
+    {
+      "code": "4.6.2.4",
+      "title": "Genetic engineering",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.2.4"
+      }
+    },
+    {
+      "code": "4.6.3.1",
+      "title": "Evidence for evolution",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.3.1"
+      }
+    },
+    {
+      "code": "4.6.3.2",
+      "title": "Fossils",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.3.2"
+      }
+    },
+    {
+      "code": "4.6.3.3",
+      "title": "Extinction",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.3.3"
+      }
+    },
+    {
+      "code": "4.6.3.4",
+      "title": "Resistant bacteria",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.3.4"
+      }
+    },
+    {
+      "code": "4.6.4",
+      "title": "Classification of living organisms",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.6",
+      "topicTitle": "Inheritance, variation and evolution",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.6.4"
+      }
+    },
+    {
+      "code": "4.7.1.1",
+      "title": "Communities",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.1.1"
+      }
+    },
+    {
+      "code": "4.7.1.2",
+      "title": "Abiotic factors",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.1.2"
+      }
+    },
+    {
+      "code": "4.7.1.3",
+      "title": "Biotic factors",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.1.3"
+      }
+    },
+    {
+      "code": "4.7.1.4",
+      "title": "Adaptations",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.1.4"
+      }
+    },
+    {
+      "code": "4.7.2.1",
+      "title": "Levels of organisation",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.2.1"
+      }
+    },
+    {
+      "code": "4.7.2.2",
+      "title": "How materials are cycled",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.2.2"
+      }
+    },
+    {
+      "code": "4.7.3.1",
+      "title": "Biodiversity",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.3.1"
+      }
+    },
+    {
+      "code": "4.7.3.2",
+      "title": "Waste management",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.3.2"
+      }
+    },
+    {
+      "code": "4.7.3.3",
+      "title": "Land use",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.3.3"
+      }
+    },
+    {
+      "code": "4.7.3.4",
+      "title": "Deforestation",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.3.4"
+      }
+    },
+    {
+      "code": "4.7.3.5",
+      "title": "Global warming",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.3.5"
+      }
+    },
+    {
+      "code": "4.7.3.6",
+      "title": "Maintaining biodiversity",
+      "subject": "biology",
+      "paper": "B2",
+      "topic": "4.7",
+      "topicTitle": "Ecology",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "refsByCourse": {
+        "8464": "4.7.3.6"
+      }
+    },
+    {
+      "code": "5.1.1.1",
+      "title": "Atoms, elements and compounds",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.1.1"
+      }
+    },
+    {
+      "code": "5.1.1.2",
+      "title": "Mixtures",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.1.2"
+      }
+    },
+    {
+      "code": "5.1.1.3",
+      "title": "The development of the model of the atom",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.1.3"
+      }
+    },
+    {
+      "code": "5.1.1.4",
+      "title": "Relative electrical charges of subatomic particles",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.1.4"
+      }
+    },
+    {
+      "code": "5.1.1.5",
+      "title": "Size and mass of atoms",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.1.5"
+      }
+    },
+    {
+      "code": "5.1.1.6",
+      "title": "Relative atomic mass",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.1.6"
+      }
+    },
+    {
+      "code": "5.1.1.7",
+      "title": "Electronic structure",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.1.7"
+      }
+    },
+    {
+      "code": "5.1.2.1",
+      "title": "The periodic table",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.2.1"
+      }
+    },
+    {
+      "code": "5.1.2.2",
+      "title": "Development of the periodic table",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.2.2"
+      }
+    },
+    {
+      "code": "5.1.2.3",
+      "title": "Metals and non-metals",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.2.3"
+      }
+    },
+    {
+      "code": "5.1.2.4",
+      "title": "Group 0",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.2.4"
+      }
+    },
+    {
+      "code": "5.1.2.5",
+      "title": "Group 1",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.2.5"
+      }
+    },
+    {
+      "code": "5.1.2.6",
+      "title": "Group 7",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.1",
+      "topicTitle": "Atomic structure and the periodic table",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.1.2.6"
+      }
+    },
+    {
+      "code": "5.2.1.1",
+      "title": "Chemical bonds",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.1.1"
+      }
+    },
+    {
+      "code": "5.2.1.2",
+      "title": "Ionic bonding",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.1.2"
+      }
+    },
+    {
+      "code": "5.2.1.3",
+      "title": "Ionic compounds",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.1.3"
+      }
+    },
+    {
+      "code": "5.2.1.4",
+      "title": "Covalent bonding",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.1.4"
+      }
+    },
+    {
+      "code": "5.2.1.5",
+      "title": "Metallic bonding",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.1.5"
+      }
+    },
+    {
+      "code": "5.2.2.1",
+      "title": "The three states of matter",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.2.1"
+      }
+    },
+    {
+      "code": "5.2.2.2",
+      "title": "State symbols",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.2.2"
+      }
+    },
+    {
+      "code": "5.2.2.3",
+      "title": "Properties of ionic compounds",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.2.3"
+      }
+    },
+    {
+      "code": "5.2.2.4",
+      "title": "Properties of small molecules",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.2.4"
+      }
+    },
+    {
+      "code": "5.2.2.5",
+      "title": "Polymers",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.2.5"
+      }
+    },
+    {
+      "code": "5.2.2.6",
+      "title": "Giant covalent structures",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.2.6"
+      }
+    },
+    {
+      "code": "5.2.2.7",
+      "title": "Properties of metals and alloys",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.2.7"
+      }
+    },
+    {
+      "code": "5.2.2.8",
+      "title": "Metals as conductors",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.2.8"
+      }
+    },
+    {
+      "code": "5.2.3.1",
+      "title": "Diamond",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.3.1"
+      }
+    },
+    {
+      "code": "5.2.3.2",
+      "title": "Graphite",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.3.2"
+      }
+    },
+    {
+      "code": "5.2.3.3",
+      "title": "Graphene and fullerenes",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.2",
+      "topicTitle": "Bonding, structure, and the properties of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.2.3.3"
+      }
+    },
+    {
+      "code": "5.3.1.1",
+      "title": "Conservation of mass and balanced chemical equations",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.3",
+      "topicTitle": "Quantitative chemistry",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.3.1.1"
+      }
+    },
+    {
+      "code": "5.3.1.2",
+      "title": "Relative formula mass",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.3",
+      "topicTitle": "Quantitative chemistry",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.3.1.2"
+      }
+    },
+    {
+      "code": "5.3.1.3",
+      "title": "Mass changes when a reactant or product is a gas",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.3",
+      "topicTitle": "Quantitative chemistry",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.3.1.3"
+      }
+    },
+    {
+      "code": "5.3.1.4",
+      "title": "Chemical measurements",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.3",
+      "topicTitle": "Quantitative chemistry",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.3.1.4"
+      }
+    },
+    {
+      "code": "5.3.2.1",
+      "title": "Moles",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.3",
+      "topicTitle": "Quantitative chemistry",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.3.2.1"
+      }
+    },
+    {
+      "code": "5.3.2.2",
+      "title": "Amounts of substances in equations",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.3",
+      "topicTitle": "Quantitative chemistry",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.3.2.2"
+      }
+    },
+    {
+      "code": "5.3.2.3",
+      "title": "Using moles to balance equations",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.3",
+      "topicTitle": "Quantitative chemistry",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.3.2.3"
+      }
+    },
+    {
+      "code": "5.3.2.4",
+      "title": "Limiting reactants",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.3",
+      "topicTitle": "Quantitative chemistry",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.3.2.4"
+      }
+    },
+    {
+      "code": "5.3.2.5",
+      "title": "Concentration of solutions",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.3",
+      "topicTitle": "Quantitative chemistry",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.3.2.5"
+      }
+    },
+    {
+      "code": "5.4.1.1",
+      "title": "Metal oxides",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.1.1"
+      }
+    },
+    {
+      "code": "5.4.1.2",
+      "title": "The reactivity series",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.1.2"
+      }
+    },
+    {
+      "code": "5.4.1.3",
+      "title": "Extraction of metals and reduction",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.1.3"
+      }
+    },
+    {
+      "code": "5.4.1.4",
+      "title": "Oxidation and reduction in terms of electrons",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.1.4"
+      }
+    },
+    {
+      "code": "5.4.2.1",
+      "title": "Reactions of acids with metals",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.2.1"
+      }
+    },
+    {
+      "code": "5.4.2.2",
+      "title": "Neutralisation of acids and salt production",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.2.2"
+      }
+    },
+    {
+      "code": "5.4.2.3",
+      "title": "Soluble salts",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.2.3"
+      }
+    },
+    {
+      "code": "5.4.2.4",
+      "title": "The pH scale and neutralisation",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.2.4"
+      }
+    },
+    {
+      "code": "5.4.2.5",
+      "title": "Strong and weak acids",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.2.5"
+      }
+    },
+    {
+      "code": "5.4.3.1",
+      "title": "The process of electrolysis",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.3.1"
+      }
+    },
+    {
+      "code": "5.4.3.2",
+      "title": "Electrolysis of molten ionic compounds",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.3.2"
+      }
+    },
+    {
+      "code": "5.4.3.3",
+      "title": "Using electrolysis to extract metals",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.3.3"
+      }
+    },
+    {
+      "code": "5.4.3.4",
+      "title": "Electrolysis of aqueous solutions",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.3.4"
+      }
+    },
+    {
+      "code": "5.4.3.5",
+      "title": "Representation of reactions at electrodes as half equations",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.4",
+      "topicTitle": "Chemical changes",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.4.3.5"
+      }
+    },
+    {
+      "code": "5.5.1.1",
+      "title": "Energy transfer during exothermic and endothermic reactions",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.5",
+      "topicTitle": "Energy changes",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.5.1.1"
+      }
+    },
+    {
+      "code": "5.5.1.2",
+      "title": "Reaction profiles",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.5",
+      "topicTitle": "Energy changes",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.5.1.2"
+      }
+    },
+    {
+      "code": "5.5.1.3",
+      "title": "The energy change of reactions",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topic": "5.5",
+      "topicTitle": "Energy changes",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.5.1.3"
+      }
+    },
+    {
+      "code": "5.6.1.1",
+      "title": "Calculating rates of reactions",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.6",
+      "topicTitle": "The rate and extent of chemical change",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.6.1.1"
+      }
+    },
+    {
+      "code": "5.6.1.2",
+      "title": "Factors which affect the rates of chemical reactions",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.6",
+      "topicTitle": "The rate and extent of chemical change",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.6.1.2"
+      }
+    },
+    {
+      "code": "5.6.1.3",
+      "title": "Collision theory and activation energy",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.6",
+      "topicTitle": "The rate and extent of chemical change",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.6.1.3"
+      }
+    },
+    {
+      "code": "5.6.1.4",
+      "title": "Catalysts",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.6",
+      "topicTitle": "The rate and extent of chemical change",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.6.1.4"
+      }
+    },
+    {
+      "code": "5.6.2.1",
+      "title": "Reversible reactions",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.6",
+      "topicTitle": "The rate and extent of chemical change",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.6.2.1"
+      }
+    },
+    {
+      "code": "5.6.2.2",
+      "title": "Energy changes and reversible reactions",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.6",
+      "topicTitle": "The rate and extent of chemical change",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.6.2.2"
+      }
+    },
+    {
+      "code": "5.6.2.3",
+      "title": "Equilibrium",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.6",
+      "topicTitle": "The rate and extent of chemical change",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.6.2.3"
+      }
+    },
+    {
+      "code": "5.6.2.4",
+      "title": "The effect of changing conditions on equilibrium",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.6",
+      "topicTitle": "The rate and extent of chemical change",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.6.2.4"
+      }
+    },
+    {
+      "code": "5.6.2.5",
+      "title": "The effect of changing concentration",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.6",
+      "topicTitle": "The rate and extent of chemical change",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.6.2.5"
+      }
+    },
+    {
+      "code": "5.6.2.6",
+      "title": "The effect of temperature changes on equilibrium",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.6",
+      "topicTitle": "The rate and extent of chemical change",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.6.2.6"
+      }
+    },
+    {
+      "code": "5.6.2.7",
+      "title": "The effect of pressure changes on equilibrium",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.6",
+      "topicTitle": "The rate and extent of chemical change",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.6.2.7"
+      }
+    },
+    {
+      "code": "5.7.1.1",
+      "title": "Crude oil, hydrocarbons and alkanes",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.7",
+      "topicTitle": "Organic chemistry",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.7.1.1"
+      }
+    },
+    {
+      "code": "5.7.1.2",
+      "title": "Fractional distillation and petrochemicals",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.7",
+      "topicTitle": "Organic chemistry",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.7.1.2"
+      }
+    },
+    {
+      "code": "5.7.1.3",
+      "title": "Properties of hydrocarbons",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.7",
+      "topicTitle": "Organic chemistry",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.7.1.3"
+      }
+    },
+    {
+      "code": "5.7.1.4",
+      "title": "Cracking and alkenes",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.7",
+      "topicTitle": "Organic chemistry",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.7.1.4"
+      }
+    },
+    {
+      "code": "5.8.1.1",
+      "title": "Pure substances",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.8",
+      "topicTitle": "Chemical analysis",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.8.1.1"
+      }
+    },
+    {
+      "code": "5.8.1.2",
+      "title": "Formulations",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.8",
+      "topicTitle": "Chemical analysis",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.8.1.2"
+      }
+    },
+    {
+      "code": "5.8.1.3",
+      "title": "Chromatography",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.8",
+      "topicTitle": "Chemical analysis",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.8.1.3"
+      }
+    },
+    {
+      "code": "5.8.2.1",
+      "title": "Test for hydrogen",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.8",
+      "topicTitle": "Chemical analysis",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.8.2.1"
+      }
+    },
+    {
+      "code": "5.8.2.2",
+      "title": "Test for oxygen",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.8",
+      "topicTitle": "Chemical analysis",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.8.2.2"
+      }
+    },
+    {
+      "code": "5.8.2.3",
+      "title": "Test for carbon dioxide",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.8",
+      "topicTitle": "Chemical analysis",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.8.2.3"
+      }
+    },
+    {
+      "code": "5.8.2.4",
+      "title": "Test for chlorine",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.8",
+      "topicTitle": "Chemical analysis",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.8.2.4"
+      }
+    },
+    {
+      "code": "5.9.1.1",
+      "title": "The proportions of different gases in the atmosphere",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.9",
+      "topicTitle": "Chemistry of the atmosphere",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.9.1.1"
+      }
+    },
+    {
+      "code": "5.9.1.2",
+      "title": "The Earth's early atmosphere",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.9",
+      "topicTitle": "Chemistry of the atmosphere",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.9.1.2"
+      }
+    },
+    {
+      "code": "5.9.1.3",
+      "title": "How oxygen increased",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.9",
+      "topicTitle": "Chemistry of the atmosphere",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.9.1.3"
+      }
+    },
+    {
+      "code": "5.9.1.4",
+      "title": "How carbon dioxide decreased",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.9",
+      "topicTitle": "Chemistry of the atmosphere",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.9.1.4"
+      }
+    },
+    {
+      "code": "5.9.2.1",
+      "title": "Greenhouse gases",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.9",
+      "topicTitle": "Chemistry of the atmosphere",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.9.2.1"
+      }
+    },
+    {
+      "code": "5.9.2.2",
+      "title": "Human activities which contribute to an increase in greenhouse gases",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.9",
+      "topicTitle": "Chemistry of the atmosphere",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.9.2.2"
+      }
+    },
+    {
+      "code": "5.9.2.3",
+      "title": "Global climate change",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.9",
+      "topicTitle": "Chemistry of the atmosphere",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.9.2.3"
+      }
+    },
+    {
+      "code": "5.9.2.4",
+      "title": "The carbon footprint and its reduction",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.9",
+      "topicTitle": "Chemistry of the atmosphere",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.9.2.4"
+      }
+    },
+    {
+      "code": "5.9.3.1",
+      "title": "Atmospheric pollutants from fuels",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.9",
+      "topicTitle": "Chemistry of the atmosphere",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.9.3.1"
+      }
+    },
+    {
+      "code": "5.9.3.2",
+      "title": "Properties and effects of atmospheric pollutants",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.9",
+      "topicTitle": "Chemistry of the atmosphere",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.9.3.2"
+      }
+    },
+    {
+      "code": "5.10.1.1",
+      "title": "Using the Earth's resources and sustainable development",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.10",
+      "topicTitle": "Using resources",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.10.1.1"
+      }
+    },
+    {
+      "code": "5.10.1.2",
+      "title": "Potable water",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.10",
+      "topicTitle": "Using resources",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.10.1.2"
+      }
+    },
+    {
+      "code": "5.10.1.3",
+      "title": "Waste water treatment",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.10",
+      "topicTitle": "Using resources",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.10.1.3"
+      }
+    },
+    {
+      "code": "5.10.1.4",
+      "title": "Alternative methods of extracting metals",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.10",
+      "topicTitle": "Using resources",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.10.1.4"
+      }
+    },
+    {
+      "code": "5.10.2.1",
+      "title": "Life cycle assessment",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.10",
+      "topicTitle": "Using resources",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.10.2.1"
+      }
+    },
+    {
+      "code": "5.10.2.2",
+      "title": "Ways of reducing the use of resources",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topic": "5.10",
+      "topicTitle": "Using resources",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "refsByCourse": {
+        "8464": "5.10.2.2"
+      }
+    },
+    {
+      "code": "6.1.1.1",
+      "title": "Energy stores and systems",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.1",
+      "topicTitle": "Energy",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.1.1.1"
+      }
+    },
+    {
+      "code": "6.1.1.2",
+      "title": "Changes in energy",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.1",
+      "topicTitle": "Energy",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.1.1.2"
+      }
+    },
+    {
+      "code": "6.1.1.3",
+      "title": "Energy changes in systems",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.1",
+      "topicTitle": "Energy",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.1.1.3"
+      }
+    },
+    {
+      "code": "6.1.1.4",
+      "title": "Power",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.1",
+      "topicTitle": "Energy",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.1.1.4"
+      }
+    },
+    {
+      "code": "6.1.2.1",
+      "title": "Energy transfers in a system",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.1",
+      "topicTitle": "Energy",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.1.2.1"
+      }
+    },
+    {
+      "code": "6.1.2.2",
+      "title": "Efficiency",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.1",
+      "topicTitle": "Energy",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.1.2.2"
+      }
+    },
+    {
+      "code": "6.1.3",
+      "title": "National and global energy resources",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.1",
+      "topicTitle": "Energy",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.1.3"
+      }
+    },
+    {
+      "code": "6.2.1.1",
+      "title": "Standard circuit diagram symbols",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.2",
+      "topicTitle": "Electricity",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.2.1.1"
+      }
+    },
+    {
+      "code": "6.2.1.2",
+      "title": "Electrical charge and current",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.2",
+      "topicTitle": "Electricity",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.2.1.2"
+      }
+    },
+    {
+      "code": "6.2.1.3",
+      "title": "Current, resistance and potential difference",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.2",
+      "topicTitle": "Electricity",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.2.1.3"
+      }
+    },
+    {
+      "code": "6.2.1.4",
+      "title": "Resistors",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.2",
+      "topicTitle": "Electricity",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.2.1.4"
+      }
+    },
+    {
+      "code": "6.2.2",
+      "title": "Series and parallel circuits",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.2",
+      "topicTitle": "Electricity",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.2.2"
+      }
+    },
+    {
+      "code": "6.2.3.1",
+      "title": "Direct and alternating potential difference",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.2",
+      "topicTitle": "Electricity",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.2.3.1"
+      }
+    },
+    {
+      "code": "6.2.3.2",
+      "title": "Mains electricity",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.2",
+      "topicTitle": "Electricity",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.2.3.2"
+      }
+    },
+    {
+      "code": "6.2.4.1",
+      "title": "Power",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.2",
+      "topicTitle": "Electricity",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.2.4.1"
+      }
+    },
+    {
+      "code": "6.2.4.2",
+      "title": "Energy transfers in everyday appliances",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.2",
+      "topicTitle": "Electricity",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.2.4.2"
+      }
+    },
+    {
+      "code": "6.2.4.3",
+      "title": "The National Grid",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.2",
+      "topicTitle": "Electricity",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.2.4.3"
+      }
+    },
+    {
+      "code": "6.3.1.1",
+      "title": "Density of materials",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.3",
+      "topicTitle": "Particle model of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.3.1.1"
+      }
+    },
+    {
+      "code": "6.3.1.2",
+      "title": "Changes of state",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.3",
+      "topicTitle": "Particle model of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.3.1.2"
+      }
+    },
+    {
+      "code": "6.3.2.1",
+      "title": "Internal energy",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.3",
+      "topicTitle": "Particle model of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.3.2.1"
+      }
+    },
+    {
+      "code": "6.3.2.2",
+      "title": "Temperature changes in a system and specific heat capacity",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.3",
+      "topicTitle": "Particle model of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.3.2.2"
+      }
+    },
+    {
+      "code": "6.3.2.3",
+      "title": "Changes of heat and specific latent heat",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.3",
+      "topicTitle": "Particle model of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.3.2.3"
+      }
+    },
+    {
+      "code": "6.3.3.1",
+      "title": "Particle motion in gases",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.3",
+      "topicTitle": "Particle model of matter",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.3.3.1"
+      }
+    },
+    {
+      "code": "6.4.1.1",
+      "title": "The structure of an atom",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.4",
+      "topicTitle": "Atomic structure",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.4.1.1"
+      }
+    },
+    {
+      "code": "6.4.1.2",
+      "title": "Mass number, atomic number and isotopes",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.4",
+      "topicTitle": "Atomic structure",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.4.1.2"
+      }
+    },
+    {
+      "code": "6.4.1.3",
+      "title": "The development of the model of the atom",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.4",
+      "topicTitle": "Atomic structure",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.4.1.3"
+      }
+    },
+    {
+      "code": "6.4.2.1",
+      "title": "Radioactive decay and nuclear radiation",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.4",
+      "topicTitle": "Atomic structure",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.4.2.1"
+      }
+    },
+    {
+      "code": "6.4.2.2",
+      "title": "Nuclear equations",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.4",
+      "topicTitle": "Atomic structure",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.4.2.2"
+      }
+    },
+    {
+      "code": "6.4.2.3",
+      "title": "Half-lives and the random nature of radioactive decay",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.4",
+      "topicTitle": "Atomic structure",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.4.2.3"
+      }
+    },
+    {
+      "code": "6.4.2.4",
+      "title": "Radioactive contamination",
+      "subject": "physics",
+      "paper": "P1",
+      "topic": "6.4",
+      "topicTitle": "Atomic structure",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.4.2.4"
+      }
+    },
+    {
+      "code": "6.5.1.1",
+      "title": "Scalar and vector quantities",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.1.1"
+      }
+    },
+    {
+      "code": "6.5.1.2",
+      "title": "Contact and non-contact forces",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.1.2"
+      }
+    },
+    {
+      "code": "6.5.1.3",
+      "title": "Gravity",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.1.3"
+      }
+    },
+    {
+      "code": "6.5.1.4",
+      "title": "Resultant forces",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.1.4"
+      }
+    },
+    {
+      "code": "6.5.2",
+      "title": "Work done and energy transfer",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.2"
+      }
+    },
+    {
+      "code": "6.5.3",
+      "title": "Forces and elasticity",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.3"
+      }
+    },
+    {
+      "code": "6.5.4.1.1",
+      "title": "Distance and displacement",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.1.1"
+      }
+    },
+    {
+      "code": "6.5.4.1.2",
+      "title": "Speed",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.1.2"
+      }
+    },
+    {
+      "code": "6.5.4.1.3",
+      "title": "Velocity",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.1.3"
+      }
+    },
+    {
+      "code": "6.5.4.1.4",
+      "title": "The distance-time relationship",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.1.4"
+      }
+    },
+    {
+      "code": "6.5.4.1.5",
+      "title": "Acceleration",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.1.5"
+      }
+    },
+    {
+      "code": "6.5.4.2.1",
+      "title": "Newton's First Law",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.2.1"
+      }
+    },
+    {
+      "code": "6.5.4.2.2",
+      "title": "Newton's Second Law",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.2.2"
+      }
+    },
+    {
+      "code": "6.5.4.2.3",
+      "title": "Newton's Third Law",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.2.3"
+      }
+    },
+    {
+      "code": "6.5.4.3.1",
+      "title": "Stopping distance",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.3.1"
+      }
+    },
+    {
+      "code": "6.5.4.3.2",
+      "title": "Reaction time",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.3.2"
+      }
+    },
+    {
+      "code": "6.5.4.3.3",
+      "title": "Factors affecting braking distance 1",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.3.3"
+      }
+    },
+    {
+      "code": "6.5.4.3.4",
+      "title": "Factors affecting braking distance 2",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.4.3.4"
+      }
+    },
+    {
+      "code": "6.5.5.1",
+      "title": "Momentum is a property of moving objects",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.5.1"
+      }
+    },
+    {
+      "code": "6.5.5.2",
+      "title": "Conservation of momentum",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.5",
+      "topicTitle": "Forces",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.5.5.2"
+      }
+    },
+    {
+      "code": "6.6.1.1",
+      "title": "Transverse and longitudinal waves",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.6",
+      "topicTitle": "Waves",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.6.1.1"
+      }
+    },
+    {
+      "code": "6.6.1.2",
+      "title": "Properties of waves",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.6",
+      "topicTitle": "Waves",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.6.1.2"
+      }
+    },
+    {
+      "code": "6.6.2.1",
+      "title": "Types of electromagnetic waves",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.6",
+      "topicTitle": "Waves",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.6.2.1"
+      }
+    },
+    {
+      "code": "6.6.2.2",
+      "title": "Properties of electromagnetic waves 1",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.6",
+      "topicTitle": "Waves",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.6.2.2"
+      }
+    },
+    {
+      "code": "6.6.2.3",
+      "title": "Properties of electromagnetic waves 2",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.6",
+      "topicTitle": "Waves",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.6.2.3"
+      }
+    },
+    {
+      "code": "6.6.2.4",
+      "title": "Uses and applications of electromagnetic waves",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.6",
+      "topicTitle": "Waves",
+      "htOnly": "partial",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.6.2.4"
+      }
+    },
+    {
+      "code": "6.7.1.1",
+      "title": "Poles of a magnet",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.7",
+      "topicTitle": "Magnetism and electromagnetism",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.7.1.1"
+      }
+    },
+    {
+      "code": "6.7.1.2",
+      "title": "Magnetic fields",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.7",
+      "topicTitle": "Magnetism and electromagnetism",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.7.1.2"
+      }
+    },
+    {
+      "code": "6.7.2.1",
+      "title": "Electromagnetism",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.7",
+      "topicTitle": "Magnetism and electromagnetism",
+      "htOnly": "none",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.7.2.1"
+      }
+    },
+    {
+      "code": "6.7.2.2",
+      "title": "Fleming's left-hand rule",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.7",
+      "topicTitle": "Magnetism and electromagnetism",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.7.2.2"
+      }
+    },
+    {
+      "code": "6.7.2.3",
+      "title": "Electric motors",
+      "subject": "physics",
+      "paper": "P2",
+      "topic": "6.7",
+      "topicTitle": "Magnetism and electromagnetism",
+      "htOnly": "all",
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "refsByCourse": {
+        "8464": "6.7.2.3"
+      }
+    }
+  ],
+  "units": [
+    {
+      "unitId": "B01",
+      "title": "Cells and microscopy",
+      "subject": "biology",
+      "paper": "B1",
+      "topicCodes": [
+        "4.1.1.1",
+        "4.1.1.2",
+        "4.1.1.5"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B02",
+      "title": "Specialisation, mitosis and stem cells",
+      "subject": "biology",
+      "paper": "B1",
+      "topicCodes": [
+        "4.1.1.3",
+        "4.1.1.4",
+        "4.1.2.1",
+        "4.1.2.2",
+        "4.1.2.3"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B03",
+      "title": "Diffusion, osmosis and active transport",
+      "subject": "biology",
+      "paper": "B1",
+      "topicCodes": [
+        "4.1.3.1",
+        "4.1.3.2",
+        "4.1.3.3"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B04",
+      "title": "Digestion and enzymes",
+      "subject": "biology",
+      "paper": "B1",
+      "topicCodes": [
+        "4.2.1",
+        "4.2.2.1"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B05",
+      "title": "Heart, blood and blood vessels",
+      "subject": "biology",
+      "paper": "B1",
+      "topicCodes": [
+        "4.2.2.2",
+        "4.2.2.3"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B06",
+      "title": "Non-communicable disease and CHD",
+      "subject": "biology",
+      "paper": "B1",
+      "topicCodes": [
+        "4.2.2.4",
+        "4.2.2.5",
+        "4.2.2.6",
+        "4.2.2.7"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B07",
+      "title": "Plant tissues and transport",
+      "subject": "biology",
+      "paper": "B1",
+      "topicCodes": [
+        "4.2.3.1",
+        "4.2.3.2"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B08",
+      "title": "Pathogens and communicable disease",
+      "subject": "biology",
+      "paper": "B1",
+      "topicCodes": [
+        "4.3.1.1",
+        "4.3.1.2",
+        "4.3.1.3",
+        "4.3.1.4",
+        "4.3.1.5"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B09",
+      "title": "Defences, vaccination and drugs",
+      "subject": "biology",
+      "paper": "B1",
+      "topicCodes": [
+        "4.3.1.6",
+        "4.3.1.7",
+        "4.3.1.8",
+        "4.3.1.9"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B10",
+      "title": "Photosynthesis",
+      "subject": "biology",
+      "paper": "B1",
+      "topicCodes": [
+        "4.4.1.1",
+        "4.4.1.2",
+        "4.4.1.3"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B11",
+      "title": "Respiration and metabolism",
+      "subject": "biology",
+      "paper": "B1",
+      "topicCodes": [
+        "4.4.2.1",
+        "4.4.2.2",
+        "4.4.2.3"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B12",
+      "title": "Homeostasis and the nervous system",
+      "subject": "biology",
+      "paper": "B2",
+      "topicCodes": [
+        "4.5.1",
+        "4.5.2"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B13",
+      "title": "Hormones, blood glucose and reproduction",
+      "subject": "biology",
+      "paper": "B2",
+      "topicCodes": [
+        "4.5.3.1",
+        "4.5.3.2",
+        "4.5.3.3",
+        "4.5.3.4",
+        "4.5.3.5",
+        "4.5.3.6"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B14",
+      "title": "Reproduction, DNA and inheritance",
+      "subject": "biology",
+      "paper": "B2",
+      "topicCodes": [
+        "4.6.1.1",
+        "4.6.1.2",
+        "4.6.1.3",
+        "4.6.1.4",
+        "4.6.1.5",
+        "4.6.1.6"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B15",
+      "title": "Variation, evolution and classification",
+      "subject": "biology",
+      "paper": "B2",
+      "topicCodes": [
+        "4.6.2.1",
+        "4.6.2.2",
+        "4.6.2.3",
+        "4.6.2.4",
+        "4.6.3.1",
+        "4.6.3.2",
+        "4.6.3.3",
+        "4.6.3.4",
+        "4.6.4"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B16",
+      "title": "Ecosystems and material cycles",
+      "subject": "biology",
+      "paper": "B2",
+      "topicCodes": [
+        "4.7.1.1",
+        "4.7.1.2",
+        "4.7.1.3",
+        "4.7.1.4",
+        "4.7.2.1",
+        "4.7.2.2"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "B17",
+      "title": "Biodiversity and human impact",
+      "subject": "biology",
+      "paper": "B2",
+      "topicCodes": [
+        "4.7.3.1",
+        "4.7.3.2",
+        "4.7.3.3",
+        "4.7.3.4",
+        "4.7.3.5",
+        "4.7.3.6"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8461"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C01",
+      "title": "Atoms, mixtures and the model of the atom",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topicCodes": [
+        "5.1.1.1",
+        "5.1.1.2",
+        "5.1.1.3",
+        "5.1.1.4",
+        "5.1.1.5",
+        "5.1.1.6"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C02",
+      "title": "Electronic structure and the periodic table",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topicCodes": [
+        "5.1.1.7",
+        "5.1.2.1",
+        "5.1.2.2",
+        "5.1.2.3",
+        "5.1.2.4",
+        "5.1.2.5",
+        "5.1.2.6"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C03",
+      "title": "Ionic, covalent and metallic bonding",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topicCodes": [
+        "5.2.1.1",
+        "5.2.1.2",
+        "5.2.1.3",
+        "5.2.1.4",
+        "5.2.1.5"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C04",
+      "title": "Structure, properties and carbon",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topicCodes": [
+        "5.2.2.1",
+        "5.2.2.2",
+        "5.2.2.3",
+        "5.2.2.4",
+        "5.2.2.5",
+        "5.2.2.6",
+        "5.2.2.7",
+        "5.2.2.8",
+        "5.2.3.1",
+        "5.2.3.2",
+        "5.2.3.3"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C05",
+      "title": "Conservation of mass, Mr and concentration",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topicCodes": [
+        "5.3.1.1",
+        "5.3.1.2",
+        "5.3.1.3",
+        "5.3.1.4",
+        "5.3.2.5"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C06",
+      "title": "Moles and limiting reactants (HT)",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topicCodes": [
+        "5.3.2.1",
+        "5.3.2.2",
+        "5.3.2.3",
+        "5.3.2.4"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "H",
+      "containsHtOnly": true,
+      "entirelyHtOnly": true
+    },
+    {
+      "unitId": "C07",
+      "title": "Reactivity, extraction and redox",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topicCodes": [
+        "5.4.1.1",
+        "5.4.1.2",
+        "5.4.1.3",
+        "5.4.1.4"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C08",
+      "title": "Acids, salts and pH",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topicCodes": [
+        "5.4.2.1",
+        "5.4.2.2",
+        "5.4.2.3",
+        "5.4.2.4",
+        "5.4.2.5"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C09",
+      "title": "Electrolysis",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topicCodes": [
+        "5.4.3.1",
+        "5.4.3.2",
+        "5.4.3.3",
+        "5.4.3.4",
+        "5.4.3.5"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C10",
+      "title": "Energy changes",
+      "subject": "chemistry",
+      "paper": "C1",
+      "topicCodes": [
+        "5.5.1.1",
+        "5.5.1.2",
+        "5.5.1.3"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C11",
+      "title": "Rates of reaction",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topicCodes": [
+        "5.6.1.1",
+        "5.6.1.2",
+        "5.6.1.3",
+        "5.6.1.4"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C12",
+      "title": "Reversible reactions and equilibrium",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topicCodes": [
+        "5.6.2.1",
+        "5.6.2.2",
+        "5.6.2.3",
+        "5.6.2.4",
+        "5.6.2.5",
+        "5.6.2.6",
+        "5.6.2.7"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C13",
+      "title": "Crude oil, fractional distillation and cracking",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topicCodes": [
+        "5.7.1.1",
+        "5.7.1.2",
+        "5.7.1.3",
+        "5.7.1.4"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C14",
+      "title": "Purity, chromatography and gas tests",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topicCodes": [
+        "5.8.1.1",
+        "5.8.1.2",
+        "5.8.1.3",
+        "5.8.2.1",
+        "5.8.2.2",
+        "5.8.2.3",
+        "5.8.2.4"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C15",
+      "title": "The atmosphere and climate change",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topicCodes": [
+        "5.9.1.1",
+        "5.9.1.2",
+        "5.9.1.3",
+        "5.9.1.4",
+        "5.9.2.1",
+        "5.9.2.2",
+        "5.9.2.3",
+        "5.9.2.4",
+        "5.9.3.1",
+        "5.9.3.2"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "C16",
+      "title": "Using resources and potable water",
+      "subject": "chemistry",
+      "paper": "C2",
+      "topicCodes": [
+        "5.10.1.1",
+        "5.10.1.2",
+        "5.10.1.3",
+        "5.10.1.4",
+        "5.10.2.1",
+        "5.10.2.2"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8462"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P01",
+      "title": "Energy stores and energy equations",
+      "subject": "physics",
+      "paper": "P1",
+      "topicCodes": [
+        "6.1.1.1",
+        "6.1.1.2"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P02",
+      "title": "Specific heat capacity, power and efficiency",
+      "subject": "physics",
+      "paper": "P1",
+      "topicCodes": [
+        "6.1.1.3",
+        "6.1.1.4",
+        "6.1.2.1",
+        "6.1.2.2"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P03",
+      "title": "Energy resources",
+      "subject": "physics",
+      "paper": "P1",
+      "topicCodes": [
+        "6.1.3"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P04",
+      "title": "Current, potential difference and resistance",
+      "subject": "physics",
+      "paper": "P1",
+      "topicCodes": [
+        "6.2.1.1",
+        "6.2.1.2",
+        "6.2.1.3",
+        "6.2.1.4"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P05",
+      "title": "Series and parallel circuits",
+      "subject": "physics",
+      "paper": "P1",
+      "topicCodes": [
+        "6.2.2"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P06",
+      "title": "Mains electricity, power and the National Grid",
+      "subject": "physics",
+      "paper": "P1",
+      "topicCodes": [
+        "6.2.3.1",
+        "6.2.3.2",
+        "6.2.4.1",
+        "6.2.4.2",
+        "6.2.4.3"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P07",
+      "title": "Density, changes of state and latent heat",
+      "subject": "physics",
+      "paper": "P1",
+      "topicCodes": [
+        "6.3.1.1",
+        "6.3.1.2",
+        "6.3.2.1",
+        "6.3.2.2",
+        "6.3.2.3",
+        "6.3.3.1"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P08",
+      "title": "Atomic structure and radioactive decay",
+      "subject": "physics",
+      "paper": "P1",
+      "topicCodes": [
+        "6.4.1.1",
+        "6.4.1.2",
+        "6.4.1.3",
+        "6.4.2.1",
+        "6.4.2.2",
+        "6.4.2.3",
+        "6.4.2.4"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P09",
+      "title": "Forces, resultants and work done",
+      "subject": "physics",
+      "paper": "P2",
+      "topicCodes": [
+        "6.5.1.1",
+        "6.5.1.2",
+        "6.5.1.3",
+        "6.5.1.4",
+        "6.5.2"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P10",
+      "title": "Forces and elasticity",
+      "subject": "physics",
+      "paper": "P2",
+      "topicCodes": [
+        "6.5.3"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": false,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P11",
+      "title": "Describing motion and motion graphs",
+      "subject": "physics",
+      "paper": "P2",
+      "topicCodes": [
+        "6.5.4.1.1",
+        "6.5.4.1.2",
+        "6.5.4.1.3",
+        "6.5.4.1.4",
+        "6.5.4.1.5"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P12",
+      "title": "Newton's laws",
+      "subject": "physics",
+      "paper": "P2",
+      "topicCodes": [
+        "6.5.4.2.1",
+        "6.5.4.2.2",
+        "6.5.4.2.3"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P13",
+      "title": "Stopping distances and momentum",
+      "subject": "physics",
+      "paper": "P2",
+      "topicCodes": [
+        "6.5.4.3.1",
+        "6.5.4.3.2",
+        "6.5.4.3.3",
+        "6.5.4.3.4",
+        "6.5.5.1",
+        "6.5.5.2"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P14",
+      "title": "Waves and the electromagnetic spectrum",
+      "subject": "physics",
+      "paper": "P2",
+      "topicCodes": [
+        "6.6.1.1",
+        "6.6.1.2",
+        "6.6.2.1",
+        "6.6.2.2",
+        "6.6.2.3",
+        "6.6.2.4"
+      ],
+      "highYield": true,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    },
+    {
+      "unitId": "P15",
+      "title": "Magnetism and the motor effect",
+      "subject": "physics",
+      "paper": "P2",
+      "topicCodes": [
+        "6.7.1.1",
+        "6.7.1.2",
+        "6.7.2.1",
+        "6.7.2.2",
+        "6.7.2.3"
+      ],
+      "highYield": false,
+      "courses": [
+        "8464",
+        "8463"
+      ],
+      "tierScope": "both",
+      "containsHtOnly": true,
+      "entirelyHtOnly": false
+    }
+  ],
+  "requiredPracticals": [
+    {
+      "practicalId": "RP01",
+      "subject": "biology",
+      "title": "Microscopy",
+      "aim": "Use a light microscope to observe, draw and label plant and animal cells, including a magnification scale.",
+      "courses": [
+        "8461",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 1,
+        "8461": 1
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "4.1.1.2",
+          "4.1.1.5"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP02",
+      "subject": "biology",
+      "title": "Osmosis",
+      "aim": "Investigate the effect of a range of concentrations of salt or sugar solutions on the mass of plant tissue.",
+      "courses": [
+        "8461",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 2,
+        "8461": 3
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "4.1.3.2"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP03",
+      "subject": "biology",
+      "title": "Food tests",
+      "aim": "Use qualitative reagents to test for sugars, starch, proteins and lipids.",
+      "courses": [
+        "8461",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 3,
+        "8461": 4
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "4.2.2.1"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP04",
+      "subject": "biology",
+      "title": "Enzymes",
+      "aim": "Investigate the effect of pH on the rate of reaction of amylase.",
+      "courses": [
+        "8461",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 4,
+        "8461": 5
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "4.2.2.1"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP05",
+      "subject": "biology",
+      "title": "Photosynthesis",
+      "aim": "Investigate the effect of light intensity on the rate of photosynthesis using an aquatic organism such as pondweed.",
+      "courses": [
+        "8461",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 5,
+        "8461": 6
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "4.4.1.2"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP06",
+      "subject": "biology",
+      "title": "Reaction time",
+      "aim": "Plan and carry out an investigation into the effect of a factor on human reaction time.",
+      "courses": [
+        "8461",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 6,
+        "8461": 7
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "4.5.2"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP07",
+      "subject": "biology",
+      "title": "Field investigations",
+      "aim": "Measure the population size of a common species in a habitat using sampling techniques (quadrats, transects).",
+      "courses": [
+        "8461",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 7,
+        "8461": 9
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "4.7.2.1"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP08",
+      "subject": "chemistry",
+      "title": "Making salts",
+      "aim": "Prepare a pure, dry sample of a soluble salt from an insoluble oxide or carbonate.",
+      "courses": [
+        "8462",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 8,
+        "8462": 1
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "5.4.2.3"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP09",
+      "subject": "chemistry",
+      "title": "Electrolysis",
+      "aim": "Investigate what happens when aqueous solutions are electrolysed using inert electrodes.",
+      "courses": [
+        "8462",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 9,
+        "8462": 3
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "5.4.3.4"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP10",
+      "subject": "chemistry",
+      "title": "Temperature changes",
+      "aim": "Investigate the variables that affect temperature changes in reacting solutions.",
+      "courses": [
+        "8462",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 10,
+        "8462": 4
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "5.5.1.1"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP11",
+      "subject": "chemistry",
+      "title": "Rates of reaction",
+      "aim": "Investigate how changes in concentration affect the rates of reactions by measuring gas volume and by a change in colour or turbidity.",
+      "courses": [
+        "8462",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 11,
+        "8462": 5
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "5.6.1.2"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP12",
+      "subject": "chemistry",
+      "title": "Chromatography",
+      "aim": "Investigate how paper chromatography can be used to separate and identify coloured substances, including Rf values.",
+      "courses": [
+        "8462",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 12,
+        "8462": 6
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "5.8.1.3"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP13",
+      "subject": "chemistry",
+      "title": "Water purification",
+      "aim": "Analyse and purify water samples from different sources, including pH, dissolved solids and distillation.",
+      "courses": [
+        "8462",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 13,
+        "8462": 8
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "5.10.1.2"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP14",
+      "subject": "physics",
+      "title": "Specific heat capacity",
+      "aim": "Determine the specific heat capacity of one or more materials.",
+      "courses": [
+        "8463",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 14,
+        "8463": 1
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "6.1.1.3",
+          "6.3.2.2"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP15",
+      "subject": "physics",
+      "title": "Resistance",
+      "aim": "Investigate the factors affecting the resistance of a wire, including length, and of resistor combinations in series and parallel.",
+      "courses": [
+        "8463",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 15,
+        "8463": 3
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "6.2.1.3"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP16",
+      "subject": "physics",
+      "title": "I-V characteristics",
+      "aim": "Investigate the I-V characteristics of a filament lamp, a diode and a resistor at constant temperature.",
+      "courses": [
+        "8463",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 16,
+        "8463": 4
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "6.2.1.4"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP17",
+      "subject": "physics",
+      "title": "Density",
+      "aim": "Determine the densities of regular and irregular solid objects and liquids.",
+      "courses": [
+        "8463",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 17,
+        "8463": 5
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "6.3.1.1"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP18",
+      "subject": "physics",
+      "title": "Force and extension",
+      "aim": "Investigate the relationship between force and extension for a spring.",
+      "courses": [
+        "8463",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 18,
+        "8463": 6
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "6.5.3"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP19",
+      "subject": "physics",
+      "title": "Acceleration",
+      "aim": "Investigate the effect of varying the force on the acceleration of an object of constant mass, and of varying the mass with constant force.",
+      "courses": [
+        "8463",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 19,
+        "8463": 7
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "6.5.4.2.2"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP20",
+      "subject": "physics",
+      "title": "Waves",
+      "aim": "Measure the frequency, wavelength and speed of waves in a ripple tank and waves in a solid.",
+      "courses": [
+        "8463",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 20,
+        "8463": 8
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "6.6.1.2"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP21",
+      "subject": "physics",
+      "title": "Radiation and absorption",
+      "aim": "Investigate how the amount of infrared radiation absorbed or radiated by a surface depends on the nature of that surface.",
+      "courses": [
+        "8463",
+        "8464"
+      ],
+      "tripleOnly": false,
+      "aqaNumberByCourse": {
+        "8464": 21,
+        "8463": 10
+      },
+      "topicCodesByCourse": {
+        "8464": [
+          "6.6.2.2"
+        ]
+      }
+    },
+    {
+      "practicalId": "RP22",
+      "subject": "biology",
+      "title": "Microbiology",
+      "aim": "Investigate the effect of antiseptics or antibiotics on bacterial growth using agar plates and zones of inhibition.",
+      "courses": [
+        "8461"
+      ],
+      "tripleOnly": true,
+      "aqaNumberByCourse": {
+        "8461": 2
+      },
+      "topicCodesByCourse": {}
+    },
+    {
+      "practicalId": "RP23",
+      "subject": "biology",
+      "title": "Plant responses",
+      "aim": "Investigate the effect of light or gravity on the growth of newly germinated seedlings.",
+      "courses": [
+        "8461"
+      ],
+      "tripleOnly": true,
+      "aqaNumberByCourse": {
+        "8461": 8
+      },
+      "topicCodesByCourse": {}
+    },
+    {
+      "practicalId": "RP24",
+      "subject": "biology",
+      "title": "Decay",
+      "aim": "Investigate the effect of temperature on the rate of decay of fresh milk by measuring pH change.",
+      "courses": [
+        "8461"
+      ],
+      "tripleOnly": true,
+      "aqaNumberByCourse": {
+        "8461": 10
+      },
+      "topicCodesByCourse": {}
+    },
+    {
+      "practicalId": "RP25",
+      "subject": "chemistry",
+      "title": "Titration",
+      "aim": "Determine the reacting volumes of solutions of a strong acid and a strong alkali by titration.",
+      "courses": [
+        "8462"
+      ],
+      "tripleOnly": true,
+      "aqaNumberByCourse": {
+        "8462": 2
+      },
+      "topicCodesByCourse": {}
+    },
+    {
+      "practicalId": "RP26",
+      "subject": "chemistry",
+      "title": "Identifying ions",
+      "aim": "Use chemical tests to identify the ions in unknown single ionic compounds.",
+      "courses": [
+        "8462"
+      ],
+      "tripleOnly": true,
+      "aqaNumberByCourse": {
+        "8462": 7
+      },
+      "topicCodesByCourse": {}
+    },
+    {
+      "practicalId": "RP27",
+      "subject": "physics",
+      "title": "Thermal insulation",
+      "aim": "Investigate the effectiveness of different materials as thermal insulators.",
+      "courses": [
+        "8463"
+      ],
+      "tripleOnly": true,
+      "aqaNumberByCourse": {
+        "8463": 2
+      },
+      "topicCodesByCourse": {}
+    },
+    {
+      "practicalId": "RP28",
+      "subject": "physics",
+      "title": "Light",
+      "aim": "Investigate the reflection of light by different surfaces and the refraction of light by different substances.",
+      "courses": [
+        "8463"
+      ],
+      "tripleOnly": true,
+      "aqaNumberByCourse": {
+        "8463": 9
+      },
+      "topicCodesByCourse": {}
+    }
+  ],
+  "mathsSkills": [
+    {
+      "skillId": "MS01",
+      "title": "Standard form, prefixes and unit conversions",
+      "aqaGroup": "1 Arithmetic and numerical computation",
+      "htOnly": false
+    },
+    {
+      "skillId": "MS02",
+      "title": "Significant figures and decimal places",
+      "aqaGroup": "2 Handling data",
+      "htOnly": false
+    },
+    {
+      "skillId": "MS03",
+      "title": "Ratios, fractions, percentages and percentage change",
+      "aqaGroup": "1 Arithmetic and numerical computation",
+      "htOnly": false
+    },
+    {
+      "skillId": "MS04",
+      "title": "Mean, range, anomalies and uncertainty",
+      "aqaGroup": "2 Handling data",
+      "htOnly": false
+    },
+    {
+      "skillId": "MS05",
+      "title": "Substituting values into equations",
+      "aqaGroup": "3 Algebra",
+      "htOnly": false
+    },
+    {
+      "skillId": "MS06",
+      "title": "Rearranging equations (changing the subject)",
+      "aqaGroup": "3 Algebra",
+      "htOnly": false
+    },
+    {
+      "skillId": "MS07",
+      "title": "Plotting graphs and drawing lines of best fit",
+      "aqaGroup": "4 Graphs",
+      "htOnly": false
+    },
+    {
+      "skillId": "MS08",
+      "title": "Gradient of a straight line and y = mx + c",
+      "aqaGroup": "4 Graphs",
+      "htOnly": false
+    },
+    {
+      "skillId": "MS09",
+      "title": "Tangents to curves and area under a graph",
+      "aqaGroup": "4 Graphs",
+      "htOnly": true
+    },
+    {
+      "skillId": "MS10",
+      "title": "Moles, masses and limiting reactants",
+      "aqaGroup": "1 Arithmetic and numerical computation",
+      "htOnly": true
+    },
+    {
+      "skillId": "MS11",
+      "title": "Probability, Punnett squares and genetic ratios (constructing a cross is HT only)",
+      "aqaGroup": "2 Handling data",
+      "htOnly": false
+    },
+    {
+      "skillId": "MS12",
+      "title": "Magnification, sampling and estimating population size",
+      "aqaGroup": "1 Arithmetic and numerical computation",
+      "htOnly": false
+    }
+  ],
+  "tripleOnlyTopics": [
+    {
+      "course": "8461",
+      "paper": "B1",
+      "title": "Culturing microorganisms",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B1",
+      "title": "Monoclonal antibodies",
+      "htOnly": true
+    },
+    {
+      "course": "8461",
+      "paper": "B1",
+      "title": "Plant disease and plant defence responses",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "The brain",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "The eye",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "Control of body temperature",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "Maintaining water and nitrogen balance (kidneys, ADH)",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "Plant hormones",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "Advantages and disadvantages of sexual and asexual reproduction",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "DNA structure",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "Cloning",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "Theory of evolution and speciation",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "Trophic levels, pyramids of biomass and biomass transfer",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "Decomposition",
+      "htOnly": false
+    },
+    {
+      "course": "8461",
+      "paper": "B2",
+      "title": "Food production and food security",
+      "htOnly": false
+    },
+    {
+      "course": "8462",
+      "paper": "C1",
+      "title": "Transition metals",
+      "htOnly": false
+    },
+    {
+      "course": "8462",
+      "paper": "C1",
+      "title": "Nanoparticles",
+      "htOnly": false
+    },
+    {
+      "course": "8462",
+      "paper": "C1",
+      "title": "Yield and atom economy",
+      "htOnly": false
+    },
+    {
+      "course": "8462",
+      "paper": "C1",
+      "title": "Concentrations in mol/dm3 and titration calculations",
+      "htOnly": true
+    },
+    {
+      "course": "8462",
+      "paper": "C1",
+      "title": "Volumes of gases",
+      "htOnly": true
+    },
+    {
+      "course": "8462",
+      "paper": "C1",
+      "title": "Chemical cells and fuel cells",
+      "htOnly": false
+    },
+    {
+      "course": "8462",
+      "paper": "C2",
+      "title": "Reactions of alkenes and alcohols; carboxylic acids",
+      "htOnly": false
+    },
+    {
+      "course": "8462",
+      "paper": "C2",
+      "title": "Synthetic and natural polymers",
+      "htOnly": false
+    },
+    {
+      "course": "8462",
+      "paper": "C2",
+      "title": "Identification of ions by chemical and spectroscopic means",
+      "htOnly": false
+    },
+    {
+      "course": "8462",
+      "paper": "C2",
+      "title": "Corrosion, alloys, ceramics, polymers and composites",
+      "htOnly": false
+    },
+    {
+      "course": "8462",
+      "paper": "C2",
+      "title": "Haber process and NPK fertilisers",
+      "htOnly": false
+    },
+    {
+      "course": "8463",
+      "paper": "P1",
+      "title": "Static electricity",
+      "htOnly": false
+    },
+    {
+      "course": "8463",
+      "paper": "P1",
+      "title": "Pressure in gases (pV = constant)",
+      "htOnly": false
+    },
+    {
+      "course": "8463",
+      "paper": "P1",
+      "title": "Hazards and uses of radioactive emissions; background radiation",
+      "htOnly": false
+    },
+    {
+      "course": "8463",
+      "paper": "P1",
+      "title": "Nuclear fission and fusion",
+      "htOnly": false
+    },
+    {
+      "course": "8463",
+      "paper": "P2",
+      "title": "Moments, levers and gears",
+      "htOnly": false
+    },
+    {
+      "course": "8463",
+      "paper": "P2",
+      "title": "Pressure and pressure differences in fluids",
+      "htOnly": false
+    },
+    {
+      "course": "8463",
+      "paper": "P2",
+      "title": "Changes in momentum",
+      "htOnly": true
+    },
+    {
+      "course": "8463",
+      "paper": "P2",
+      "title": "Reflection of waves, sound waves, waves for detection",
+      "htOnly": false
+    },
+    {
+      "course": "8463",
+      "paper": "P2",
+      "title": "Lenses, visible light and black body radiation",
+      "htOnly": false
+    },
+    {
+      "course": "8463",
+      "paper": "P2",
+      "title": "Induced potential, transformers and the generator effect",
+      "htOnly": false
+    },
+    {
+      "course": "8463",
+      "paper": "P2",
+      "title": "Space physics",
+      "htOnly": false
+    }
+  ],
+  "tripleOnlyBlocklist": [
+    "monoclonal",
+    "plant disease",
+    "aphid",
+    "culturing microorganism",
+    "aseptic",
+    "zone of inhibition",
+    "cerebellum",
+    "medulla",
+    "cerebral cortex",
+    "the eye",
+    "cornea",
+    "retina",
+    "thermoregulat",
+    "kidney",
+    "ADH",
+    "auxin",
+    "gibberellin",
+    "biomass transfer",
+    "food security",
+    "adult cell cloning",
+    "tissue culture",
+    "embryo transplant",
+    "speciation",
+    "nucleotide",
+    "transition metal",
+    "nanoparticle",
+    "titration",
+    "atom economy",
+    "percentage yield",
+    "molar gas volume",
+    "24 dm",
+    "alcohols",
+    "carboxylic",
+    "esters",
+    "addition polymer",
+    "condensation polymer",
+    "flame test",
+    "instrumental analysis",
+    "Haber",
+    "NPK",
+    "corrosion",
+    "ceramic",
+    "composite material",
+    "fuel cell",
+    "chemical cell",
+    "static electricity",
+    "electric field",
+    "moment of",
+    "moments",
+    "levers",
+    "gears",
+    "pressure in a fluid",
+    "upthrust",
+    "rate of change of momentum",
+    "converging lens",
+    "concave",
+    "black body",
+    "ultrasound",
+    "seismic",
+    "echo sounding",
+    "loudspeaker",
+    "generator effect",
+    "dynamo",
+    "alternator",
+    "number of turns",
+    "space physics",
+    "red-shift",
+    "red shift",
+    "nuclear fission",
+    "nuclear fusion",
+    "fission reactor",
+    "background radiation",
+    "pV = constant",
+    "pV=constant"
+  ]
+}

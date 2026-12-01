@@ -1,0 +1,5604 @@
+{
+  "schemaVersion": "1.1.0",
+  "kind": "map",
+  "course": "8464",
+  "programmeId": "wa-8464-100day-2027",
+  "title": "100-day AQA Combined Science: Trilogy revision plan (Foundation and Higher)",
+  "catalogueRef": "spec-catalogue-8464.json",
+  "pathway": {
+    "course": "8464",
+    "courseTitle": "AQA GCSE Combined Science: Trilogy",
+    "tiers": [
+      "F",
+      "H"
+    ],
+    "excludes": "All Triple-only content and the 7 Triple-only required practicals (RP22-RP28)."
+  },
+  "workload": {
+    "sessionsPerWeek": 5,
+    "core": {
+      "F": 18,
+      "H": 20
+    },
+    "checkpoint": {
+      "F": 12,
+      "H": 12
+    },
+    "warmup": {
+      "F": 10,
+      "H": 10
+    },
+    "weeklyTargetMinutes": 85,
+    "note": "All of science together: Mon-Thu up to 18 min (F) / 20 min (H) plus a 12-minute Sunday quiz, about 84-92 min a week. Fridays and Saturdays off; holiday weeks are optional catch-up."
+  },
+  "workloadByRoute": {
+    "combined": {
+      "courses": [
+        "8464"
+      ],
+      "sessionsPerWeek": 5,
+      "core": {
+        "F": 18,
+        "H": 20
+      },
+      "checkpoint": {
+        "F": 12,
+        "H": 12
+      },
+      "warmup": {
+        "F": 10,
+        "H": 10
+      },
+      "weeklyTargetMinutes": 85,
+      "note": "All of science together: Mon-Thu up to 18 min (F) / 20 min (H) plus a 12-minute Sunday quiz, about 84-92 min a week. Fridays and Saturdays off; holiday weeks are optional catch-up."
+    },
+    "triple": {
+      "courses": [
+        "8461",
+        "8462",
+        "8463"
+      ],
+      "sessionsPerWeek": 5,
+      "core": {
+        "F": 22,
+        "H": 24
+      },
+      "checkpoint": {
+        "F": 15,
+        "H": 15
+      },
+      "warmup": {
+        "F": 10,
+        "H": 10
+      },
+      "weeklyTargetMinutes": 110,
+      "note": "All three separate sciences together: Mon-Thu up to 22 min (F) / 24 min (H) plus a 15-minute Sunday quiz, about 103-111 min a week. Fridays and Saturdays off."
+    }
+  },
+  "calendar": {
+    "day1": "2026-12-07",
+    "sessionDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Sun"
+    ],
+    "datesConfirmed": false,
+    "breaks": [
+      {
+        "from": "2026-12-21",
+        "to": "2027-01-03",
+        "label": "Christmas holiday",
+        "confirmed": false
+      }
+    ],
+    "catchUpWeeks": [
+      {
+        "from": "2027-02-15",
+        "to": "2027-02-21",
+        "label": "February half-term",
+        "confirmed": false
+      },
+      {
+        "from": "2027-03-28",
+        "to": "2027-04-11",
+        "label": "Easter holiday (from Easter Sunday)",
+        "confirmed": false
+      }
+    ],
+    "trialExams": [
+      {
+        "label": "Trial 2",
+        "from": "2027-02-22",
+        "to": "2027-02-26"
+      }
+    ],
+    "finalExams": [
+      {
+        "paperCode": "8464/B/1",
+        "title": "Biology paper 1",
+        "date": "2027-05-11",
+        "session": "AM",
+        "confirmed": false
+      },
+      {
+        "paperCode": "8464/C/1",
+        "title": "Chemistry paper 1",
+        "date": "2027-05-17",
+        "session": "AM",
+        "confirmed": false
+      },
+      {
+        "paperCode": "8464/P/1",
+        "title": "Physics paper 1",
+        "date": "2027-05-25",
+        "session": "AM",
+        "confirmed": false
+      },
+      {
+        "paperCode": "8464/B/2",
+        "title": "Biology paper 2",
+        "date": "2027-06-10",
+        "session": "AM",
+        "confirmed": false
+      },
+      {
+        "paperCode": "8464/C/2",
+        "title": "Chemistry paper 2",
+        "date": "2027-06-15",
+        "session": "AM",
+        "confirmed": false
+      },
+      {
+        "paperCode": "8464/P/2",
+        "title": "Physics paper 2",
+        "date": "2027-06-18",
+        "session": "AM",
+        "confirmed": false
+      }
+    ]
+  },
+  "phases": [
+    {
+      "phaseId": "A",
+      "title": "Secure the core",
+      "fromDay": 1,
+      "toDay": 40,
+      "purpose": "First retrieval pass of every high-yield unit and all 21 required practicals, interleaved B/C/P each week."
+    },
+    {
+      "phaseId": "B",
+      "title": "Trial 2",
+      "fromDay": 41,
+      "toDay": 50,
+      "purpose": "Half-term catch-up (no new work), 10-minute warm-ups in Trial 2 week, then a post-trial Sunday quiz."
+    },
+    {
+      "phaseId": "C",
+      "title": "Close the gaps",
+      "fromDay": 51,
+      "toDay": 80,
+      "purpose": "First pass of the remaining 16 units and second pass of practicals; Easter is catch-up only."
+    },
+    {
+      "phaseId": "D",
+      "title": "Exam ready",
+      "fromDay": 81,
+      "toDay": 100,
+      "purpose": "Paper-ordered mixed retrieval, second pass of the remaining practicals, weighted to the May Paper 1 exams."
+    }
+  ],
+  "spacing": {
+    "intervals": [
+      3,
+      10,
+      21,
+      42
+    ],
+    "doNowMax": 4,
+    "weeklyMixMax": 6,
+    "countedIn": "working days",
+    "rule": "A unit is reviewed 3, 10, 21 and 42 working days after its focus day (catch-up and Trial 2 warm-up days are not counted). A Do Now holds at most 4 reviews; the Sunday quiz covers up to 6 units, re-testing the units met that week first. Extras move to the next working day."
+  },
+  "days": [
+    {
+      "dayNumber": 1,
+      "date": "2026-12-07",
+      "weekday": "Mon",
+      "week": 1,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B01"
+      ],
+      "practicalIds": [
+        "RP01"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Cells and microscopy",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B01"
+          ],
+          "practicalIds": [
+            "RP01"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B01"
+          ],
+          "practicalIds": [
+            "RP01"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 2,
+      "date": "2026-12-08",
+      "weekday": "Tue",
+      "week": 1,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C01"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS05"
+      ],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [],
+      "dayType": "core-maths",
+      "title": "Atoms, mixtures and the model of the atom",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C01"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS05"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C01"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS05"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 3,
+      "date": "2026-12-09",
+      "weekday": "Wed",
+      "week": 1,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P01"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS02"
+      ],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [],
+      "dayType": "core-maths",
+      "title": "Energy stores and energy equations",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P01"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS02"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P01"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS02"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 4,
+      "date": "2026-12-10",
+      "weekday": "Thu",
+      "week": 1,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B02"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS01"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B01",
+          "introducedDay": 1,
+          "interval": 3,
+          "reviewNumber": 1
+        }
+      ],
+      "notes": [],
+      "dayType": "core-maths",
+      "title": "Specialisation, mitosis and stem cells",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B02"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS01"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B02"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS01"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 5,
+      "date": "2026-12-13",
+      "weekday": "Sun",
+      "week": 1,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C01",
+          "introducedDay": 2,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B01",
+          "introducedDay": 1,
+          "interval": 4,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "P01",
+          "introducedDay": 3,
+          "interval": 2,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "B02",
+          "introducedDay": 4,
+          "interval": 1,
+          "reviewNumber": 0
+        }
+      ],
+      "notes": [],
+      "dayType": "checkpoint",
+      "title": "Week 1 Sunday quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 6,
+      "date": "2026-12-14",
+      "weekday": "Mon",
+      "week": 2,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C02"
+      ],
+      "practicalIds": [
+        "RP07"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P01",
+          "introducedDay": 3,
+          "interval": 3,
+          "reviewNumber": 1
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Electronic structure and the periodic table",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C02"
+          ],
+          "practicalIds": [
+            "RP07"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C02"
+          ],
+          "practicalIds": [
+            "RP07"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 7,
+      "date": "2026-12-15",
+      "weekday": "Tue",
+      "week": 2,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P02"
+      ],
+      "practicalIds": [
+        "RP14"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B02",
+          "introducedDay": 4,
+          "interval": 3,
+          "reviewNumber": 1
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Specific heat capacity, power and efficiency",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P02"
+          ],
+          "practicalIds": [
+            "RP14"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P02"
+          ],
+          "practicalIds": [
+            "RP14"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 8,
+      "date": "2026-12-16",
+      "weekday": "Wed",
+      "week": 2,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B03"
+      ],
+      "practicalIds": [
+        "RP02"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Diffusion, osmosis and active transport",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B03"
+          ],
+          "practicalIds": [
+            "RP02"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B03"
+          ],
+          "practicalIds": [
+            "RP02"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 9,
+      "date": "2026-12-17",
+      "weekday": "Thu",
+      "week": 2,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C03"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS07"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C02",
+          "introducedDay": 6,
+          "interval": 3,
+          "reviewNumber": 1
+        }
+      ],
+      "notes": [],
+      "dayType": "core-maths",
+      "title": "Ionic, covalent and metallic bonding",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C03"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS07"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C03"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS07"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 10,
+      "date": "2026-12-20",
+      "weekday": "Sun",
+      "week": 2,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P02",
+          "introducedDay": 7,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C02",
+          "introducedDay": 6,
+          "interval": 4,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "B03",
+          "introducedDay": 8,
+          "interval": 2,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "C03",
+          "introducedDay": 9,
+          "interval": 1,
+          "reviewNumber": 0
+        }
+      ],
+      "notes": [],
+      "dayType": "checkpoint",
+      "title": "Week 2 Sunday quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 11,
+      "date": "2027-01-04",
+      "weekday": "Mon",
+      "week": 3,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P04"
+      ],
+      "practicalIds": [
+        "RP15"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B03",
+          "introducedDay": 8,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B01",
+          "introducedDay": 1,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Current, potential difference and resistance",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P04"
+          ],
+          "practicalIds": [
+            "RP15"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P04"
+          ],
+          "practicalIds": [
+            "RP15"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 12,
+      "date": "2027-01-05",
+      "weekday": "Tue",
+      "week": 3,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B04"
+      ],
+      "practicalIds": [
+        "RP03"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C03",
+          "introducedDay": 9,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C01",
+          "introducedDay": 2,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Digestion and enzymes",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B04"
+          ],
+          "practicalIds": [
+            "RP03"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B04"
+          ],
+          "practicalIds": [
+            "RP03"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 13,
+      "date": "2027-01-06",
+      "weekday": "Wed",
+      "week": 3,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C04"
+      ],
+      "practicalIds": [
+        "RP16"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P01",
+          "introducedDay": 3,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Structure, properties and carbon",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C04"
+          ],
+          "practicalIds": [
+            "RP16"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C04"
+          ],
+          "practicalIds": [
+            "RP16"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 14,
+      "date": "2027-01-07",
+      "weekday": "Thu",
+      "week": 3,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P05"
+      ],
+      "practicalIds": [
+        "RP04"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P04",
+          "introducedDay": 11,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B02",
+          "introducedDay": 4,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Series and parallel circuits",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P05"
+          ],
+          "practicalIds": [
+            "RP04"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P05"
+          ],
+          "practicalIds": [
+            "RP04"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 15,
+      "date": "2027-01-10",
+      "weekday": "Sun",
+      "week": 3,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B04",
+          "introducedDay": 12,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P04",
+          "introducedDay": 11,
+          "interval": 4,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "C04",
+          "introducedDay": 13,
+          "interval": 2,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "P05",
+          "introducedDay": 14,
+          "interval": 1,
+          "reviewNumber": 0
+        }
+      ],
+      "notes": [],
+      "dayType": "checkpoint",
+      "title": "Week 3 Sunday quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 16,
+      "date": "2027-01-11",
+      "weekday": "Mon",
+      "week": 4,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B05"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS12"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C04",
+          "introducedDay": 13,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C02",
+          "introducedDay": 6,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "core-maths",
+      "title": "Heart, blood and blood vessels",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B05"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS12"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B05"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS12"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 17,
+      "date": "2027-01-12",
+      "weekday": "Tue",
+      "week": 4,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C05"
+      ],
+      "practicalIds": [
+        "RP10"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P05",
+          "introducedDay": 14,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P02",
+          "introducedDay": 7,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Conservation of mass, Mr and concentration",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C05"
+          ],
+          "practicalIds": [
+            "RP10"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C05"
+          ],
+          "practicalIds": [
+            "RP10"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 18,
+      "date": "2027-01-13",
+      "weekday": "Wed",
+      "week": 4,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P07"
+      ],
+      "practicalIds": [
+        "RP17"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B03",
+          "introducedDay": 8,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Density, changes of state and latent heat",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P07"
+          ],
+          "practicalIds": [
+            "RP17"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P07"
+          ],
+          "practicalIds": [
+            "RP17"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 19,
+      "date": "2027-01-14",
+      "weekday": "Thu",
+      "week": 4,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B08"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS03"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B05",
+          "introducedDay": 16,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C03",
+          "introducedDay": 9,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "core-maths",
+      "title": "Pathogens and communicable disease",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B08"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS03"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B08"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS03"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 20,
+      "date": "2027-01-17",
+      "weekday": "Sun",
+      "week": 4,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C05",
+          "introducedDay": 17,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B05",
+          "introducedDay": 16,
+          "interval": 4,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "P07",
+          "introducedDay": 18,
+          "interval": 2,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "B08",
+          "introducedDay": 19,
+          "interval": 1,
+          "reviewNumber": 0
+        }
+      ],
+      "notes": [],
+      "dayType": "milestone",
+      "title": "Milestone 1: halfway to Trial 2",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 21,
+      "date": "2027-01-18",
+      "weekday": "Mon",
+      "week": 5,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C06"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS10"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P07",
+          "introducedDay": 18,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P04",
+          "introducedDay": 11,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [
+        "Foundation students work on C05 Conservation of mass, Mr and concentration instead of the HT-only focus."
+      ],
+      "dayType": "core-maths",
+      "title": "Moles and limiting reactants (HT)",
+      "foundationAlternative": "C05",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C05"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS06"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C06"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS10"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 22,
+      "date": "2027-01-19",
+      "weekday": "Tue",
+      "week": 5,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P08"
+      ],
+      "practicalIds": [
+        "RP13"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B08",
+          "introducedDay": 19,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B04",
+          "introducedDay": 12,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B01",
+          "introducedDay": 1,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Atomic structure and radioactive decay",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P08"
+          ],
+          "practicalIds": [
+            "RP13"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P08"
+          ],
+          "practicalIds": [
+            "RP13"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 23,
+      "date": "2027-01-20",
+      "weekday": "Wed",
+      "week": 5,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B10"
+      ],
+      "practicalIds": [
+        "RP05"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C04",
+          "introducedDay": 13,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "C01",
+          "introducedDay": 2,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Photosynthesis",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B10"
+          ],
+          "practicalIds": [
+            "RP05"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B10"
+          ],
+          "practicalIds": [
+            "RP05"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 24,
+      "date": "2027-01-21",
+      "weekday": "Thu",
+      "week": 5,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C07"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS11"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C06",
+          "introducedDay": 21,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P05",
+          "introducedDay": 14,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "P01",
+          "introducedDay": 3,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-maths",
+      "title": "Reactivity, extraction and redox",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C07"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS11"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C07"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS11"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 25,
+      "date": "2027-01-24",
+      "weekday": "Sun",
+      "week": 5,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P08",
+          "introducedDay": 22,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C06",
+          "introducedDay": 21,
+          "interval": 4,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "B10",
+          "introducedDay": 23,
+          "interval": 2,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "C07",
+          "introducedDay": 24,
+          "interval": 1,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "B02",
+          "introducedDay": 4,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "checkpoint",
+      "title": "Week 5 Sunday quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 26,
+      "date": "2027-01-25",
+      "weekday": "Mon",
+      "week": 6,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P09"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS06"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B10",
+          "introducedDay": 23,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B05",
+          "introducedDay": 16,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "core-maths",
+      "title": "Forces, resultants and work done",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P09"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS06"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P09"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS06"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 27,
+      "date": "2027-01-26",
+      "weekday": "Tue",
+      "week": 6,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B11"
+      ],
+      "practicalIds": [
+        "RP18"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C07",
+          "introducedDay": 24,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C05",
+          "introducedDay": 17,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "C02",
+          "introducedDay": 6,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Respiration and metabolism",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B11"
+          ],
+          "practicalIds": [
+            "RP18"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B11"
+          ],
+          "practicalIds": [
+            "RP18"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 28,
+      "date": "2027-01-27",
+      "weekday": "Wed",
+      "week": 6,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C08"
+      ],
+      "practicalIds": [
+        "RP08"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P07",
+          "introducedDay": 18,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "P02",
+          "introducedDay": 7,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Acids, salts and pH",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C08"
+          ],
+          "practicalIds": [
+            "RP08"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C08"
+          ],
+          "practicalIds": [
+            "RP08"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 29,
+      "date": "2027-01-28",
+      "weekday": "Thu",
+      "week": 6,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P11"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS08"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P09",
+          "introducedDay": 26,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B08",
+          "introducedDay": 19,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B03",
+          "introducedDay": 8,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-maths",
+      "title": "Describing motion and motion graphs",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P11"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS08"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P11"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS08"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 30,
+      "date": "2027-01-31",
+      "weekday": "Sun",
+      "week": 6,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B11",
+          "introducedDay": 27,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P09",
+          "introducedDay": 26,
+          "interval": 4,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "C08",
+          "introducedDay": 28,
+          "interval": 2,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "P11",
+          "introducedDay": 29,
+          "interval": 1,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "C03",
+          "introducedDay": 9,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "checkpoint",
+      "title": "Week 6 Sunday quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 31,
+      "date": "2027-02-01",
+      "weekday": "Mon",
+      "week": 7,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B12"
+      ],
+      "practicalIds": [
+        "RP06"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C08",
+          "introducedDay": 28,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C06",
+          "introducedDay": 21,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Homeostasis and the nervous system",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B12"
+          ],
+          "practicalIds": [
+            "RP06"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B12"
+          ],
+          "practicalIds": [
+            "RP06"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 32,
+      "date": "2027-02-02",
+      "weekday": "Tue",
+      "week": 7,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C09"
+      ],
+      "practicalIds": [
+        "RP09"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P11",
+          "introducedDay": 29,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P08",
+          "introducedDay": 22,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "P04",
+          "introducedDay": 11,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Electrolysis",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C09"
+          ],
+          "practicalIds": [
+            "RP09"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C09"
+          ],
+          "practicalIds": [
+            "RP09"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 33,
+      "date": "2027-02-03",
+      "weekday": "Wed",
+      "week": 7,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P12"
+      ],
+      "practicalIds": [
+        "RP19"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B10",
+          "introducedDay": 23,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B04",
+          "introducedDay": 12,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Newton's laws",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P12"
+          ],
+          "practicalIds": [
+            "RP19"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P12"
+          ],
+          "practicalIds": [
+            "RP19"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 34,
+      "date": "2027-02-04",
+      "weekday": "Thu",
+      "week": 7,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B13"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS04"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B12",
+          "introducedDay": 31,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C07",
+          "introducedDay": 24,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "C04",
+          "introducedDay": 13,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-maths",
+      "title": "Hormones, blood glucose and reproduction",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B13"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS04"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B13"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS04"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 35,
+      "date": "2027-02-07",
+      "weekday": "Sun",
+      "week": 7,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C09",
+          "introducedDay": 32,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B12",
+          "introducedDay": 31,
+          "interval": 4,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "P12",
+          "introducedDay": 33,
+          "interval": 2,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "B13",
+          "introducedDay": 34,
+          "interval": 1,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "P05",
+          "introducedDay": 14,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "checkpoint",
+      "title": "Week 7 Sunday quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 36,
+      "date": "2027-02-08",
+      "weekday": "Mon",
+      "week": 8,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C11"
+      ],
+      "practicalIds": [
+        "RP11"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P12",
+          "introducedDay": 33,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P09",
+          "introducedDay": 26,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Rates of reaction",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C11"
+          ],
+          "practicalIds": [
+            "RP11"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C11"
+          ],
+          "practicalIds": [
+            "RP11"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 37,
+      "date": "2027-02-09",
+      "weekday": "Tue",
+      "week": 8,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P14"
+      ],
+      "practicalIds": [
+        "RP20"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B13",
+          "introducedDay": 34,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B11",
+          "introducedDay": 27,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B05",
+          "introducedDay": 16,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Waves and the electromagnetic spectrum",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P14"
+          ],
+          "practicalIds": [
+            "RP20"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P14"
+          ],
+          "practicalIds": [
+            "RP20"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 38,
+      "date": "2027-02-10",
+      "weekday": "Wed",
+      "week": 8,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B14"
+      ],
+      "practicalIds": [
+        "RP21"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C08",
+          "introducedDay": 28,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "C05",
+          "introducedDay": 17,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Reproduction, DNA and inheritance",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B14"
+          ],
+          "practicalIds": [
+            "RP21"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B14"
+          ],
+          "practicalIds": [
+            "RP21"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 39,
+      "date": "2027-02-11",
+      "weekday": "Thu",
+      "week": 8,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C14"
+      ],
+      "practicalIds": [
+        "RP12"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C11",
+          "introducedDay": 36,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P11",
+          "introducedDay": 29,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "P07",
+          "introducedDay": 18,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "core-practical",
+      "title": "Purity, chromatography and gas tests",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C14"
+          ],
+          "practicalIds": [
+            "RP12"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C14"
+          ],
+          "practicalIds": [
+            "RP12"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 40,
+      "date": "2027-02-14",
+      "weekday": "Sun",
+      "week": 8,
+      "phase": "A",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P14",
+          "introducedDay": 37,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C11",
+          "introducedDay": 36,
+          "interval": 4,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "B14",
+          "introducedDay": 38,
+          "interval": 2,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "C14",
+          "introducedDay": 39,
+          "interval": 1,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "B08",
+          "introducedDay": 19,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "dayType": "milestone",
+      "title": "Milestone 2: pre-Trial 2 mixed quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 41,
+      "date": "2027-02-15",
+      "weekday": "Mon",
+      "week": 9,
+      "phase": "B",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 42,
+      "date": "2027-02-16",
+      "weekday": "Tue",
+      "week": 9,
+      "phase": "B",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 43,
+      "date": "2027-02-17",
+      "weekday": "Wed",
+      "week": 9,
+      "phase": "B",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 44,
+      "date": "2027-02-18",
+      "weekday": "Thu",
+      "week": 9,
+      "phase": "B",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 45,
+      "date": "2027-02-21",
+      "weekday": "Sun",
+      "week": 9,
+      "phase": "B",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 46,
+      "date": "2027-02-22",
+      "weekday": "Mon",
+      "week": 10,
+      "phase": "B",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1",
+        "C1",
+        "P1",
+        "B2",
+        "C2",
+        "P2"
+      ],
+      "reviews": [],
+      "notes": [
+        "Trial 2 exam week: 10-minute warm-up only, matched to that day's papers."
+      ],
+      "dayType": "trial-warmup",
+      "title": "Trial 2 warm-up",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 10,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 10,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 47,
+      "date": "2027-02-23",
+      "weekday": "Tue",
+      "week": 10,
+      "phase": "B",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1",
+        "C1",
+        "P1",
+        "B2",
+        "C2",
+        "P2"
+      ],
+      "reviews": [],
+      "notes": [
+        "Trial 2 exam week: 10-minute warm-up only, matched to that day's papers."
+      ],
+      "dayType": "trial-warmup",
+      "title": "Trial 2 warm-up",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 10,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 10,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 48,
+      "date": "2027-02-24",
+      "weekday": "Wed",
+      "week": 10,
+      "phase": "B",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1",
+        "C1",
+        "P1",
+        "B2",
+        "C2",
+        "P2"
+      ],
+      "reviews": [],
+      "notes": [
+        "Trial 2 exam week: 10-minute warm-up only, matched to that day's papers."
+      ],
+      "dayType": "trial-warmup",
+      "title": "Trial 2 warm-up",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 10,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 10,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 49,
+      "date": "2027-02-25",
+      "weekday": "Thu",
+      "week": 10,
+      "phase": "B",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1",
+        "C1",
+        "P1",
+        "B2",
+        "C2",
+        "P2"
+      ],
+      "reviews": [],
+      "notes": [
+        "Trial 2 exam week: 10-minute warm-up only, matched to that day's papers."
+      ],
+      "dayType": "trial-warmup",
+      "title": "Trial 2 warm-up",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 10,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 10,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 50,
+      "date": "2027-02-28",
+      "weekday": "Sun",
+      "week": 10,
+      "phase": "B",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B14",
+          "introducedDay": 38,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B12",
+          "introducedDay": 31,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "checkpoint",
+      "title": "Post-Trial 2 Sunday quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 51,
+      "date": "2027-03-01",
+      "weekday": "Mon",
+      "week": 11,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B06"
+      ],
+      "practicalIds": [
+        "RP01"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C14",
+          "introducedDay": 39,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C09",
+          "introducedDay": 32,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "C06",
+          "introducedDay": 21,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "title": "Non-communicable disease and CHD",
+      "dayType": "core-practical",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B06"
+          ],
+          "practicalIds": [
+            "RP01"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B06"
+          ],
+          "practicalIds": [
+            "RP01"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 52,
+      "date": "2027-03-02",
+      "weekday": "Tue",
+      "week": 11,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C10"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS06"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P12",
+          "introducedDay": 33,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "P08",
+          "introducedDay": 22,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "B01",
+          "introducedDay": 1,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "Energy changes",
+      "dayType": "core-maths",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C10"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS06"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C10"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS06"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 53,
+      "date": "2027-03-03",
+      "weekday": "Wed",
+      "week": 11,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P03"
+      ],
+      "practicalIds": [
+        "RP02"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B13",
+          "introducedDay": 34,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B10",
+          "introducedDay": 23,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "C01",
+          "introducedDay": 2,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "Energy resources",
+      "dayType": "core-practical",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P03"
+          ],
+          "practicalIds": [
+            "RP02"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P03"
+          ],
+          "practicalIds": [
+            "RP02"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 54,
+      "date": "2027-03-04",
+      "weekday": "Thu",
+      "week": 11,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B07"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS09"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B06",
+          "introducedDay": 51,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C07",
+          "introducedDay": 24,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "P01",
+          "introducedDay": 3,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "Plant tissues and transport",
+      "dayType": "core-maths",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B07"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS08"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B07"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS09"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 55,
+      "date": "2027-03-07",
+      "weekday": "Sun",
+      "week": 11,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C10",
+          "introducedDay": 52,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B06",
+          "introducedDay": 51,
+          "interval": 4,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "P03",
+          "introducedDay": 53,
+          "interval": 2,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "B07",
+          "introducedDay": 54,
+          "interval": 1,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "C11",
+          "introducedDay": 36,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B02",
+          "introducedDay": 4,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "checkpoint",
+      "title": "Week 11 Sunday quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 56,
+      "date": "2027-03-08",
+      "weekday": "Mon",
+      "week": 12,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C12"
+      ],
+      "practicalIds": [
+        "RP14"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P03",
+          "introducedDay": 53,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P14",
+          "introducedDay": 37,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "P09",
+          "introducedDay": 26,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "title": "Reversible reactions and equilibrium",
+      "dayType": "core-practical",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C12"
+          ],
+          "practicalIds": [
+            "RP14"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C12"
+          ],
+          "practicalIds": [
+            "RP14"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 57,
+      "date": "2027-03-09",
+      "weekday": "Tue",
+      "week": 12,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P06"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS10"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B07",
+          "introducedDay": 54,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B14",
+          "introducedDay": 38,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B11",
+          "introducedDay": 27,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "C02",
+          "introducedDay": 6,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "Mains electricity, power and the National Grid",
+      "dayType": "core-maths",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P06"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS06"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P06"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS10"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 58,
+      "date": "2027-03-10",
+      "weekday": "Wed",
+      "week": 12,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B09"
+      ],
+      "practicalIds": [
+        "RP08"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C14",
+          "introducedDay": 39,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "C08",
+          "introducedDay": 28,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "P02",
+          "introducedDay": 7,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "Defences, vaccination and drugs",
+      "dayType": "core-practical",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B09"
+          ],
+          "practicalIds": [
+            "RP08"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B09"
+          ],
+          "practicalIds": [
+            "RP08"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 59,
+      "date": "2027-03-11",
+      "weekday": "Thu",
+      "week": 12,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C13"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS05"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C12",
+          "introducedDay": 56,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P11",
+          "introducedDay": 29,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "B03",
+          "introducedDay": 8,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "Crude oil, fractional distillation and cracking",
+      "dayType": "core-maths",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C13"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS05"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C13"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS05"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 60,
+      "date": "2027-03-14",
+      "weekday": "Sun",
+      "week": 12,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P06",
+          "introducedDay": 57,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C12",
+          "introducedDay": 56,
+          "interval": 4,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "B09",
+          "introducedDay": 58,
+          "interval": 2,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "C13",
+          "introducedDay": 59,
+          "interval": 1,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "C03",
+          "introducedDay": 9,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "checkpoint",
+      "title": "Week 12 Sunday quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 61,
+      "date": "2027-03-15",
+      "weekday": "Mon",
+      "week": 13,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P10"
+      ],
+      "practicalIds": [
+        "RP03"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B09",
+          "introducedDay": 58,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B06",
+          "introducedDay": 51,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B12",
+          "introducedDay": 31,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "title": "Forces and elasticity",
+      "dayType": "core-practical",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P10"
+          ],
+          "practicalIds": [
+            "RP03"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P10"
+          ],
+          "practicalIds": [
+            "RP03"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 62,
+      "date": "2027-03-16",
+      "weekday": "Tue",
+      "week": 13,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B15"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS08"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C13",
+          "introducedDay": 59,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C10",
+          "introducedDay": 52,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "C09",
+          "introducedDay": 32,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "P04",
+          "introducedDay": 11,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "Variation, evolution and classification",
+      "dayType": "core-maths",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B15"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS08"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B15"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS08"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 63,
+      "date": "2027-03-17",
+      "weekday": "Wed",
+      "week": 13,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C15"
+      ],
+      "practicalIds": [
+        "RP15"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P03",
+          "introducedDay": 53,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "P12",
+          "introducedDay": 33,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "B04",
+          "introducedDay": 12,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "The atmosphere and climate change",
+      "dayType": "core-practical",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C15"
+          ],
+          "practicalIds": [
+            "RP15"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C15"
+          ],
+          "practicalIds": [
+            "RP15"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 64,
+      "date": "2027-03-18",
+      "weekday": "Thu",
+      "week": 13,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P13"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS04"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P10",
+          "introducedDay": 61,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B07",
+          "introducedDay": 54,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B13",
+          "introducedDay": 34,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "C04",
+          "introducedDay": 13,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "Stopping distances and momentum",
+      "dayType": "core-maths",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P13"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS04"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P13"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS04"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 65,
+      "date": "2027-03-21",
+      "weekday": "Sun",
+      "week": 13,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B15",
+          "introducedDay": 62,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P10",
+          "introducedDay": 61,
+          "interval": 4,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "C15",
+          "introducedDay": 63,
+          "interval": 2,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "P13",
+          "introducedDay": 64,
+          "interval": 1,
+          "reviewNumber": 0
+        },
+        {
+          "unitId": "P05",
+          "introducedDay": 14,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "milestone",
+      "title": "Milestone 3: before Easter",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 66,
+      "date": "2027-03-22",
+      "weekday": "Mon",
+      "week": 14,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B16"
+      ],
+      "practicalIds": [
+        "RP09"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "C15",
+          "introducedDay": 63,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C12",
+          "introducedDay": 56,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "C11",
+          "introducedDay": 36,
+          "interval": 21,
+          "reviewNumber": 3
+        }
+      ],
+      "notes": [],
+      "title": "Ecosystems and material cycles",
+      "dayType": "core-practical",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B16"
+          ],
+          "practicalIds": [
+            "RP09"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B16"
+          ],
+          "practicalIds": [
+            "RP09"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 67,
+      "date": "2027-03-23",
+      "weekday": "Tue",
+      "week": 14,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "C16"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS07"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "P13",
+          "introducedDay": 64,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P06",
+          "introducedDay": 57,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "P14",
+          "introducedDay": 37,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "B05",
+          "introducedDay": 16,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "Using resources and potable water",
+      "dayType": "core-maths",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "C16"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS07"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "C16"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS07"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 68,
+      "date": "2027-03-24",
+      "weekday": "Wed",
+      "week": 14,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "P15"
+      ],
+      "practicalIds": [
+        "RP04"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B09",
+          "introducedDay": 58,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B14",
+          "introducedDay": 38,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "C05",
+          "introducedDay": 17,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "Magnetism and the motor effect",
+      "dayType": "core-practical",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "P15"
+          ],
+          "practicalIds": [
+            "RP04"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "P15"
+          ],
+          "practicalIds": [
+            "RP04"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 69,
+      "date": "2027-03-25",
+      "weekday": "Thu",
+      "week": 14,
+      "phase": "C",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [
+        "B17"
+      ],
+      "practicalIds": [],
+      "mathsSkillIds": [
+        "MS03"
+      ],
+      "paperFocus": [],
+      "reviews": [
+        {
+          "unitId": "B16",
+          "introducedDay": 66,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "C13",
+          "introducedDay": 59,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "C14",
+          "introducedDay": 39,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "P07",
+          "introducedDay": 18,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "title": "Biodiversity and human impact",
+      "dayType": "core-maths",
+      "byTier": {
+        "F": {
+          "focusUnits": [
+            "B17"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS03"
+          ],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [
+            "B17"
+          ],
+          "practicalIds": [],
+          "mathsSkillIds": [
+            "MS03"
+          ],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 70,
+      "date": "2027-03-28",
+      "weekday": "Sun",
+      "week": 14,
+      "phase": "C",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 71,
+      "date": "2027-03-29",
+      "weekday": "Mon",
+      "week": 15,
+      "phase": "C",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 72,
+      "date": "2027-03-30",
+      "weekday": "Tue",
+      "week": 15,
+      "phase": "C",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 73,
+      "date": "2027-03-31",
+      "weekday": "Wed",
+      "week": 15,
+      "phase": "C",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 74,
+      "date": "2027-04-01",
+      "weekday": "Thu",
+      "week": 15,
+      "phase": "C",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 75,
+      "date": "2027-04-04",
+      "weekday": "Sun",
+      "week": 15,
+      "phase": "C",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 76,
+      "date": "2027-04-05",
+      "weekday": "Mon",
+      "week": 16,
+      "phase": "C",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 77,
+      "date": "2027-04-06",
+      "weekday": "Tue",
+      "week": 16,
+      "phase": "C",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 78,
+      "date": "2027-04-07",
+      "weekday": "Wed",
+      "week": 16,
+      "phase": "C",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 79,
+      "date": "2027-04-08",
+      "weekday": "Thu",
+      "week": 16,
+      "phase": "C",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 80,
+      "date": "2027-04-11",
+      "weekday": "Sun",
+      "week": 16,
+      "phase": "C",
+      "location": "home",
+      "countsForCompletion": false,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [],
+      "reviews": [],
+      "notes": [
+        "No new work: finish any missed day, or rest. Not counted in the completion RAG."
+      ],
+      "dayType": "catch-up",
+      "title": "Catch-up day (optional)",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 0,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 81,
+      "date": "2027-04-12",
+      "weekday": "Mon",
+      "week": 17,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP16"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1"
+      ],
+      "reviews": [
+        {
+          "unitId": "C16",
+          "introducedDay": 67,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B08",
+          "introducedDay": 19,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Biology 1",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP16"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP16"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 82,
+      "date": "2027-04-13",
+      "weekday": "Tue",
+      "week": 17,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP10"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "C1"
+      ],
+      "reviews": [
+        {
+          "unitId": "P15",
+          "introducedDay": 68,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "P10",
+          "introducedDay": 61,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Chemistry 1",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP10"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP10"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 83,
+      "date": "2027-04-14",
+      "weekday": "Wed",
+      "week": 17,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP05"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "P1"
+      ],
+      "reviews": [
+        {
+          "unitId": "B17",
+          "introducedDay": 69,
+          "interval": 3,
+          "reviewNumber": 1
+        },
+        {
+          "unitId": "B15",
+          "introducedDay": 62,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B06",
+          "introducedDay": 51,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "C06",
+          "introducedDay": 21,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Physics 1",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP05"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP05"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 84,
+      "date": "2027-04-15",
+      "weekday": "Thu",
+      "week": 17,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP17"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1"
+      ],
+      "reviews": [
+        {
+          "unitId": "C15",
+          "introducedDay": 63,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "C10",
+          "introducedDay": 52,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "P08",
+          "introducedDay": 22,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Biology 1",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP17"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP17"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 85,
+      "date": "2027-04-18",
+      "weekday": "Sun",
+      "week": 17,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1",
+        "C1",
+        "P1",
+        "B2",
+        "C2",
+        "P2"
+      ],
+      "reviews": [
+        {
+          "unitId": "P13",
+          "introducedDay": 64,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "P03",
+          "introducedDay": 53,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "B10",
+          "introducedDay": 23,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "checkpoint",
+      "title": "Week 17 Sunday quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 86,
+      "date": "2027-04-19",
+      "weekday": "Mon",
+      "week": 18,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP06"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B2"
+      ],
+      "reviews": [
+        {
+          "unitId": "B07",
+          "introducedDay": 54,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "C07",
+          "introducedDay": 24,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Biology 2",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP06"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP06"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 87,
+      "date": "2027-04-20",
+      "weekday": "Tue",
+      "week": 18,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP11"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "C2"
+      ],
+      "reviews": [
+        {
+          "unitId": "B16",
+          "introducedDay": 66,
+          "interval": 10,
+          "reviewNumber": 2
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Chemistry 2",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP11"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP11"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 88,
+      "date": "2027-04-21",
+      "weekday": "Wed",
+      "week": 18,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP18"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "P2"
+      ],
+      "reviews": [
+        {
+          "unitId": "C16",
+          "introducedDay": 67,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "C12",
+          "introducedDay": 56,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "P09",
+          "introducedDay": 26,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Physics 2",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP18"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP18"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 89,
+      "date": "2027-04-22",
+      "weekday": "Thu",
+      "week": 18,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP07"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "C1"
+      ],
+      "reviews": [
+        {
+          "unitId": "P15",
+          "introducedDay": 68,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "P06",
+          "introducedDay": 57,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "B11",
+          "introducedDay": 27,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Chemistry 1",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP07"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP07"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 90,
+      "date": "2027-04-25",
+      "weekday": "Sun",
+      "week": 18,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1",
+        "C1",
+        "P1",
+        "B2",
+        "C2",
+        "P2"
+      ],
+      "reviews": [
+        {
+          "unitId": "B17",
+          "introducedDay": 69,
+          "interval": 10,
+          "reviewNumber": 2
+        },
+        {
+          "unitId": "B09",
+          "introducedDay": 58,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "C08",
+          "introducedDay": 28,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "milestone",
+      "title": "Milestone 4: full mixed quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 91,
+      "date": "2027-04-26",
+      "weekday": "Mon",
+      "week": 19,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP12"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "P1"
+      ],
+      "reviews": [
+        {
+          "unitId": "C13",
+          "introducedDay": 59,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "P11",
+          "introducedDay": 29,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Physics 1",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP12"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP12"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 92,
+      "date": "2027-04-27",
+      "weekday": "Tue",
+      "week": 19,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP19"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1"
+      ],
+      "reviews": [],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Biology 1",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP19"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP19"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 93,
+      "date": "2027-04-28",
+      "weekday": "Wed",
+      "week": 19,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP13"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "C1"
+      ],
+      "reviews": [
+        {
+          "unitId": "P10",
+          "introducedDay": 61,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "B12",
+          "introducedDay": 31,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Chemistry 1",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP13"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP13"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 94,
+      "date": "2027-04-29",
+      "weekday": "Thu",
+      "week": 19,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP20"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "P2"
+      ],
+      "reviews": [
+        {
+          "unitId": "B15",
+          "introducedDay": 62,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "C09",
+          "introducedDay": 32,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Physics 2",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP20"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP20"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 95,
+      "date": "2027-05-02",
+      "weekday": "Sun",
+      "week": 19,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1",
+        "C1",
+        "P1",
+        "B2",
+        "C2",
+        "P2"
+      ],
+      "reviews": [
+        {
+          "unitId": "C15",
+          "introducedDay": 63,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "P12",
+          "introducedDay": 33,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "checkpoint",
+      "title": "Week 19 Sunday quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 96,
+      "date": "2027-05-03",
+      "weekday": "Mon",
+      "week": 20,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [
+        "RP21"
+      ],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1"
+      ],
+      "reviews": [
+        {
+          "unitId": "P13",
+          "introducedDay": 64,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "B13",
+          "introducedDay": 34,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Biology 1",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP21"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [
+            "RP21"
+          ],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 97,
+      "date": "2027-05-04",
+      "weekday": "Tue",
+      "week": 20,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "C1"
+      ],
+      "reviews": [],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Chemistry 1",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 98,
+      "date": "2027-05-05",
+      "weekday": "Wed",
+      "week": 20,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "P1"
+      ],
+      "reviews": [
+        {
+          "unitId": "B16",
+          "introducedDay": 66,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "C11",
+          "introducedDay": 36,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Physics 1",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 99,
+      "date": "2027-05-06",
+      "weekday": "Thu",
+      "week": 20,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B2"
+      ],
+      "reviews": [
+        {
+          "unitId": "C16",
+          "introducedDay": 67,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "P14",
+          "introducedDay": 37,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "mini-paper",
+      "title": "Mini-paper: Biology 2",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 18,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 20,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    },
+    {
+      "dayNumber": 100,
+      "date": "2027-05-09",
+      "weekday": "Sun",
+      "week": 20,
+      "phase": "D",
+      "location": "school-or-home",
+      "countsForCompletion": true,
+      "focusUnits": [],
+      "practicalIds": [],
+      "mathsSkillIds": [],
+      "paperFocus": [
+        "B1",
+        "C1",
+        "P1"
+      ],
+      "reviews": [
+        {
+          "unitId": "P15",
+          "introducedDay": 68,
+          "interval": 21,
+          "reviewNumber": 3
+        },
+        {
+          "unitId": "B14",
+          "introducedDay": 38,
+          "interval": 42,
+          "reviewNumber": 4
+        }
+      ],
+      "notes": [],
+      "dayType": "milestone",
+      "title": "Day 100: Paper 1 final quiz",
+      "byTier": {
+        "F": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Secure definitions, single-step equations and command words (State, Describe, Calculate); word banks and hints on."
+        },
+        "H": {
+          "focusUnits": [],
+          "practicalIds": [],
+          "mathsSkillIds": [],
+          "minutes": 12,
+          "emphasis": "Multi-step calculations, (HT only) content, Explain/Evaluate extended answers and synoptic links."
+        }
+      }
+    }
+  ]
+}
