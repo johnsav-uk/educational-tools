@@ -18,7 +18,7 @@ export const SCHOOL = {
   // logo: a path such as 'img/wa-logo.png' (put the file in revision/img/);
   // leave it blank to show the short name in a badge instead.
   short: 'WA',
-  logo: '',
+  logo: 'img/wa-crescent.png',
   motto: 'Respect • Responsibility • Resilience',
   tag: '#WEAREWA',
 };

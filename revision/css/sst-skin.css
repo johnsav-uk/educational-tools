@@ -5,7 +5,7 @@
 :root:root:root { /* specificity beats the apps' own dark-mode media blocks */
   --bg: var(--sst-bg); --surface: var(--sst-card); --ink: var(--sst-text); --quiet: var(--sst-text-muted);
   --line: var(--sst-line-strong);
-  --accent: #7fd3a2; --accent-ink: #0b1a12; --accent-soft: #183a28; /* school green, dark version */
+  --accent: #3fd0e2; --accent-ink: #0b1a1e; --accent-soft: #12333a; --brand-2: #ef86ac; /* school teal, dark version */
   --ok: var(--sst-green); --ok-soft: var(--sst-good-bg);
   --part: var(--sst-amber); --part-soft: var(--sst-warn-bg);
   --no: var(--sst-red); --no-soft: var(--sst-bad-bg);
@@ -14,8 +14,8 @@
   --g: var(--sst-green); --g-soft: var(--sst-good-bg); --a: var(--sst-amber); --a-soft: var(--sst-warn-bg);
   --r: var(--sst-red); --r-soft: var(--sst-bad-bg); --n-soft: var(--sst-raised);
 }
-/* Light mode: the school green, with white text on buttons. */
-:root:root.theme-light { --accent: #0e6b3c; --accent-ink: #ffffff; --accent-soft: #e1f0e7; }
+/* Light mode: the school teal, with white text on buttons. */
+:root:root.theme-light { --accent: #007a8b; --accent-ink: #ffffff; --accent-soft: #dff3f6; --brand-2: #a8366a; }
 /* Tints are a light-mode reading aid; dark mode keeps the site's navy. */
 :root:root.theme-light[data-tint="cream"] { --bg: #f3ecd8; --surface: #fdf8ea; }
 :root:root.theme-light[data-tint="blue"] { --bg: #dfeaf5; --surface: #eef5fc; }
