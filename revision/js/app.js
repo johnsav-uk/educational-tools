@@ -1,3 +1,5 @@
+import { goFurther } from './links.js';
+import * as P from './practise.js';
 import {
   loadData, esc, rich, para, fmtDate, todayIso, blocksFor, BLOCK_LABEL, stimulusHtml, clozeParts,
   mark, isAutoMarked,
@@ -50,6 +52,11 @@ async function route() {
   if (view === 'day') return renderDay(Number(arg));
   if (view === 'settings') return renderSettings();
   if (view === 'all') return renderAllDays();
+  P.setContext({ main, D, profile });
+  if (view === 'practise') return P.renderPractise();
+  if (view === 'equations') return P.renderEquations(arg);
+  if (view === 'flashcards' && P.renderFlashcards) return P.renderFlashcards(arg);
+  if (view === 'lab' && P.renderLab) return P.renderLab(arg);
   return renderHome();
 }
 window.addEventListener('hashchange', route);
@@ -219,6 +226,7 @@ function renderDay(n) {
       <button id="finish" class="btn primary" type="button" disabled>Finish Day ${n}</button>
       <p id="finish-msg" class="status" role="status"></p>
     </section>
+    ${goFurther(md, tier)}
   </article>`;
   bindSession(md, content, blocks, tier, draft, Boolean(done));
 }

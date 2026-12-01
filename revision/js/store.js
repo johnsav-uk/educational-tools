@@ -6,7 +6,7 @@
 import { SYNC } from '../config.js';
 
 const KEY = 'gcse100.v1';
-const blank = () => ({ profile: null, settings: {}, completions: {}, attempts: {}, drafts: {}, queue: [] });
+const blank = () => ({ profile: null, settings: {}, completions: {}, attempts: {}, drafts: {}, queue: [], practice: {} });
 
 function read() {
   try {
@@ -29,6 +29,12 @@ export function setProfile(p) {
 }
 export const getSettings = () => state.settings;
 export function setSetting(k, v) { state.settings[k] = v; write(); }
+
+// Practice tools (equation trainer, flashcards, virtual practicals): kept on
+// this device only.
+export const getPractice = (k) => (state.practice || {})[k] || {};
+export function savePractice(k, v) { state.practice = { ...(state.practice || {}), [k]: v }; write(); }
+export const allAttempts = () => state.attempts;
 
 export const getDraft = (day) => state.drafts[day] || {};
 export function saveDraft(day, draft) { state.drafts[day] = draft; write(); }

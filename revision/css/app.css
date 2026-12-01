@@ -161,3 +161,42 @@ legend { font-weight: 600; padding: 0; margin-bottom: 0.3rem; }
 details.danger { margin-top: 12px; }
 details summary { cursor: pointer; font-weight: 600; min-height: 32px; }
 @media (prefers-reduced-motion: no-preference) { .btn, .opt, .pill { transition: background-color 0.15s, border-color 0.15s; } }
+
+/* Go further links */
+.links { list-style: none; padding: 0; margin: 0 0 0.6rem; display: grid; gap: 10px; }
+.links a { font-weight: 600; }
+
+/* Practise: hub, equation trainer */
+.hub { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--gap); margin-bottom: var(--gap); }
+.hub-card { display: block; margin: 0; text-decoration: none; color: var(--ink); border-width: 2px; }
+.hub-card:hover { border-color: var(--accent); }
+.hub-card h2 { color: var(--accent); }
+.hub-card p { margin: 0; color: var(--quiet); }
+.chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+a.pill { text-decoration: none; color: var(--ink); }
+.pill.on { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
+.q { font-size: 1.1rem; font-weight: 600; }
+.hint-open { background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; }
+.answer-row { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: end; margin: 10px 0; }
+.answer-row label { width: 100%; font-weight: 600; }
+.answer-row input { font: inherit; width: 9em; min-height: 44px; padding: 6px 10px; border: 2px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
+.unit { font-weight: 600; }
+.working { background: var(--bg); border-radius: 8px; padding: 10px 12px 10px 2rem; margin: 8px 0 12px; }
+.recall-opts { display: grid; gap: 8px; margin: 10px 0; }
+.opt-btn { font: inherit; text-align: left; min-height: 48px; padding: 8px 14px; border: 2px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); cursor: pointer; }
+.opt-btn:hover:not(:disabled) { border-color: var(--accent); }
+.opt-btn.right { border-color: var(--ok); background: var(--ok-soft); }
+.opt-btn.wrong { border-color: var(--no); background: var(--no-soft); }
+.eq-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.eq-table th, .eq-table td { text-align: left; padding: 6px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.eq-table td { width: 4em; font-variant-numeric: tabular-nums; }
+.eq-table tbody th { font-weight: 400; }
+.tag { display: inline-block; font-size: 0.75rem; font-weight: 600; border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; color: var(--quiet); }
+
+/* Flashcards */
+.flash { min-height: 16rem; }
+.fc-front { font-size: 1.25rem; line-height: 1.4; }
+.fc-front span { display: block; font-weight: 600; margin-top: 6px; }
+.fc-answer { font-size: 1.1rem; background: var(--bg); border-radius: 8px; padding: 12px 14px; }
+.fc-rate { display: flex; gap: 12px; flex-wrap: wrap; }
+.fc-rate .btn { flex: 1 1 8rem; }
