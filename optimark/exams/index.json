@@ -1,0 +1,20 @@
+[
+ {
+  "exam_id": "EARTH_Y7_2026A",
+  "exam_name": "Earth: Earth Structure & Universe",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "EARTH_Y7_2026B",
+  "exam_name": "Earth & Space (revised): Earth Structure & Universe",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS4_CHEM_ATOMS_01",
+  "exam_name": "Year 9 Chemistry - Atomic Structure and Bonding",
+  "questions": 20,
+  "total_pages": 2
+ }
+]
