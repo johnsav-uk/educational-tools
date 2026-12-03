@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' data: https://formspree.io; font-src 'self'; form-action 'none'; base-uri 'none'">
+<title>OptiMark Web</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script src="../assets/sst/sst.js" data-bar="none"></script>
+<header class="bar">
+  <div class="brand"><span class="atom"><i></i><i></i><i></i><i></i></span>
+    <span class="word"><span>SAVAGE</span><span>SCIENCE</span></span></div>
+  <div class="crumb">OptiMark <span class="kind">Staff only</span></div>
+  <button class="theme-btn" data-sst-theme-toggle><i class="sst-theme-icon"></i><span class="sst-theme-label">Light</span></button>
+</header>
+
+<main>
+  <section class="intro">
+    <h1>Opti<em>Mark</em> web scanner</h1>
+    <p class="lede">Print code-only answer sheets, scan them, and send the results to school.
+      Scans are read <strong>on this computer</strong> and never uploaded. Only pupil codes and answers are sent.</p>
+  </section>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="print">1 · Print sheets</button>
+    <button role="tab" aria-selected="false" data-tab="scan">2 · Scan &amp; check</button>
+    <button role="tab" aria-selected="false" data-tab="send">3 · Send results <span id="send-count" class="pill" hidden></span></button>
+  </nav>
+
+  <!-- 1. PRINT -->
+  <section class="panel" data-panel="print">
+    <div class="grid2">
+      <div>
+        <label for="print-exam">Exam</label>
+        <select id="print-exam"></select>
+        <label for="print-class">Class <span class="muted">(optional, printed on every sheet)</span></label>
+        <input id="print-class" maxlength="12" placeholder="e.g. 7X">
+        <p class="hint">Sheets are 2 sides of A4 at most. Print double-sided.</p>
+      </div>
+      <div>
+        <label for="print-codes">Pupil codes <span class="muted">(one per line; copy the code column from your spreadsheet)</span></label>
+        <textarea id="print-codes" rows="10" spellcheck="false" placeholder="A1B2C&#10;A1B2D&#10;A1B2E"></textarea>
+        <p class="hint">Codes only, never names. You can paste two columns (code, class) straight from Excel.</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="print-go" class="primary">Make answer sheets (PDF)</button>
+      <span id="print-status" class="status"></span>
+    </div>
+    <ul id="print-errors" class="errors"></ul>
+  </section>
+
+  <!-- 2. SCAN -->
+  <section class="panel" data-panel="scan" hidden>
+    <div class="unlock" id="unlock-box">
+      <label for="passphrase">Staff passphrase <span class="muted">(unlocks the answer keys)</span></label>
+      <div class="row">
+        <input id="passphrase" type="password" autocomplete="current-password">
+        <button id="unlock-go">Unlock</button>
+      </div>
+      <span id="unlock-status" class="status"></span>
+    </div>
+
+    <div id="drop" class="drop" tabindex="0">
+      <p><strong>Drop scans here</strong> or <label class="link" for="files">choose files</label></p>
+      <p class="muted">PDFs from the scanner or phone photos (JPG/PNG). Both sides of each sheet, any order.</p>
+      <input id="files" type="file" multiple accept=".pdf,image/*" hidden>
+    </div>
+    <div id="engine-status" class="status"></div>
+    <ul id="file-log" class="log"></ul>
+
+    <h2>Results</h2>
+    <div class="stats" id="stats"></div>
+    <div class="table-wrap">
+      <table id="results">
+        <thead><tr><th>Code</th><th>Class</th><th>Exam</th><th>Score</th><th>Status</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div id="review" class="review" hidden></div>
+  </section>
+
+  <!-- 3. SEND -->
+  <section class="panel" data-panel="send" hidden>
+    <div id="send-summary"></div>
+    <div class="actions">
+      <button id="send-go" class="primary" hidden>Send results to school</button>
+      <button id="download-go">Download CSV</button>
+      <span id="send-status" class="status"></span>
+    </div>
+    <details>
+      <summary>What gets sent</summary>
+      <p class="muted">One row per pupil: code, exam, class, score, status, review notes and the answer
+        letter for each question. No names, no scans. In school, paste the rows into the OptiMark merge
+        workbook and it matches each code to the pupil.</p>
+      <pre id="send-preview"></pre>
+    </details>
+  </section>
+</main>
+
+<footer>OptiMark web · results stay in this tab until you send or download them</footer>
+
+<script src="config.js"></script>
+<script src="vendor/jsQR.js"></script>
+<script src="vendor/qrcode.js"></script>
+<script src="vendor/pdf-lib.min.js"></script>
+<script src="omr.js"></script>
+<script src="sheets.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
