@@ -7,6 +7,7 @@ import {
 import * as store from './store.js';
 import { SCHOOL } from '../config.js';
 import { applyBrand } from './brand.js';
+import { readClassLink, classChoices, CLASS_RE } from './classes.js';
 
 const $ = (sel, el = document) => el.querySelector(sel);
 const main = $('#main');
@@ -63,6 +64,19 @@ async function route() {
 window.addEventListener('hashchange', route);
 
 // ---------- setup ----------
+// A drop-down when a teacher has supplied the classes, otherwise a text box.
+function classField(current) {
+  const { list, pick } = classChoices();
+  if (!list.length) return `<input id="cls" name="cls" maxlength="12" value="${esc(current || '')}" placeholder="for example 11X/Sc1" required>`;
+  const opts = current && !list.some((c) => c.toUpperCase() === current.toUpperCase()) ? [current, ...list] : list;
+  const sel = (current || pick || (list.length === 1 ? list[0] : '')).toUpperCase();
+  return `<select id="cls" name="cls" required>
+        <option value="">Choose your class</option>
+        ${opts.map((c) => `<option ${c.toUpperCase() === sel ? 'selected' : ''}>${esc(c)}</option>`).join('')}
+      </select>
+      <p class="help">Can't see your class? Ask your teacher for your class link.</p>`;
+}
+
 function renderSetup(editing = false) {
   const p = store.getProfile() || {};
   const sep = isSeparate(p.tier);
@@ -75,7 +89,7 @@ function renderSetup(editing = false) {
       <input id="code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" maxlength="12" value="${esc(p.studentId || '')}" aria-describedby="code-help" required>
       <p id="code-help" class="help">6 to 12 letters and numbers, for example K7Q2MX.</p>
       <label for="cls">Class</label>
-      <input id="cls" name="cls" maxlength="12" value="${esc(p.classId || '')}" placeholder="for example 11X/Sc1" required>
+      ${classField(p.classId)}
       <fieldset class="choice-row"><legend>Which science course are you on?</legend>
         <label class="pill"><input type="radio" name="course" value="combined" ${p.tier && !sep ? 'checked' : ''} required> Combined Science (two GCSEs)</label>
         <label class="pill"><input type="radio" name="course" value="separate" ${sep ? 'checked' : ''}> Separate sciences: Biology, Chemistry and Physics</label>
@@ -109,7 +123,7 @@ function renderSetup(editing = false) {
     const tier = course === 'separate' ? SUBJECTS.map(([k]) => f['tier' + k].value || '?').join('') : f.tier.value;
     const err = [];
     if (!store.CODE_RE.test(studentId)) err.push('Your code should be 6 to 12 letters and numbers.');
-    if (!/^[0-9A-Za-z/-]{2,12}$/.test(classId)) err.push('Enter your class, for example 11X/Sc1.');
+    if (!CLASS_RE.test(classId)) err.push(f.cls.tagName === 'SELECT' ? 'Choose your class.' : 'Enter your class, for example 11X/Sc1.');
     if (!course) err.push('Choose Combined Science or separate sciences.');
     else if (!validTierKey(tier)) err.push(course === 'separate' ? 'Choose a tier for each science.' : 'Choose Foundation or Higher.');
     if (err.length) { $('#setup-err').textContent = err.join(' '); return; }
@@ -495,6 +509,7 @@ function renderSettings() {
 }
 
 // ---------- start ----------
+readClassLink();
 applySettings();
 applyBrand(SCHOOL);
 loadData().then((d) => { D = d; route(); store.flush(); }).catch((e) => {

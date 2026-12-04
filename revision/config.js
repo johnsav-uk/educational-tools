@@ -10,8 +10,10 @@
 export const SYNC = {
   supabaseUrl: 'https://fqvuwhzrdbtpqbwvlfir.supabase.co',
   supabaseAnonKey: 'sb_publishable_Tfxoch4SI_IZCaU7RCeCNQ_mFQxJiHc',
-  // true once the Azure (Microsoft) provider is switched on in Supabase Auth.
-  // Until then staff sign in with the email and password set up for them.
+  // Staff sign in on teacher.html with email and password. Set this to true
+  // only after the Azure (Microsoft) provider is switched on in Supabase
+  // (Authentication > Sign In / Providers > Azure); it adds a
+  // "Sign in with Microsoft" button above the email form.
   microsoftSignIn: false,
 };
 
@@ -26,3 +28,11 @@ export const SCHOOL = {
   motto: 'Respect • Responsibility • Resilience',
   tag: '#WEAREWA',
 };
+
+// CLASSES: the classes pupils choose from when they first sign in, as a
+// drop-down instead of typing. Leave it empty to let teachers supply their
+// own: a link such as revision/?classes=11X1,11X2 (or ?class=11X1 for one
+// class) fills the drop-down for whoever opens it. The pupil code creator
+// (pupil-codes/) and the teacher dashboard's Data tab make these links.
+// With no list from either, pupils type their class as before.
+export const CLASSES = [];

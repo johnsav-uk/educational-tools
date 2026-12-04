@@ -18,7 +18,7 @@ export function parseTier(v) {
   return null;
 }
 
-export const emptyData = () => ({ students: new Map(), completions: [], attempts: [] });
+export const emptyData = () => ({ students: new Map(), completions: [], attempts: [], roster: null });
 
 // ---------- Supabase ----------
 const TOKEN_KEY = 'gcse100.staff';
@@ -39,6 +39,10 @@ export function getSession() {
   } catch { return null; }
 }
 export function signOut() { try { sessionStorage.removeItem(TOKEN_KEY); } catch { /* ignore */ } }
+
+export function microsoftEnabled() {
+  return SYNC.microsoftSignIn === true;
+}
 
 export function microsoftSignInUrl() {
   const back = location.origin + location.pathname;
@@ -98,16 +102,42 @@ async function readAll(table, token, select = '*') {
 }
 
 export async function fromSupabase(session) {
-  const [students, completions, attempts] = await Promise.all([
+  const [students, completions, attempts, roster] = await Promise.all([
     readAll('students', session.token),
     readAll('day_completions', session.token),
     readAll('attempts', session.token, 'student_id,day_number,task_id,score,max_score,unit_id,is_review'),
+    readRoster(session),
   ]);
   const d = emptyData();
   students.forEach((s) => d.students.set(s.studentId, { code: s.studentId, classId: s.classId, tier: s.tier }));
+  // The class list teachers uploaded: pupils who haven't signed in yet show as
+  // not started, and the teacher's class wins over the one a pupil picked.
+  d.roster = roster;
+  (roster || []).forEach((r) => {
+    const s = d.students.get(r.studentId);
+    if (s) { if (r.classId) s.classId = r.classId; } else d.students.set(r.studentId, { code: r.studentId, classId: r.classId || '?', tier: '' });
+  });
   d.completions = completions;
   d.attempts = attempts;
   return d;
+}
+
+// ---------- class lists (the roster table, see supabase-roster.sql) ----------
+// Codes and classes only: names stay in the teacher's spreadsheet.
+// Returns null when the roster table hasn't been set up yet.
+export async function readRoster(session) {
+  try { return await readAll('roster', session.token, 'student_id,class_id'); }
+  catch (e) { if (/expired/.test(e.message)) throw e; return null; }
+}
+
+export async function saveRoster(session, rows) {
+  const r = await fetch(`${SYNC.supabaseUrl}/rest/v1/roster?on_conflict=student_id`, {
+    method: 'POST',
+    headers: { apikey: SYNC.supabaseAnonKey, Authorization: `Bearer ${session.token}`, 'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=minimal' },
+    body: JSON.stringify(rows.map((p) => ({ student_id: p.code, class_id: p.cls || null }))),
+  });
+  if (r.status === 401) throw new Error('Your sign-in has expired. Sign in again.');
+  if (!r.ok) throw new Error(`Saving to 100 Days failed (${r.status}). ${r.status === 404 ? 'The class list table is not set up yet (see supabase-roster.sql).' : ''}`);
 }
 
 export async function saveSlipsToSupabase(session, rows) {

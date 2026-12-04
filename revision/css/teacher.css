@@ -86,3 +86,10 @@ table.grid { width: 100%; border-collapse: collapse; font-variant-numeric: tabul
   .card { border: 0; padding: 0; }
   .rag { border: 1px solid currentColor; }
 }
+
+/* Setting up a class: class links */
+.cl-form { max-width: 720px; }
+.cl-form input { width: 100%; }
+#cl-out { display: grid; gap: 6px; margin-top: 10px; }
+.cl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cl-row code { word-break: break-all; font-family: inherit; font-size: 0.9em; color: var(--muted, inherit); }

@@ -1,0 +1,140 @@
+[
+ {
+  "exam_id": "EARTH_Y7_2026A",
+  "exam_name": "Earth: Earth Structure & Universe",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "EARTH_Y7_2026B",
+  "exam_name": "Earth & Space (revised): Earth Structure & Universe",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS4_CHEM_ATOMS_01",
+  "exam_name": "Year 9 Chemistry - Atomic Structure and Bonding",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y7_EARTH",
+  "exam_name": "Year 7 Earth: Earth Structure and Universe",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y7_ECOSYSTEMS",
+  "exam_name": "Year 7 Ecosystems: Interdependence and Plant Reproduction",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y7_ELECTRICITY",
+  "exam_name": "Year 7 Electromagnets: Voltage and Current",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y7_ENERGY",
+  "exam_name": "Year 7 Energy: Energy Costs and Energy Transfer",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y7_FORCES",
+  "exam_name": "Year 7 Forces: Speed and Gravity",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y7_GENES",
+  "exam_name": "Year 7 Genes: Variation and Human Reproduction",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y7_MATTER",
+  "exam_name": "Year 7 Matter: Particle Model and Separating Mixtures",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y7_ORGANISMS",
+  "exam_name": "Year 7 Organisms: Movement and Cells",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y7_REACTIONS",
+  "exam_name": "Year 7 Reactions: Metals and Non-metals, Acids and Alkalis",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y7_WAVES",
+  "exam_name": "Year 7 Waves: Sound and Light",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y8_EARTH",
+  "exam_name": "Year 8 Earth: Climate and Earth Resources",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y8_ECOSYSTEMS",
+  "exam_name": "Year 8 Ecosystems: Respiration and Photosynthesis",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y8_ENERGY",
+  "exam_name": "Year 8 Energy: Work, Heating and Cooling",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y8_FORCES",
+  "exam_name": "Year 8 Forces: Contact Forces and Pressure",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y8_GENES",
+  "exam_name": "Year 8 Genes: Evolution and Inheritance",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y8_MAGNETS",
+  "exam_name": "Year 8 Electromagnets: Electromagnets and Magnetism",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y8_MATTER",
+  "exam_name": "Year 8 Matter: Periodic Table and Elements",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y8_ORGANISMS",
+  "exam_name": "Year 8 Organisms: Breathing and Digestion",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y8_REACTIONS",
+  "exam_name": "Year 8 Reactions: Chemical Energy and Types of Reaction",
+  "questions": 20,
+  "total_pages": 2
+ },
+ {
+  "exam_id": "KS3_Y8_WAVES",
+  "exam_name": "Year 8 Waves: Wave Effects and Wave Properties",
+  "questions": 20,
+  "total_pages": 2
+ }
+]
