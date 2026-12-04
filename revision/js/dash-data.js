@@ -40,6 +40,10 @@ export function getSession() {
 }
 export function signOut() { try { sessionStorage.removeItem(TOKEN_KEY); } catch { /* ignore */ } }
 
+export function microsoftEnabled() {
+  return SYNC.microsoftSignIn === true;
+}
+
 export function microsoftSignInUrl() {
   const back = location.origin + location.pathname;
   return `${SYNC.supabaseUrl}/auth/v1/authorize?provider=azure&redirect_to=${encodeURIComponent(back)}`;

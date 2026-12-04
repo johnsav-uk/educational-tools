@@ -128,11 +128,10 @@ function startView() {
   return `<section class="card"><h1>Teacher dashboard</h1>
   <p>See who is keeping up, who is slipping and which topics need reteaching. Students are shown by their code. Names only appear if you open your names file on this computer, and they are never uploaded.</p>
   ${D.cloudConfigured() ? `<h2>Sign in</h2>
-    <p><a class="btn primary" href="${D.microsoftSignInUrl()}">Sign in with Microsoft</a></p>
-    <details><summary>Sign in with email and password instead</summary>
-    <form id="pw" class="stack"><label>Email <input name="email" type="email" autocomplete="username" required></label>
-    <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
-    <button class="btn" type="submit">Sign in</button><p id="pw-msg" class="status" role="status"></p></form></details>`
+    ${D.microsoftEnabled()
+      ? `<p><a class="btn primary" href="${D.microsoftSignInUrl()}">Sign in with Microsoft</a></p>
+    <details><summary>Sign in with email and password instead</summary>${pwForm('btn')}</details>`
+      : pwForm('btn primary')}`
     : `<p class="note">Live data is not switched on yet (no Supabase project in <code>config.js</code>). You can still use files that students hand in, or try the demo.</p>`}
   <h2>Or use files</h2>
   <p>Drop in student export files, a paper-slip spreadsheet saved as CSV, or your class list.</p>
@@ -140,6 +139,12 @@ function startView() {
   <h2>Just looking?</h2>
   <p><button class="btn" id="demo" type="button">Try it with demo data</button></p></section>
   ${setupCard()}`;
+}
+
+function pwForm(btn) {
+  return `<form id="pw" class="stack"><label>Email <input name="email" type="email" autocomplete="username" required></label>
+    <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+    <button class="${btn}" type="submit">Sign in</button><p id="pw-msg" class="status" role="status"></p></form>`;
 }
 
 // Pupil codes and the class drop-down. Both run in the browser: nothing typed
