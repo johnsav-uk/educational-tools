@@ -56,9 +56,32 @@ export async function passwordSignIn(email, password) {
   });
   if (!r.ok) throw new Error('Sign-in failed. Check the email and password.');
   const j = await r.json();
-  const s = { token: j.access_token, expires: Date.now() + (j.expires_in || 3600) * 1000 };
-  try { sessionStorage.setItem(TOKEN_KEY, JSON.stringify(s)); } catch { /* ignore */ }
+  // Accounts start with a temporary password from the school; until the
+  // member of staff picks their own, we ask them to change it.
+  const s = { token: j.access_token, expires: Date.now() + (j.expires_in || 3600) * 1000,
+    password: true, mustChange: !j.user?.user_metadata?.password_set };
+  saveSession(s);
   return s;
+}
+function saveSession(s) { try { sessionStorage.setItem(TOKEN_KEY, JSON.stringify(s)); } catch { /* private window */ } }
+
+export async function changePassword(session, password) {
+  const r = await fetch(`${SYNC.supabaseUrl}/auth/v1/user`, {
+    method: 'PUT',
+    headers: { apikey: SYNC.supabaseAnonKey, Authorization: `Bearer ${session.token}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ password, data: { password_set: true } }),
+  });
+  if (!r.ok) {
+    const j = await r.json().catch(() => ({}));
+    const code = j.error_code || j.code || '';
+    if (r.status === 401) throw new Error('Your sign-in has expired. Sign out and sign in again.');
+    if (code === 'same_password') throw new Error('Choose a password that is different from your temporary one.');
+    if (code === 'weak_password') throw new Error(`That password is too weak. ${j.msg || j.message || ''}`.trim());
+    if (code === 'reauthentication_needed') throw new Error('Supabase needs you to confirm by email first. Ask the dashboard owner to reset your password instead.');
+    throw new Error(j.msg || j.message || `Could not change the password (${r.status}).`);
+  }
+  session.mustChange = false;
+  saveSession(session);
 }
 
 const camel = (o) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k.replace(/_([a-z])/g, (_, c) => c.toUpperCase()), v]));

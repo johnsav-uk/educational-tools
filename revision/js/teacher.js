@@ -276,7 +276,7 @@ function bindStart() {
   });
   $('#pw')?.addEventListener('submit', async (e) => {
     e.preventDefault(); const f = e.target;
-    try { session = await D.passwordSignIn(f.email.value, f.password.value); await loadCloud(); } catch (err) { $('#pw-msg').textContent = err.message; $('#pw-msg').className = 'status error'; }
+    try { session = await D.passwordSignIn(f.email.value, f.password.value); if (session.mustChange) showChangePassword(true); else await loadCloud(); } catch (err) { $('#pw-msg').textContent = err.message; $('#pw-msg').className = 'status error'; }
   });
   bindFiles(); bindSetup();
 }
@@ -297,6 +297,35 @@ function bindFiles() {
   drop.addEventListener('dragover', (e) => { e.preventDefault(); drop.classList.add('over'); });
   drop.addEventListener('dragleave', () => drop.classList.remove('over'));
   drop.addEventListener('drop', (e) => { e.preventDefault(); drop.classList.remove('over'); handle([...e.dataTransfer.files]); });
+}
+
+// Staff accounts are made with a temporary password; this lets them pick
+// their own (required on first sign-in, and available any time after).
+function showChangePassword(first) {
+  $('#main').innerHTML = `<section class="card narrow"><h1>${first ? 'Choose your own password' : 'Change your password'}</h1>
+  ${first ? '<p>You signed in with a temporary password. Choose a new one that only you know before you see any student data.</p>' : ''}
+  <form id="newpw" class="stack">
+    <label>New password <input name="np1" type="password" autocomplete="new-password" minlength="8" required aria-describedby="np-help"></label>
+    <p id="np-help" class="muted small">At least 8 characters. A short phrase of three or four words works well.</p>
+    <label>Type it again <input name="np2" type="password" autocomplete="new-password" minlength="8" required></label>
+    <p><button class="btn primary" type="submit">Save new password</button> ${first ? '<button class="btn" id="np-out" type="button">Sign out</button>' : '<button class="btn" id="np-cancel" type="button">Cancel</button>'}</p>
+    <p id="np-msg" class="status" role="status"></p>
+  </form></section>`;
+  const msg = (t, cls) => { const m = $('#np-msg'); m.textContent = t; m.className = `status ${cls}`; };
+  $('#newpw input').focus();
+  $('#np-out')?.addEventListener('click', signOutNow);
+  $('#np-cancel')?.addEventListener('click', render);
+  $('#newpw').addEventListener('submit', async (e) => {
+    e.preventDefault(); const f = e.target;
+    if (f.np1.value.length < 8) return msg('Use at least 8 characters.', 'error');
+    if (f.np1.value !== f.np2.value) return msg('The two passwords do not match.', 'error');
+    f.querySelector('button[type=submit]').disabled = true;
+    try {
+      await D.changePassword(session, f.np1.value);
+      if (first) { await loadCloud(); $('#main').insertAdjacentHTML('afterbegin', '<p class="status ok" role="status">Password saved. Use it next time you sign in.</p>'); }
+      else { render(); $('#main').insertAdjacentHTML('afterbegin', '<p class="status ok" role="status">Password changed.</p>'); }
+    } catch (err) { msg(err.message, 'error'); f.querySelector('button[type=submit]').disabled = false; }
+  });
 }
 
 async function loadCloud() {
@@ -404,7 +433,7 @@ function slipsView(a, classes) {
 }
 
 function dataView() {
-  return `<section class="card"><h2>Data</h2><p>Using: <strong>${sourceText()}</strong>. ${source === 'cloud' ? '<button class="btn small" id="signout" type="button">Sign out</button> <button class="btn small" id="reload" type="button">Refresh</button>' : ''}</p>
+  return `<section class="card"><h2>Data</h2><p>Using: <strong>${sourceText()}</strong>. ${source === 'cloud' ? `<button class="btn small" id="signout" type="button">Sign out</button> <button class="btn small" id="reload" type="button">Refresh</button>${session?.password ? ' <button class="btn small" id="chpw" type="button">Change password</button>' : ''}` : ''}</p>
   <h3>Add files</h3>${dropZone()}
   <details><summary>What files work?</summary><ul>
   <li><strong>Student export</strong>: the file a student downloads from Settings in the app (for when live data is off).</li>
@@ -435,6 +464,7 @@ function bindTab(a) {
   $('#slips')?.addEventListener('submit', saveSlips);
   $('#slip-csv')?.addEventListener('click', () => download('paper-slips.csv', D.slipsCsv(localSlips)));
   $('#signout')?.addEventListener('click', signOutNow);
+  $('#chpw')?.addEventListener('click', () => showChangePassword(false));
   $('#reload')?.addEventListener('click', loadCloud);
   $('#forget')?.addEventListener('click', () => { names.clear(); render(); });
   $('#restart')?.addEventListener('click', () => { names.clear(); localSlips.length = 0; signOutNow(); });
@@ -481,5 +511,5 @@ function download(name, text) {
   ui.asOf = t < first ? first : t > last ? last : t;
   document.querySelectorAll('#tabs button').forEach((b) => b.addEventListener('click', () => { ui.tab = b.dataset.tab; render(); $('#main').focus(); }));
   session = D.cloudConfigured() ? D.getSession() : null;
-  if (session) await loadCloud(); else render();
+  if (session?.mustChange) showChangePassword(true); else if (session) await loadCloud(); else render();
 })();
