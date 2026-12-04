@@ -157,9 +157,9 @@ function setupCard() {
 
 function rosterBlock() {
   if (!D.cloudConfigured()) return `<p>Make codes with the <a href="../pupil-codes/" target="_blank" rel="noopener">pupil code creator</a>, then give pupils their codes.</p>`;
-  if (source !== 'cloud') return `<p>Sign in above, then upload your class list here. 100 Days gives every pupil a code, saves the codes and classes (never names), and hands back your spreadsheet with the codes added, ready to give out.</p>`;
+  if (source !== 'cloud') return `<p>Sign in above, then upload your class list here. 100 Days gives every pupil a code, saves the codes and classes (never names), and hands back your spreadsheet with the codes added, ready to give out. <a href="../pupil-codes/class-list-template.xlsx" download>Download the class list template</a> to get your list ready.</p>`;
   if (data.roster === null) return `<p class="note">Uploading class lists needs a one-off setup in Supabase: open the SQL editor, paste in <a href="supabase-roster.sql" target="_blank" rel="noopener">supabase-roster.sql</a> and press Run. Then refresh this page.</p>`;
-  return `<p>Choose your class list: an Excel (.xlsx) or CSV file with a heading row and a <strong>Class</strong> column. Every pupil gets a code. Only the codes and classes are saved to 100 Days; names stay in your file, on your computer. You get the file back with a Pupil code column, ready to give out.</p>
+  return `<p>Choose your class list: an Excel (.xlsx) or CSV file with a heading row and a <strong>Class</strong> column. Every pupil gets a code. Only the codes and classes are saved to 100 Days; names stay in your file, on your computer. You get the file back with a Pupil code column, ready to give out. <a href="../pupil-codes/class-list-template.xlsx" download>Download the class list template</a> to paste your pupils into.</p>
   <label class="drop" id="roster-drop"><input type="file" id="roster-file" accept=".xlsx,.csv,.txt"><span>Choose a class list, or drag it here</span></label>
   <div id="roster-plan" aria-live="polite"></div>
   <p class="muted small">${data.roster.length} pupil${data.roster.length === 1 ? '' : 's'} on the class list so far.</p>`;
