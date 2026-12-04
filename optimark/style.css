@@ -131,3 +131,11 @@ pre { background: var(--bg-deep); border: 1px solid var(--line); border-radius: 
   font: 12px/1.5 var(--mono); color: var(--body); overflow: auto; max-height: 260px; }
 #send-summary p { margin: 0 0 8px; }
 footer { text-align: center; color: var(--muted); font-size: 12px; padding: 0 16px 28px; }
+
+/* Class drop-down and code list (Print tab) */
+.row-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+button.small { padding: 5px 12px; font-size: 13px; }
+.classes-box { margin-top: 10px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+.classes-box input { background: var(--panel); }
+#codes-status.ok { color: var(--green); } #codes-status.bad { color: var(--amber); }
+#codes-status a { color: var(--blue); }

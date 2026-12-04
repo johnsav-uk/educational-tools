@@ -88,7 +88,7 @@ function nextVisit(unitId) {
 // ---------- rendering ----------
 // Course and tier: F / H are Combined Science; three letters (Biology, Chemistry,
 // Physics) are separate sciences, which can mix tiers.
-const tierCell = (t) => (isSeparate(t) ? `<abbr title="${esc(tierLabel(t))}">Sep ${t[0]}${t[1]}${t[2]}</abbr>` : t);
+const tierCell = (t) => (!t ? '<span class="muted">not signed in yet</span>' : isSeparate(t) ? `<abbr title="${esc(tierLabel(t))}">Sep ${t[0]}${t[1]}${t[2]}</abbr>` : t);
 const tierMatch = (t) => ({ all: true, F: t === 'F', H: t === 'H', SEP: isSeparate(t), MIX: isSeparate(t) && t.includes('F') && t.includes('H') }[ui.tier]);
 const filtered = (rows) => rows.filter((r) => (ui.cls === 'all' || r.classId === ui.cls) && tierMatch(r.tier) && (ui.rag === 'all' || r.overall === ui.rag || (ui.rag === 'flag' && r.flags.length)));
 const ORDER = { r: 0, a: 1, none: 2, g: 3 };
@@ -138,7 +138,130 @@ function startView() {
   <p>Drop in student export files, a paper-slip spreadsheet saved as CSV, or your class list.</p>
   ${dropZone()}
   <h2>Just looking?</h2>
-  <p><button class="btn" id="demo" type="button">Try it with demo data</button></p></section>`;
+  <p><button class="btn" id="demo" type="button">Try it with demo data</button></p></section>
+  ${setupCard()}`;
+}
+
+// Pupil codes and the class drop-down. Both run in the browser: nothing typed
+// here is uploaded, and a class link carries class codes only.
+function setupCard() {
+  return `<section class="card" id="class-setup"><h2>Setting up a class</h2>
+  <h3>Upload a class list</h3>
+  ${rosterBlock()}
+  <h3>Class links</h3>
+  <p>Type your classes, then send pupils the link. When they sign in they choose their class from a list instead of typing it.</p>
+  <form id="cl-form" class="cl-form"><label for="cl-list">Class codes <span class="muted">(separate with commas)</span></label>
+    <input id="cl-list" placeholder="11X1, 11X2, 11Y/Sc3" autocomplete="off">
+    <p id="cl-out" class="status" role="status"></p></form></section>`;
+}
+
+function rosterBlock() {
+  if (!D.cloudConfigured()) return `<p>Make codes with the <a href="../pupil-codes/" target="_blank" rel="noopener">pupil code creator</a>, then give pupils their codes.</p>`;
+  if (source !== 'cloud') return `<p>Sign in above, then upload your class list here. 100 Days gives every pupil a code, saves the codes and classes (never names), and hands back your spreadsheet with the codes added, ready to give out. <a href="../pupil-codes/class-list-template.xlsx" download>Download the class list template</a> to get your list ready.</p>`;
+  if (data.roster === null) return `<p class="note">Uploading class lists needs a one-off setup in Supabase: open the SQL editor, paste in <a href="supabase-roster.sql" target="_blank" rel="noopener">supabase-roster.sql</a> and press Run. Then refresh this page.</p>`;
+  return `<p>Choose your class list: an Excel (.xlsx) or CSV file with a heading row and a <strong>Class</strong> column. Every pupil gets a code. Only the codes and classes are saved to 100 Days; names stay in your file, on your computer. You get the file back with a Pupil code column, ready to give out. <a href="../pupil-codes/class-list-template.xlsx" download>Download the class list template</a> to paste your pupils into.</p>
+  <label class="drop" id="roster-drop"><input type="file" id="roster-file" accept=".xlsx,.csv,.txt"><span>Choose a class list, or drag it here</span></label>
+  <div id="roster-plan" aria-live="polite"></div>
+  <p class="muted small">${data.roster.length} pupil${data.roster.length === 1 ? '' : 's'} on the class list so far.</p>`;
+}
+
+// Loads the code creator's scripts the first time a class list is chosen.
+let rosterLibs = null;
+function loadRosterLibs() {
+  const add = (src) => new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = () => rej(new Error('Could not load ' + src)); document.head.append(s); });
+  rosterLibs ??= add('../pupil-codes/lib/exceljs.min.js').then(() => add('../pupil-codes/codes.js')).then(() => add('../pupil-codes/workbook.js'))
+    .catch((e) => { rosterLibs = null; throw e; });
+  return rosterLibs;
+}
+
+let rosterFile = null; // { wb, ws, lay, name }
+async function chooseRoster(file) {
+  const plan = $('#roster-plan');
+  plan.innerHTML = '<p class="status">Reading…</p>';
+  try {
+    await loadRosterLibs();
+    const WB = window.PupilWorkbook;
+    const wb = await WB.open(file);
+    const ws = WB.firstSheet(wb);
+    const lay = WB.layout(ws);
+    const { pupils, withCode } = WB.countCodes(ws, lay);
+    if (!pupils) throw new Error('No pupils found under the heading row.');
+    if (!lay.classCol) throw new Error('No Class column found. Add a column headed "Class" and try again.');
+    rosterFile = { wb, ws, lay, name: file.name.replace(/\.[^.]+$/, '') };
+    plan.innerHTML = `<p><strong>${pupils}</strong> pupils on sheet "${esc(ws.name)}"${withCode ? `, ${withCode} with a code already (kept)` : ''}. Class column: <strong>${esc(lay.headers[lay.classCol - 1])}</strong>.</p>
+      <p><button class="btn primary" id="roster-go" type="button">Save to 100 Days and download</button></p>`;
+    $('#roster-go').addEventListener('click', saveRosterFile);
+  } catch (e) { plan.innerHTML = `<p class="status error">${esc(e.message)}</p>`; }
+}
+
+async function saveRosterFile() {
+  const btn = $('#roster-go'); const plan = $('#roster-plan');
+  btn.disabled = true;
+  try {
+    const { wb, ws, lay, name } = rosterFile;
+    const PC = window.PupilCodes; const WB = window.PupilWorkbook;
+    // Never reuse a code that is already in 100 Days
+    const roster = (await D.readRoster(session)) || [];
+    const avoid = [...data.students.keys(), ...roster.map((r) => r.studentId)];
+    const res = WB.addCodes(ws, lay, { avoid });
+    const badCode = res.pupils.filter((p) => !PC.CODE_RE.test(p.code.toUpperCase()));
+    const badClass = [...new Set(res.pupils.map((p) => p.cls).filter((c) => c && !PC.CLASS_RE.test(c)))];
+    if (res.dupes.length || badCode.length || badClass.length) {
+      throw new Error([
+        res.dupes.length ? `The file has a repeated code: ${res.dupes.join(', ')}.` : '',
+        badCode.length ? `Some codes in the file are not 6 to 12 letters and numbers (rows ${badCode.map((p) => p.row).join(', ')}). Clear them and they will get new ones.` : '',
+        badClass.length ? `Class names must be up to 12 letters, numbers, / or -: ${badClass.join(', ')}.` : '',
+      ].filter(Boolean).join(' ') + ' Nothing was saved.');
+    }
+    const rows = res.pupils.map((p) => ({ code: p.code.toUpperCase(), cls: p.cls }));
+    await D.saveRoster(session, rows);
+    const outName = `${name} with codes.xlsx`;
+    WB.download(outName, await WB.toBlob(wb));
+    const classes = [...new Set(rows.map((r) => r.cls).filter(Boolean))].sort(PC.classSort);
+    importMsgs = `<li class="ok">Saved ${rows.length} pupils in ${classes.length} class${classes.length === 1 ? '' : 'es'} to 100 Days (${res.made} new codes). Downloaded ${esc(outName)}: keep it on the school network, it has names in it. Class links are below.</li>`;
+    rosterFile = null;
+    await loadCloud();
+    const cl = $('#cl-list');
+    if (cl) { cl.value = classes.join(', '); cl.dispatchEvent(new Event('input')); }
+  } catch (e) {
+    plan.insertAdjacentHTML('beforeend', `<p class="status error">${esc(e.message)}</p>`);
+    btn.disabled = false;
+  }
+}
+
+function bindSetup() {
+  const rf = $('#roster-file');
+  if (rf) {
+    rf.addEventListener('change', (e) => { if (e.target.files[0]) chooseRoster(e.target.files[0]); e.target.value = ''; });
+    const rd = $('#roster-drop');
+    rd.addEventListener('dragover', (e) => { e.preventDefault(); rd.classList.add('over'); });
+    rd.addEventListener('dragleave', () => rd.classList.remove('over'));
+    rd.addEventListener('drop', (e) => { e.preventDefault(); rd.classList.remove('over'); if (e.dataTransfer.files[0]) chooseRoster(e.dataTransfer.files[0]); });
+  }
+  const inp = $('#cl-list');
+  if (!inp) return;
+  const show = () => {
+    const out = $('#cl-out');
+    const seen = new Set(); const ok = []; const bad = [];
+    inp.value.split(/[,;\n]+/).map((c) => c.trim()).filter(Boolean).forEach((c) => {
+      if (!/^[0-9A-Za-z/-]{1,12}$/.test(c)) bad.push(c); else if (!seen.has(c.toUpperCase())) { seen.add(c.toUpperCase()); ok.push(c); }
+    });
+    if (!ok.length && !bad.length) { out.innerHTML = ''; return; }
+    const base = new URL('index.html', location.href).href.replace(/index\.html$/, '');
+    const link = (q) => `${base}?${q}`;
+    const all = link('classes=' + ok.map(encodeURIComponent).join(','));
+    out.className = 'status';
+    out.innerHTML = (bad.length ? `<span class="error">Class codes are up to 12 letters, numbers, / or -: ${bad.map(esc).join(', ')}</span>` : '') +
+      (ok.length ? `<span class="cl-row"><strong>${ok.length > 1 ? 'All classes' : esc(ok[0])}</strong> <code>${esc(all)}</code> <button class="btn small" type="button" data-copy="${esc(all)}">Copy</button></span>` +
+        (ok.length > 1 ? ok.map((c) => { const l = link('class=' + encodeURIComponent(c)); return `<span class="cl-row"><strong>${esc(c)}</strong> <code>${esc(l)}</code> <button class="btn small" type="button" data-copy="${esc(l)}">Copy</button></span>`; }).join('') : '') : '');
+  };
+  inp.addEventListener('input', show);
+  $('#cl-form').addEventListener('submit', (e) => e.preventDefault());
+  $('#cl-out').addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-copy]'); if (!b) return;
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; } catch { b.textContent = 'Select it and copy'; }
+    setTimeout(() => { b.textContent = 'Copy'; }, 1500);
+  });
 }
 const dropZone = () => `<label class="drop" id="drop"><input type="file" id="files" multiple accept=".json,.csv,.txt"><span>Choose files, or drag them here</span></label><ul id="file-msg" class="file-msg" aria-live="polite"></ul>`;
 
@@ -150,7 +273,7 @@ function bindStart() {
     e.preventDefault(); const f = e.target;
     try { session = await D.passwordSignIn(f.email.value, f.password.value); await loadCloud(); } catch (err) { $('#pw-msg').textContent = err.message; $('#pw-msg').className = 'status error'; }
   });
-  bindFiles();
+  bindFiles(); bindSetup();
 }
 
 function bindFiles() {
@@ -239,7 +362,7 @@ function studentView(a) {
   const conf = {};
   r.comps.forEach((c) => (c.confidence || []).forEach((x) => { (conf[x.unitId] ??= []).push(x.rating); }));
   return `<section class="card"><div class="row-head"><label>Student <select id="f-stu">${opts}</select></label></div>
-  <h2>${label(r.code)} <span class="muted small">${esc(r.classId)} · ${esc(isSeparate(r.tier) ? 'Separate sciences: ' + tierLabel(r.tier) : 'Combined, ' + tierLabel(r.tier))}</span></h2>
+  <h2>${label(r.code)} <span class="muted small">${esc(r.classId)} · ${esc(!r.tier ? 'not signed in yet' : isSeparate(r.tier) ? 'Separate sciences: ' + tierLabel(r.tier) : 'Combined, ' + tierLabel(r.tier))}</span></h2>
   <div class="tiles">
     <div class="tile"><span class="t-label">Overall</span>${chip(r.overall)}</div>
     <div class="tile"><span class="t-label">Completion</span><span class="t-val">${r.comp ?? '—'}${r.comp != null ? '%' : ''}</span><span class="muted small">${r.done} of ${r.due} sessions</span></div>
@@ -283,7 +406,8 @@ function dataView() {
   <li><strong>Paper slips</strong>: a CSV with columns <code>code, day, score, confidence</code>.</li>
   <li><strong>Class list</strong>: a CSV with <code>code, class, tier</code>. Tier is F or H for Combined Science, or three letters for Biology, Chemistry and Physics on separates, such as HFH. Add a <code>name</code> column to see names. Names stay on this computer and are cleared when you close the tab.</li></ul></details>
   ${names.size ? `<p>${names.size} names loaded on this computer. <button class="btn small" id="forget" type="button">Forget names</button></p>` : ''}
-  <p><button class="btn small" id="restart" type="button">Start again</button></p></section>`;
+  <p><button class="btn small" id="restart" type="button">Start again</button></p></section>
+  ${setupCard()}`;
 }
 
 // ---------- events ----------
@@ -309,7 +433,7 @@ function bindTab(a) {
   $('#reload')?.addEventListener('click', loadCloud);
   $('#forget')?.addEventListener('click', () => { names.clear(); render(); });
   $('#restart')?.addEventListener('click', () => { names.clear(); localSlips.length = 0; signOutNow(); });
-  bindFiles();
+  bindFiles(); bindSetup();
 }
 
 async function saveSlips(e) {
