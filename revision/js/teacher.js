@@ -138,7 +138,46 @@ function startView() {
   <p>Drop in student export files, a paper-slip spreadsheet saved as CSV, or your class list.</p>
   ${dropZone()}
   <h2>Just looking?</h2>
-  <p><button class="btn" id="demo" type="button">Try it with demo data</button></p></section>`;
+  <p><button class="btn" id="demo" type="button">Try it with demo data</button></p></section>
+  ${setupCard()}`;
+}
+
+// Pupil codes and the class drop-down. Both run in the browser: nothing typed
+// here is uploaded, and a class link carries class codes only.
+function setupCard() {
+  return `<section class="card" id="class-setup"><h2>Setting up a class</h2>
+  <p><strong>Pupil codes.</strong> Make a code for every pupil with the <a href="../pupil-codes/" target="_blank" rel="noopener">pupil code creator</a>. It adds the codes to your Excel list on your computer, and also makes the class links below.</p>
+  <p><strong>Class drop-down.</strong> Type your classes, then send pupils the link. When they sign in they choose their class from a list instead of typing it.</p>
+  <form id="cl-form" class="cl-form"><label for="cl-list">Class codes <span class="muted">(separate with commas)</span></label>
+    <input id="cl-list" placeholder="11X1, 11X2, 11Y/Sc3" autocomplete="off">
+    <p id="cl-out" class="status" role="status"></p></form></section>`;
+}
+
+function bindSetup() {
+  const inp = $('#cl-list');
+  if (!inp) return;
+  const show = () => {
+    const out = $('#cl-out');
+    const seen = new Set(); const ok = []; const bad = [];
+    inp.value.split(/[,;\n]+/).map((c) => c.trim()).filter(Boolean).forEach((c) => {
+      if (!/^[0-9A-Za-z/-]{1,12}$/.test(c)) bad.push(c); else if (!seen.has(c.toUpperCase())) { seen.add(c.toUpperCase()); ok.push(c); }
+    });
+    if (!ok.length && !bad.length) { out.innerHTML = ''; return; }
+    const base = new URL('index.html', location.href).href.replace(/index\.html$/, '');
+    const link = (q) => `${base}?${q}`;
+    const all = link('classes=' + ok.map(encodeURIComponent).join(','));
+    out.className = 'status';
+    out.innerHTML = (bad.length ? `<span class="error">Class codes are up to 12 letters, numbers, / or -: ${bad.map(esc).join(', ')}</span>` : '') +
+      (ok.length ? `<span class="cl-row"><strong>${ok.length > 1 ? 'All classes' : esc(ok[0])}</strong> <code>${esc(all)}</code> <button class="btn small" type="button" data-copy="${esc(all)}">Copy</button></span>` +
+        (ok.length > 1 ? ok.map((c) => { const l = link('class=' + encodeURIComponent(c)); return `<span class="cl-row"><strong>${esc(c)}</strong> <code>${esc(l)}</code> <button class="btn small" type="button" data-copy="${esc(l)}">Copy</button></span>`; }).join('') : '') : '');
+  };
+  inp.addEventListener('input', show);
+  $('#cl-form').addEventListener('submit', (e) => e.preventDefault());
+  $('#cl-out').addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-copy]'); if (!b) return;
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; } catch { b.textContent = 'Select it and copy'; }
+    setTimeout(() => { b.textContent = 'Copy'; }, 1500);
+  });
 }
 const dropZone = () => `<label class="drop" id="drop"><input type="file" id="files" multiple accept=".json,.csv,.txt"><span>Choose files, or drag them here</span></label><ul id="file-msg" class="file-msg" aria-live="polite"></ul>`;
 
@@ -150,7 +189,7 @@ function bindStart() {
     e.preventDefault(); const f = e.target;
     try { session = await D.passwordSignIn(f.email.value, f.password.value); await loadCloud(); } catch (err) { $('#pw-msg').textContent = err.message; $('#pw-msg').className = 'status error'; }
   });
-  bindFiles();
+  bindFiles(); bindSetup();
 }
 
 function bindFiles() {
@@ -283,7 +322,8 @@ function dataView() {
   <li><strong>Paper slips</strong>: a CSV with columns <code>code, day, score, confidence</code>.</li>
   <li><strong>Class list</strong>: a CSV with <code>code, class, tier</code>. Tier is F or H for Combined Science, or three letters for Biology, Chemistry and Physics on separates, such as HFH. Add a <code>name</code> column to see names. Names stay on this computer and are cleared when you close the tab.</li></ul></details>
   ${names.size ? `<p>${names.size} names loaded on this computer. <button class="btn small" id="forget" type="button">Forget names</button></p>` : ''}
-  <p><button class="btn small" id="restart" type="button">Start again</button></p></section>`;
+  <p><button class="btn small" id="restart" type="button">Start again</button></p></section>
+  ${setupCard()}`;
 }
 
 // ---------- events ----------
@@ -309,7 +349,7 @@ function bindTab(a) {
   $('#reload')?.addEventListener('click', loadCloud);
   $('#forget')?.addEventListener('click', () => { names.clear(); render(); });
   $('#restart')?.addEventListener('click', () => { names.clear(); localSlips.length = 0; signOutNow(); });
-  bindFiles();
+  bindFiles(); bindSetup();
 }
 
 async function saveSlips(e) {

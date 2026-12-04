@@ -37,6 +37,7 @@ async function boot() {
 
   document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => showTab(b.dataset.tab)));
   $('#print-go').addEventListener('click', makeSheets);
+  setupClasses();
   $('#unlock-go').addEventListener('click', unlock);
   $('#passphrase').addEventListener('keydown', e => { if (e.key === 'Enter') unlock(); });
   $('#files').addEventListener('change', e => { handleFiles([...e.target.files]); e.target.value = ''; });
@@ -58,10 +59,125 @@ function showTab(name) {
   if (name === 'send') renderSend();
 }
 
+/* ---------- 1. print: classes and code lists ---------- */
+// The class drop-down lists the teacher's own classes (typed once, kept in
+// this browser) and the classes in an opened code list. Opening a list and
+// picking a class fills in that class's codes. The file is read here and
+// never leaves the computer; names in it are ignored.
+const CLASSES_KEY = 'optimark.classes';
+const codeList = { pupils: [], classes: [], name: '' };
+
+function savedClasses() {
+  try { return JSON.parse(localStorage.getItem(CLASSES_KEY) || '[]').filter(c => typeof c === 'string'); }
+  catch { return []; }
+}
+
+function fillClassSelect(keep) {
+  const sel = $('#print-class');
+  const current = keep ?? sel.value;
+  const seen = new Set();
+  const all = [...codeList.classes, ...savedClasses()].filter(c => {
+    const k = c.toUpperCase(); if (seen.has(k)) return false; seen.add(k); return true;
+  }).sort(PupilCodes.classSort);
+  const opts = [el('option', { value: '' }, codeList.pupils.length ? 'Choose a class' : 'No class')];
+  if (codeList.pupils.length > 0 && codeList.classes.length > 1) opts.push(el('option', { value: '*' }, 'Everyone on the list'));
+  for (const c of all) opts.push(el('option', { value: c }, c));
+  sel.replaceChildren(...opts);
+  sel.value = [...sel.options].some(o => o.value === current) ? current : '';
+}
+
+function pickClass() {
+  const cls = $('#print-class').value;
+  if (!codeList.pupils.length || !cls) return;
+  const rows = cls === '*' ? codeList.pupils
+    : codeList.pupils.filter(p => p.cls.toUpperCase() === cls.toUpperCase());
+  if (!rows.length) {
+    $('#print-codes').value = '';
+    setStatus($('#codes-status'), `No pupils in ${cls} on ${codeList.name}. Paste their codes below.`, 'bad');
+    return;
+  }
+  $('#print-codes').value = rows.map(p => (cls === '*' && p.cls ? `${p.code}\t${p.cls}` : p.code)).join('\n');
+  setStatus($('#codes-status'), `${rows.length} code(s) for ${cls === '*' ? 'everyone' : cls} from ${codeList.name}.`, 'ok');
+}
+
+let excelLoading = null;
+function loadExcelLib() {
+  if (window.ExcelJS) return Promise.resolve();
+  excelLoading ??= new Promise((res, rej) => {
+    const s = el('script', { src: 'vendor/exceljs.min.js' });
+    s.onload = res; s.onerror = () => { excelLoading = null; rej(new Error('Excel reader failed to load')); };
+    document.head.append(s);
+  });
+  return excelLoading;
+}
+
+async function rowsFromFile(file) {
+  if (/\.(csv|txt)$/i.test(file.name)) return [PupilCodes.parseCsv(await file.text())];
+  if (!/\.xlsx$/i.test(file.name)) throw new Error('Open an Excel .xlsx or CSV file. In Excel, File > Save As > Excel Workbook (.xlsx).');
+  await loadExcelLib();
+  const wb = new ExcelJS.Workbook();
+  await wb.xlsx.load(await file.arrayBuffer());
+  return wb.worksheets.map(ws => {
+    const rows = [];
+    for (let r = 1; r <= ws.rowCount; r++) {
+      const row = ws.getRow(r), vals = [];
+      for (let c = 1; c <= ws.columnCount; c++) vals.push(PupilCodes.cellText(row.getCell(c).value).trim());
+      rows.push(vals);
+    }
+    return rows;
+  });
+}
+
+async function openCodeList(file) {
+  const status = $('#codes-status');
+  setStatus(status, `Reading ${file.name}…`);
+  try {
+    const sheets = await rowsFromFile(file);
+    let best = null;
+    for (const rows of sheets) {
+      const r = PupilCodes.pupilsFromRows(rows);
+      if (!r.error) { best = r; break; }
+      best ??= r;
+    }
+    if (!best || best.error) throw new Error(best ? best.error : 'That file is empty.');
+    Object.assign(codeList, { pupils: best.pupils, classes: best.classes, name: file.name });
+    fillClassSelect('');
+    const n = best.pupils.length, k = best.classes.length;
+    setStatus(status, k
+      ? `${n} pupils in ${k} class${k === 1 ? '' : 'es'} from ${file.name}. Choose a class above.`
+      : `${n} pupils from ${file.name}, with no class column. Choose a class above, or leave it blank.`, 'ok');
+    if (!k) { $('#print-codes').value = best.pupils.map(p => p.code).join('\n'); }
+    else if (k === 1) { $('#print-class').value = best.classes[0]; pickClass(); }
+  } catch (e) {
+    setStatus(status, `Couldn't use ${file.name}: ${e.message}`, 'bad');
+  }
+}
+
+function setupClasses() {
+  fillClassSelect('');
+  $('#print-class').addEventListener('change', pickClass);
+  $('#codes-open').addEventListener('click', () => $('#codes-file').click());
+  $('#codes-file').addEventListener('change', e => { if (e.target.files[0]) openCodeList(e.target.files[0]); e.target.value = ''; });
+  const box = $('#classes-box'), inp = $('#classes-input');
+  $('#classes-edit').addEventListener('click', e => {
+    box.hidden = !box.hidden;
+    e.currentTarget.setAttribute('aria-expanded', String(!box.hidden));
+    if (!box.hidden) { inp.value = savedClasses().join(', '); inp.focus(); }
+  });
+  inp.addEventListener('input', () => {
+    const { classes, bad } = PupilCodes.parseClassList(inp.value);
+    try { localStorage.setItem(CLASSES_KEY, JSON.stringify(classes)); } catch { /* private window */ }
+    fillClassSelect();
+    $('#classes-msg').textContent = (classes.length ? `Saved ${classes.length} class${classes.length === 1 ? '' : 'es'}. ` : '') +
+      (bad.length ? `Left out (use up to 12 letters, numbers, / or -): ${bad.join(', ')}` : '');
+  });
+}
+
 /* ---------- 1. print ---------- */
 async function makeSheets() {
   const exam = state.exams[$('#print-exam').value];
-  const { pupils, errors } = Sheets.parseCodes($('#print-codes').value, $('#print-class').value.trim());
+  const { pupils, errors } = Sheets.parseCodes($('#print-codes').value,
+    $('#print-class').value === '*' ? '' : $('#print-class').value.trim());
   const errList = $('#print-errors');
   errList.replaceChildren(...errors.map(e => el('li', {}, e)));
   const status = $('#print-status');

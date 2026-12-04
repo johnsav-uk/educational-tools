@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<!-- connect-src 'none': the page cannot send anything anywhere. The pupil list never leaves this computer. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; font-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Pupil Code Creator</title>
+<link rel="stylesheet" href="style.css">
+<script src="lib/exceljs.min.js" defer></script>
+<script src="codes.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<script src="../assets/sst/sst.js" data-bar="none"></script>
+<header class="bar">
+  <div class="brand"><span class="atom"><i></i><i></i><i></i><i></i></span>
+    <span class="word"><span>SAVAGE</span><span>SCIENCE</span></span></div>
+  <div class="crumb">Pupil codes <span class="kind">Staff only</span></div>
+  <button class="theme-btn" data-sst-theme-toggle><i class="sst-theme-icon"></i><span class="sst-theme-label">Light</span></button>
+</header>
+
+<main>
+  <section class="intro">
+    <h1>Pupil <em>code</em> creator</h1>
+    <p class="lede">Give every pupil on a list a random code, then download the list again with the codes added.
+      The file is read and written <strong>on this computer only</strong>. Nothing is uploaded or saved online,
+      and this page has no way to send data anywhere.</p>
+  </section>
+
+  <section class="panel">
+    <div id="drop" class="drop" tabindex="0">
+      <p><strong>Drop your pupil list here</strong> or <label class="link" for="file">choose a file</label></p>
+      <p class="muted">Excel (.xlsx) or CSV. One row per pupil, with a heading row: name, class, anything you like.</p>
+      <input id="file" type="file" accept=".xlsx,.csv,.txt,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,text/csv" hidden>
+    </div>
+    <p id="load-status" class="status" role="status"></p>
+
+    <div id="setup" hidden>
+      <div class="grid3">
+        <div id="sheet-wrap">
+          <label for="sheet">Sheet</label>
+          <select id="sheet"></select>
+        </div>
+        <div>
+          <label for="code-col">Put the codes in</label>
+          <select id="code-col"></select>
+        </div>
+        <div>
+          <label for="class-col">Class column <span class="muted">(for the drop-downs)</span></label>
+          <select id="class-col"></select>
+        </div>
+        <div>
+          <label for="length">Code length</label>
+          <select id="length">
+            <option value="6" selected>6 characters (e.g. K7QD3M)</option>
+            <option value="7">7 characters</option>
+            <option value="8">8 characters</option>
+          </select>
+        </div>
+      </div>
+      <p id="existing-note" class="hint"></p>
+      <label class="check" id="replace-wrap" hidden><input type="checkbox" id="replace">
+        Replace the codes already in the file <span class="muted">(pupils would need their new codes, and old results would no longer match)</span></label>
+
+      <div class="actions">
+        <button id="go" class="primary">Make codes and download</button>
+        <span id="go-status" class="status" role="status"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="result" hidden>
+    <h2>Done</h2>
+    <p id="result-summary"></p>
+    <div class="table-wrap" id="preview-wrap"></div>
+
+    <div id="classes-box" hidden>
+      <h2>Class drop-downs</h2>
+      <p class="muted">These are the classes on your list. Pupils pick from them instead of typing.</p>
+      <ul class="plain">
+        <li><strong>OptiMark</strong>: on the Print tab, choose <em>Open code list</em> and pick this file. Then choose a class to fill in its codes.</li>
+        <li><strong>100 Days of Science</strong>: send pupils one of the links below. They choose their class from a drop-down when they sign in.</li>
+      </ul>
+      <div class="table-wrap"><table id="class-table">
+        <thead><tr><th>Class</th><th>Pupils</th><th>100 Days link</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <label for="class-list">Class list <span class="muted">(to paste into OptiMark or the 100 Days teacher dashboard)</span></label>
+      <div class="row"><input id="class-list" readonly><button data-copy="#class-list">Copy</button></div>
+    </div>
+  </section>
+
+  <details>
+    <summary>How the codes work</summary>
+    <ul>
+      <li>Codes are made by your browser's secure random number generator, so they don't follow a pattern and can't be worked out from a name.</li>
+      <li>They use capital consonants and the digits 2, 3, 4, 6, 7, 8 and 9: no vowels (so no words) and nothing that's easy to misread, like O and 0 or S and 5.</li>
+      <li>Every code on the list is different. Codes already in the file are kept, and new ones never repeat them, so you can add new pupils to the same file later.</li>
+      <li>The codes work in both OptiMark and 100 Days of Science.</li>
+      <li>Keep the downloaded file on the school network, like any other list of pupil names. Only the codes ever go online.</li>
+      <li>The rest of your spreadsheet (other sheets, formatting, formulas) is kept. Check the downloaded copy before you delete the original.</li>
+    </ul>
+  </details>
+</main>
+<footer>Pupil code creator · runs entirely in your browser</footer>
+</body>
+</html>

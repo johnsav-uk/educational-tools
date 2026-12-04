@@ -37,8 +37,19 @@
       <div>
         <label for="print-exam">Exam</label>
         <select id="print-exam"></select>
-        <label for="print-class">Class <span class="muted">(optional, printed on every sheet)</span></label>
-        <input id="print-class" maxlength="12" placeholder="e.g. 7X">
+        <label for="print-class">Class <span class="muted">(printed on every sheet)</span></label>
+        <select id="print-class"><option value="">No class</option></select>
+        <div class="row-links">
+          <button type="button" id="codes-open" class="small">Open code list…</button>
+          <button type="button" id="classes-edit" class="small" aria-expanded="false">Edit my classes</button>
+        </div>
+        <input id="codes-file" type="file" accept=".xlsx,.csv,.txt" hidden>
+        <p id="codes-status" class="hint">Open your pupil list (Excel or CSV, with a code column and a class column) and pick a class to fill in its codes. The file is read on this computer and never uploaded. No codes yet? Use the <a href="../pupil-codes/" target="_blank" rel="noopener">pupil code creator</a>.</p>
+        <div id="classes-box" class="classes-box" hidden>
+          <label for="classes-input">My classes <span class="muted">(separate with commas; kept in this browser)</span></label>
+          <input id="classes-input" placeholder="7X1, 7X2, 8Y3" autocomplete="off">
+          <p id="classes-msg" class="hint"></p>
+        </div>
         <p class="hint">Sheets are 2 sides of A4 at most. Print double-sided.</p>
       </div>
       <div>
@@ -110,6 +121,7 @@
 <script src="vendor/pdf-lib.min.js"></script>
 <script src="omr.js"></script>
 <script src="sheets.js"></script>
+<script src="pupil-codes.js"></script>
 <script type="module" src="app.js"></script>
 </body>
 </html>
