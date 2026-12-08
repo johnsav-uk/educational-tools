@@ -1,0 +1,1698 @@
+{
+ "kind": "bank",
+ "course": "7405",
+ "schemaVersion": "1.0.0",
+ "note": "Warm-up items, original, written to the AQA 7405 specification. Untaught sections (3.1.12, 3.2.4-3.2.6) are added before they join the cycle.",
+ "items": [
+  {
+   "taskId": "B-3.1.1-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.1.3"
+   ],
+   "marks": 1,
+   "prompt": "Which element has the electron configuration 1s^2^ 2s^2^ 2p^6^ 3s^2^ 3p^6^ 3d^5^ 4s^1^?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Chromium"
+    },
+    {
+     "id": "B",
+     "text": "Manganese",
+     "misconception": "Mn is 3d^5^ 4s^2^."
+    },
+    {
+     "id": "C",
+     "text": "Vanadium",
+     "misconception": "V is 3d^3^ 4s^2^."
+    },
+    {
+     "id": "D",
+     "text": "Iron",
+     "misconception": "Fe is 3d^6^ 4s^2^."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.1-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.1.3"
+   ],
+   "marks": 1,
+   "prompt": "Why is the first ionisation energy of aluminium lower than that of magnesium?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The outer electron is in a 3p subshell, which is higher in energy"
+    },
+    {
+     "id": "B",
+     "text": "Aluminium has a smaller nuclear charge",
+     "misconception": "Al has one more proton."
+    },
+    {
+     "id": "C",
+     "text": "The electron is removed from a paired orbital",
+     "misconception": "That explains the drop at sulfur."
+    },
+    {
+     "id": "D",
+     "text": "Aluminium has more shells",
+     "misconception": "Both are in Period 3."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.1-03",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.1.2"
+   ],
+   "marks": 1,
+   "prompt": "In time-of-flight mass spectrometry, which ions reach the detector first?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Ions with the smallest m/z"
+    },
+    {
+     "id": "B",
+     "text": "Ions with the largest m/z",
+     "misconception": "Heavier ions move more slowly for the same kinetic energy."
+    },
+    {
+     "id": "C",
+     "text": "Ions with the largest charge only",
+     "misconception": "It depends on m/z, not charge alone."
+    },
+    {
+     "id": "D",
+     "text": "All ions arrive together",
+     "misconception": "Then the instrument could not separate them."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.2-01",
+   "type": "numeric",
+   "specCodes": [
+    "3.1.2.2"
+   ],
+   "marks": 1,
+   "prompt": "Calculate the amount, in mol, of 4.40 g of carbon dioxide. (M~r~ CO~2~ = 44.0)",
+   "answer": 0.1,
+   "unit": "mol",
+   "tolerance": {
+    "mode": "percent",
+    "value": 1
+   },
+   "method": [
+    {
+     "step": "4.40 ÷ 44.0 = 0.100 mol",
+     "marks": 1
+    }
+   ],
+   "print": {
+    "answerLines": 3,
+    "workingBox": true
+   }
+  },
+  {
+   "taskId": "B-3.1.2-02",
+   "type": "numeric",
+   "specCodes": [
+    "3.1.2.5"
+   ],
+   "marks": 2,
+   "prompt": "Calculate the atom economy for making ethanol from glucose.\n\nC~6~H~12~O~6~ → 2C~2~H~5~OH + 2CO~2~   (M~r~: glucose 180.0, ethanol 46.0)",
+   "answer": 51.1,
+   "unit": "%",
+   "tolerance": {
+    "mode": "percent",
+    "value": 1
+   },
+   "method": [
+    {
+     "step": "2 × 46.0 = 92.0",
+     "marks": 1
+    },
+    {
+     "step": "92.0 ÷ 180.0 × 100 = 51.1%",
+     "marks": 1
+    }
+   ],
+   "print": {
+    "answerLines": 3,
+    "workingBox": true
+   }
+  },
+  {
+   "taskId": "B-3.1.2-03",
+   "type": "cloze",
+   "specCodes": [
+    "3.1.2.4"
+   ],
+   "marks": 1,
+   "prompt": "Complete the sentence.",
+   "text": "The [[1]] formula is the simplest whole-number ratio of atoms of each element in a compound.",
+   "gaps": [
+    {
+     "gap": 1,
+     "accept": [
+      "empirical"
+     ]
+    }
+   ],
+   "wordBank": [
+    "empirical",
+    "molecular",
+    "structural"
+   ]
+  },
+  {
+   "taskId": "B-3.1.3-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.3.5"
+   ],
+   "marks": 1,
+   "prompt": "What is the shape of the PCl~5~ molecule?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Trigonal bipyramidal"
+    },
+    {
+     "id": "B",
+     "text": "Square pyramidal",
+     "misconception": "That has 5 bonding pairs and 1 lone pair."
+    },
+    {
+     "id": "C",
+     "text": "Octahedral",
+     "misconception": "That has 6 bonding pairs."
+    },
+    {
+     "id": "D",
+     "text": "Tetrahedral",
+     "misconception": "That has 4 bonding pairs."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.3-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.3.5"
+   ],
+   "marks": 1,
+   "prompt": "What is the bond angle in an ammonia molecule?",
+   "options": [
+    {
+     "id": "A",
+     "text": "107°"
+    },
+    {
+     "id": "B",
+     "text": "109.5°",
+     "misconception": "The lone pair repels more than a bonding pair."
+    },
+    {
+     "id": "C",
+     "text": "104.5°",
+     "misconception": "That is water, with two lone pairs."
+    },
+    {
+     "id": "D",
+     "text": "120°",
+     "misconception": "That is trigonal planar."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.3-03",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.3.7"
+   ],
+   "marks": 1,
+   "prompt": "Which molecule can form hydrogen bonds with another molecule of itself?",
+   "options": [
+    {
+     "id": "A",
+     "text": "CH~3~OH"
+    },
+    {
+     "id": "B",
+     "text": "CH~3~Cl",
+     "misconception": "H must be bonded to N, O or F."
+    },
+    {
+     "id": "C",
+     "text": "CH~3~OCH~3~",
+     "misconception": "No H is bonded to O."
+    },
+    {
+     "id": "D",
+     "text": "HCl",
+     "misconception": "Cl is not electronegative enough here; H must be on N, O or F."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.4-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.4.1"
+   ],
+   "marks": 1,
+   "prompt": "Which condition is **not** part of standard conditions for enthalpy changes?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A catalyst is present"
+    },
+    {
+     "id": "B",
+     "text": "100 kPa",
+     "misconception": "This is a standard condition."
+    },
+    {
+     "id": "C",
+     "text": "A stated temperature, usually 298 K",
+     "misconception": "This is a standard condition."
+    },
+    {
+     "id": "D",
+     "text": "Solutions at 1.00 mol dm^−3^",
+     "misconception": "This is a standard condition."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.4-02",
+   "type": "numeric",
+   "specCodes": [
+    "3.1.4.4"
+   ],
+   "marks": 2,
+   "prompt": "Use mean bond enthalpies to calculate ΔH for H~2~ + Cl~2~ → 2HCl.\n\nH–H 436, Cl–Cl 243, H–Cl 432 (kJ mol^−1^)",
+   "answer": -185,
+   "unit": "kJ mol⁻¹",
+   "tolerance": {
+    "mode": "percent",
+    "value": 1
+   },
+   "method": [
+    {
+     "step": "bonds broken 436 + 243 = 679; bonds made 2 × 432 = 864",
+     "marks": 1
+    },
+    {
+     "step": "679 − 864 = −185 kJ mol^−1^",
+     "marks": 1
+    }
+   ],
+   "print": {
+    "answerLines": 3,
+    "workingBox": true
+   }
+  },
+  {
+   "taskId": "B-3.1.5-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.5.5"
+   ],
+   "marks": 1,
+   "prompt": "How does a catalyst increase the rate of a reaction?",
+   "options": [
+    {
+     "id": "A",
+     "text": "It gives an alternative route with a lower activation energy"
+    },
+    {
+     "id": "B",
+     "text": "It gives the particles more energy",
+     "misconception": "Temperature does that."
+    },
+    {
+     "id": "C",
+     "text": "It shifts the Maxwell–Boltzmann curve to the right",
+     "misconception": "The curve is unchanged; the E~a~ line moves left."
+    },
+    {
+     "id": "D",
+     "text": "It increases the equilibrium yield",
+     "misconception": "Catalysts do not change the position of equilibrium."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.5-02",
+   "type": "cloze",
+   "specCodes": [
+    "3.1.5.2"
+   ],
+   "marks": 2,
+   "prompt": "Complete the sentences about the Maxwell–Boltzmann distribution.",
+   "text": "The area under the curve equals the total number of [[1]]. The curve starts at the [[2]], because no particles have zero energy.",
+   "gaps": [
+    {
+     "gap": 1,
+     "accept": [
+      "particles",
+      "molecules"
+     ]
+    },
+    {
+     "gap": 2,
+     "accept": [
+      "origin",
+      "0",
+      "zero"
+     ]
+    }
+   ]
+  },
+  {
+   "taskId": "B-3.1.6-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.6.1"
+   ],
+   "marks": 1,
+   "prompt": "For an exothermic equilibrium, what happens to the yield of product when the temperature is increased?",
+   "options": [
+    {
+     "id": "A",
+     "text": "It decreases"
+    },
+    {
+     "id": "B",
+     "text": "It increases",
+     "misconception": "The equilibrium moves in the endothermic direction."
+    },
+    {
+     "id": "C",
+     "text": "It is unchanged",
+     "misconception": "Temperature changes the position of equilibrium."
+    },
+    {
+     "id": "D",
+     "text": "It decreases only if a catalyst is used",
+     "misconception": "A catalyst does not affect yield."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.6-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.6.2"
+   ],
+   "marks": 1,
+   "prompt": "What are the units of K~c~ for 2SO~2~(g) + O~2~(g) ⇌ 2SO~3~(g)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "mol^−1^ dm^3^"
+    },
+    {
+     "id": "B",
+     "text": "mol dm^−3^",
+     "misconception": "Upside down."
+    },
+    {
+     "id": "C",
+     "text": "No units",
+     "misconception": "The powers do not cancel here."
+    },
+    {
+     "id": "D",
+     "text": "mol^2^ dm^−6^",
+     "misconception": "Check the powers again."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.7-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.7"
+   ],
+   "marks": 1,
+   "prompt": "What is the oxidation state of chromium in Cr~2~O~7~^2−^?",
+   "options": [
+    {
+     "id": "A",
+     "text": "+6"
+    },
+    {
+     "id": "B",
+     "text": "+7",
+     "misconception": "2x − 14 = −2."
+    },
+    {
+     "id": "C",
+     "text": "+3",
+     "misconception": "That is Cr^3+^."
+    },
+    {
+     "id": "D",
+     "text": "+12",
+     "misconception": "Divide by the two Cr atoms."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.7-02",
+   "type": "cloze",
+   "specCodes": [
+    "3.1.7"
+   ],
+   "marks": 2,
+   "prompt": "Complete the half-equation.",
+   "text": "MnO~4~^−^ + 8H^+^ + [[1]]e^−^ → Mn^2+^ + [[2]]H~2~O",
+   "gaps": [
+    {
+     "gap": 1,
+     "accept": [
+      "5"
+     ]
+    },
+    {
+     "gap": 2,
+     "accept": [
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "taskId": "B-3.1.8-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.8.2"
+   ],
+   "marks": 1,
+   "prompt": "Which change has the largest increase in entropy?",
+   "options": [
+    {
+     "id": "A",
+     "text": "H~2~O(l) → H~2~O(g)"
+    },
+    {
+     "id": "B",
+     "text": "H~2~O(g) → H~2~O(l)",
+     "misconception": "Entropy decreases."
+    },
+    {
+     "id": "C",
+     "text": "H~2~O(s) → H~2~O(l)",
+     "misconception": "Melting increases entropy, but less than boiling."
+    },
+    {
+     "id": "D",
+     "text": "N~2~(g) + 3H~2~(g) → 2NH~3~(g)",
+     "misconception": "Fewer moles of gas: entropy decreases."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.8-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.8.1"
+   ],
+   "marks": 1,
+   "prompt": "The experimental lattice enthalpy of AgCl is more exothermic than the theoretical value from a perfect ionic model. What does this show?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The bonding in AgCl has some covalent character"
+    },
+    {
+     "id": "B",
+     "text": "AgCl is purely ionic",
+     "misconception": "Then the values would agree."
+    },
+    {
+     "id": "C",
+     "text": "Ag^+^ is larger than expected",
+     "misconception": "The difference comes from polarisation."
+    },
+    {
+     "id": "D",
+     "text": "The Born–Haber cycle is wrong",
+     "misconception": "Born–Haber gives the experimental value."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.9-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.9.1"
+   ],
+   "marks": 1,
+   "prompt": "What happens to the rate constant, k, when the temperature increases?",
+   "options": [
+    {
+     "id": "A",
+     "text": "It increases"
+    },
+    {
+     "id": "B",
+     "text": "It stays the same",
+     "misconception": "k is constant only at a fixed temperature."
+    },
+    {
+     "id": "C",
+     "text": "It decreases",
+     "misconception": "The Arrhenius equation shows k rises with T."
+    },
+    {
+     "id": "D",
+     "text": "It depends on the concentrations",
+     "misconception": "k does not depend on concentration."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.9-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.9.2"
+   ],
+   "marks": 1,
+   "prompt": "A reactant appears in the rate equation but not in the overall equation. What is it?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A catalyst"
+    },
+    {
+     "id": "B",
+     "text": "A spectator ion",
+     "misconception": "Spectator ions do not appear in the rate equation."
+    },
+    {
+     "id": "C",
+     "text": "An intermediate",
+     "misconception": "Intermediates are not in the rate equation."
+    },
+    {
+     "id": "D",
+     "text": "A product",
+     "misconception": "Products are in the overall equation."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.10-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.10"
+   ],
+   "marks": 1,
+   "prompt": "What is the sum of the mole fractions of all the gases in a mixture?",
+   "options": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "100",
+     "misconception": "Mole fractions are not percentages."
+    },
+    {
+     "id": "C",
+     "text": "The total pressure",
+     "misconception": "Partial pressures add up to the total pressure."
+    },
+    {
+     "id": "D",
+     "text": "It depends on the mixture",
+     "misconception": "It is always 1."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.10-02",
+   "type": "numeric",
+   "specCodes": [
+    "3.1.10"
+   ],
+   "marks": 1,
+   "prompt": "A gas mixture at 150 kPa contains 0.25 mol O~2~ and 0.75 mol N~2~. Calculate the partial pressure of oxygen.",
+   "answer": 37.5,
+   "unit": "kPa",
+   "tolerance": {
+    "mode": "percent",
+    "value": 1
+   },
+   "method": [
+    {
+     "step": "0.25 ÷ 1.00 × 150 = 37.5 kPa",
+     "marks": 1
+    }
+   ],
+   "print": {
+    "answerLines": 3,
+    "workingBox": true
+   }
+  },
+  {
+   "taskId": "B-3.1.11-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.11.1"
+   ],
+   "marks": 1,
+   "prompt": "What is the salt bridge in a cell usually made from?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Filter paper soaked in saturated potassium nitrate solution"
+    },
+    {
+     "id": "B",
+     "text": "A copper wire",
+     "misconception": "A wire would not allow ions to move."
+    },
+    {
+     "id": "C",
+     "text": "Filter paper soaked in sodium chloride solution",
+     "misconception": "Chloride ions can react with some ions in the half-cells."
+    },
+    {
+     "id": "D",
+     "text": "A glass rod",
+     "misconception": "Glass does not conduct."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.1.11-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.1.11.2"
+   ],
+   "marks": 1,
+   "prompt": "Why is a hydrogen–oxygen fuel cell not rechargeable?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The reactants are supplied continuously and the product (water) leaves the cell"
+    },
+    {
+     "id": "B",
+     "text": "It has no electrodes",
+     "misconception": "It has platinum electrodes."
+    },
+    {
+     "id": "C",
+     "text": "Its EMF is too small",
+     "misconception": "EMF does not decide this."
+    },
+    {
+     "id": "D",
+     "text": "It contains lithium",
+     "misconception": "Those are lithium cells."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.2.1-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.2.1.1"
+   ],
+   "marks": 1,
+   "prompt": "Which block of the periodic table is sulfur in?",
+   "options": [
+    {
+     "id": "A",
+     "text": "p"
+    },
+    {
+     "id": "B",
+     "text": "s",
+     "misconception": "Its outer electrons are 3s^2^ 3p^4^."
+    },
+    {
+     "id": "C",
+     "text": "d",
+     "misconception": "d-block starts at scandium."
+    },
+    {
+     "id": "D",
+     "text": "f",
+     "misconception": "f-block is the lanthanides and actinides."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.2.1-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.2.1.2"
+   ],
+   "marks": 1,
+   "prompt": "Why does atomic radius decrease across Period 3?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Nuclear charge increases while shielding stays similar"
+    },
+    {
+     "id": "B",
+     "text": "More shells are added",
+     "misconception": "Electrons go into the same shell."
+    },
+    {
+     "id": "C",
+     "text": "Electrons repel each other less",
+     "misconception": "Repulsion is not the reason."
+    },
+    {
+     "id": "D",
+     "text": "The atoms become more metallic",
+     "misconception": "They become less metallic."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.2.2-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.2.2"
+   ],
+   "marks": 1,
+   "prompt": "What is magnesium used for in the extraction of titanium?",
+   "options": [
+    {
+     "id": "A",
+     "text": "To reduce TiCl~4~ to titanium"
+    },
+    {
+     "id": "B",
+     "text": "To oxidise TiO~2~",
+     "misconception": "Mg is a reducing agent."
+    },
+    {
+     "id": "C",
+     "text": "As a catalyst",
+     "misconception": "Mg is used up."
+    },
+    {
+     "id": "D",
+     "text": "To make the electrolyte",
+     "misconception": "Titanium is not extracted by electrolysis here."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.2.2-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.2.2"
+   ],
+   "marks": 1,
+   "prompt": "Which use of a Group 2 compound is correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Barium sulfate is used in X-ray \"barium meals\""
+    },
+    {
+     "id": "B",
+     "text": "Barium chloride is used in barium meals",
+     "misconception": "BaCl~2~ is soluble and toxic."
+    },
+    {
+     "id": "C",
+     "text": "Magnesium hydroxide is used to raise soil pH, as lime",
+     "misconception": "Lime is calcium hydroxide."
+    },
+    {
+     "id": "D",
+     "text": "Calcium oxide is used as an indigestion remedy",
+     "misconception": "Mg(OH)~2~ is used in indigestion remedies."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.2.3-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.2.3.1"
+   ],
+   "marks": 1,
+   "prompt": "Which halide ion reduces concentrated sulfuric acid to hydrogen sulfide?",
+   "options": [
+    {
+     "id": "A",
+     "text": "I^−^"
+    },
+    {
+     "id": "B",
+     "text": "Cl^−^",
+     "misconception": "Chloride is too weak a reducing agent."
+    },
+    {
+     "id": "C",
+     "text": "Br^−^",
+     "misconception": "Bromide reduces it only to SO~2~."
+    },
+    {
+     "id": "D",
+     "text": "F^−^",
+     "misconception": "Fluoride is the weakest reducing agent."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.2.3-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.2.3.2"
+   ],
+   "marks": 1,
+   "prompt": "Chlorine reacts with cold dilute sodium hydroxide. Which products form?",
+   "options": [
+    {
+     "id": "A",
+     "text": "NaCl, NaClO and H~2~O"
+    },
+    {
+     "id": "B",
+     "text": "NaCl and H~2~",
+     "misconception": "No hydrogen forms."
+    },
+    {
+     "id": "C",
+     "text": "NaClO~3~ only",
+     "misconception": "That needs hot alkali and also gives NaCl."
+    },
+    {
+     "id": "D",
+     "text": "HCl and NaOCl",
+     "misconception": "In alkali, acid is neutralised."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.1-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.1.3"
+   ],
+   "marks": 1,
+   "prompt": "Which compound has E/Z isomers?",
+   "options": [
+    {
+     "id": "A",
+     "text": "But-2-ene"
+    },
+    {
+     "id": "B",
+     "text": "But-1-ene",
+     "misconception": "One carbon of the C=C has two H atoms."
+    },
+    {
+     "id": "C",
+     "text": "Propene",
+     "misconception": "One carbon of the C=C has two H atoms."
+    },
+    {
+     "id": "D",
+     "text": "2-methylpropene",
+     "misconception": "One carbon has two CH~3~ groups."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.1-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.1.1"
+   ],
+   "marks": 1,
+   "prompt": "What is the IUPAC name of CH~3~CH(CH~3~)CH~2~CH~3~?",
+   "options": [
+    {
+     "id": "A",
+     "text": "2-methylbutane"
+    },
+    {
+     "id": "B",
+     "text": "3-methylbutane",
+     "misconception": "Number from the end that gives the lowest locant."
+    },
+    {
+     "id": "C",
+     "text": "Pentane",
+     "misconception": "It is branched."
+    },
+    {
+     "id": "D",
+     "text": "2-ethylpropane",
+     "misconception": "Find the longest chain: four carbons."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.2-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.2.4"
+   ],
+   "marks": 1,
+   "prompt": "In the free-radical chlorination of methane, which is a termination step?",
+   "options": [
+    {
+     "id": "A",
+     "text": "CH~3~• + Cl• → CH~3~Cl"
+    },
+    {
+     "id": "B",
+     "text": "Cl~2~ → 2Cl•",
+     "misconception": "That is initiation."
+    },
+    {
+     "id": "C",
+     "text": "CH~4~ + Cl• → CH~3~• + HCl",
+     "misconception": "That is propagation."
+    },
+    {
+     "id": "D",
+     "text": "CH~3~• + Cl~2~ → CH~3~Cl + Cl•",
+     "misconception": "That is propagation."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.2-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.2.3"
+   ],
+   "marks": 1,
+   "prompt": "Which pollutant is removed by a catalytic converter?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Nitrogen monoxide"
+    },
+    {
+     "id": "B",
+     "text": "Carbon dioxide",
+     "misconception": "CO~2~ is a product of the converter."
+    },
+    {
+     "id": "C",
+     "text": "Sulfur dioxide",
+     "misconception": "Flue gas desulfurisation removes SO~2~ at power stations."
+    },
+    {
+     "id": "D",
+     "text": "Water vapour",
+     "misconception": "Water is not a pollutant here."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.3-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.3.1"
+   ],
+   "marks": 1,
+   "prompt": "Which halogenoalkane is hydrolysed fastest by water?",
+   "options": [
+    {
+     "id": "A",
+     "text": "1-iodobutane"
+    },
+    {
+     "id": "B",
+     "text": "1-chlorobutane",
+     "misconception": "The C–Cl bond is stronger."
+    },
+    {
+     "id": "C",
+     "text": "1-bromobutane",
+     "misconception": "C–Br is stronger than C–I."
+    },
+    {
+     "id": "D",
+     "text": "1-fluorobutane",
+     "misconception": "C–F is the strongest bond."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "Bond enthalpy, not polarity, decides the rate: C–I is the weakest bond."
+  },
+  {
+   "taskId": "B-3.3.3-02",
+   "type": "cloze",
+   "specCodes": [
+    "3.3.3.3"
+   ],
+   "marks": 2,
+   "prompt": "Complete the sentence about ozone depletion.",
+   "text": "Chlorine [[1]] formed when UV light breaks C–Cl bonds in CFCs act as a [[2]] for the decomposition of ozone.",
+   "gaps": [
+    {
+     "gap": 1,
+     "accept": [
+      "radicals",
+      "free radicals",
+      "atoms"
+     ]
+    },
+    {
+     "gap": 2,
+     "accept": [
+      "catalyst"
+     ]
+    }
+   ]
+  },
+  {
+   "taskId": "B-3.3.4-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.4.2"
+   ],
+   "marks": 1,
+   "prompt": "Propene reacts with HBr. Why is 2-bromopropane the major product?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The secondary carbocation intermediate is more stable"
+    },
+    {
+     "id": "B",
+     "text": "The primary carbocation is more stable",
+     "misconception": "Alkyl groups stabilise the positive charge."
+    },
+    {
+     "id": "C",
+     "text": "Bromine is more electronegative than carbon",
+     "misconception": "True, but not the reason."
+    },
+    {
+     "id": "D",
+     "text": "2-bromopropane has a lower M~r~",
+     "misconception": "Both have the same M~r~."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.4-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.4.1"
+   ],
+   "marks": 1,
+   "prompt": "What is seen when bromine water is shaken with cyclohexene?",
+   "options": [
+    {
+     "id": "A",
+     "text": "It changes from orange to colourless"
+    },
+    {
+     "id": "B",
+     "text": "It changes from colourless to orange",
+     "misconception": "Bromine is orange to start with."
+    },
+    {
+     "id": "C",
+     "text": "A white precipitate forms",
+     "misconception": "That is not this test."
+    },
+    {
+     "id": "D",
+     "text": "No change",
+     "misconception": "That is for an alkane."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "practicalId": 6
+  },
+  {
+   "taskId": "B-3.3.5-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.5.2"
+   ],
+   "marks": 1,
+   "prompt": "Which alcohol cannot be oxidised by acidified potassium dichromate(VI)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "2-methylpropan-2-ol"
+    },
+    {
+     "id": "B",
+     "text": "Propan-2-ol",
+     "misconception": "Secondary alcohols oxidise to ketones."
+    },
+    {
+     "id": "C",
+     "text": "Ethanol",
+     "misconception": "Primary alcohols oxidise."
+    },
+    {
+     "id": "D",
+     "text": "Butan-1-ol",
+     "misconception": "Primary alcohols oxidise."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "practicalId": 6
+  },
+  {
+   "taskId": "B-3.3.5-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.5.1"
+   ],
+   "marks": 1,
+   "prompt": "What are the conditions for making ethanol by fermentation?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Yeast, 35 °C, anaerobic"
+    },
+    {
+     "id": "B",
+     "text": "Phosphoric acid catalyst, 300 °C",
+     "misconception": "That is the hydration of ethene."
+    },
+    {
+     "id": "C",
+     "text": "Yeast, 80 °C, aerobic",
+     "misconception": "Enzymes denature, and oxygen gives ethanoic acid."
+    },
+    {
+     "id": "D",
+     "text": "Nickel catalyst, 150 °C",
+     "misconception": "That is hydrogenation."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.6-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.6.3"
+   ],
+   "marks": 1,
+   "prompt": "An infrared spectrum has a broad absorption at 2500–3000 cm^−1^ and a strong one at about 1700 cm^−1^. Which functional group is present?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Carboxylic acid"
+    },
+    {
+     "id": "B",
+     "text": "Alcohol",
+     "misconception": "Alcohol O–H is at 3230–3550 cm^−1^ and there would be no C=O."
+    },
+    {
+     "id": "C",
+     "text": "Ketone",
+     "misconception": "A ketone has no broad O–H band."
+    },
+    {
+     "id": "D",
+     "text": "Alkene",
+     "misconception": "C=C is at about 1650 cm^−1^."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.6-02",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.6.2"
+   ],
+   "marks": 1,
+   "prompt": "Two compounds both have M~r~ 44 to the nearest whole number. How does high-resolution mass spectrometry tell them apart?",
+   "options": [
+    {
+     "id": "A",
+     "text": "It measures M~r~ to several decimal places, which differ for different formulae"
+    },
+    {
+     "id": "B",
+     "text": "It shows their functional groups",
+     "misconception": "That is infrared."
+    },
+    {
+     "id": "C",
+     "text": "It shows how many H environments they have",
+     "misconception": "That is NMR."
+    },
+    {
+     "id": "D",
+     "text": "It cannot",
+     "misconception": "Precise masses differ: e.g. CO~2~ 43.990 and C~3~H~8~ 44.063."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.7-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.7"
+   ],
+   "marks": 1,
+   "prompt": "How can two enantiomers be told apart?",
+   "options": [
+    {
+     "id": "A",
+     "text": "They rotate plane-polarised light in opposite directions"
+    },
+    {
+     "id": "B",
+     "text": "They have different boiling points",
+     "misconception": "Their physical properties are the same."
+    },
+    {
+     "id": "C",
+     "text": "They have different IR spectra",
+     "misconception": "Their IR spectra are the same."
+    },
+    {
+     "id": "D",
+     "text": "Only one reacts with acids",
+     "misconception": "They react the same way with non-chiral reagents."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.8-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.8"
+   ],
+   "marks": 1,
+   "prompt": "Why is the product of HCN addition to an aldehyde a racemic mixture?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The C=O group is planar, so the nucleophile can attack from either side equally"
+    },
+    {
+     "id": "B",
+     "text": "The product has no chiral centre",
+     "misconception": "It does (except from methanal)."
+    },
+    {
+     "id": "C",
+     "text": "Cyanide is a weak nucleophile",
+     "misconception": "Strength is not the reason."
+    },
+    {
+     "id": "D",
+     "text": "The reaction is reversible",
+     "misconception": "Not the reason."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.9-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.9.1"
+   ],
+   "marks": 1,
+   "prompt": "What is produced when a vegetable oil is heated with methanol and a catalyst?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Biodiesel (methyl esters) and glycerol"
+    },
+    {
+     "id": "B",
+     "text": "Soap and glycerol",
+     "misconception": "Soap comes from hydrolysis with NaOH."
+    },
+    {
+     "id": "C",
+     "text": "Margarine",
+     "misconception": "That needs hydrogenation."
+    },
+    {
+     "id": "D",
+     "text": "Fatty acids and methanal",
+     "misconception": "Methanol is not oxidised."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.10-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.10.1"
+   ],
+   "marks": 1,
+   "prompt": "Why is benzene more stable than the hypothetical cyclohexa-1,3,5-triene?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Its π electrons are delocalised"
+    },
+    {
+     "id": "B",
+     "text": "It has three C=C bonds",
+     "misconception": "That describes the hypothetical structure."
+    },
+    {
+     "id": "C",
+     "text": "Its C–H bonds are stronger",
+     "misconception": "Not the reason."
+    },
+    {
+     "id": "D",
+     "text": "It is a liquid",
+     "misconception": "Not the reason."
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "explanation": "The enthalpy of hydrogenation of benzene is about 150 kJ mol^−1^ less exothermic than three times that of cyclohexene."
+  },
+  {
+   "taskId": "B-3.3.11-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.11.2"
+   ],
+   "marks": 1,
+   "prompt": "Which is the strongest base?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Ethylamine"
+    },
+    {
+     "id": "B",
+     "text": "Ammonia",
+     "misconception": "The alkyl group pushes electron density onto N in ethylamine."
+    },
+    {
+     "id": "C",
+     "text": "Phenylamine",
+     "misconception": "The lone pair is delocalised into the ring."
+    },
+    {
+     "id": "D",
+     "text": "Ethanamide",
+     "misconception": "Amides are not basic here."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.12-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.12.2"
+   ],
+   "marks": 1,
+   "prompt": "Why are polyesters and polyamides biodegradable, unlike poly(alkenes)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "They have polar bonds that can be hydrolysed"
+    },
+    {
+     "id": "B",
+     "text": "They have no polar bonds",
+     "misconception": "They have polar C=O and C–O/C–N bonds."
+    },
+    {
+     "id": "C",
+     "text": "They are addition polymers",
+     "misconception": "They are condensation polymers."
+    },
+    {
+     "id": "D",
+     "text": "They have lower M~r~",
+     "misconception": "Not the reason."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.13-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.13.4"
+   ],
+   "marks": 1,
+   "prompt": "Which bases pair together in DNA?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Adenine with thymine, cytosine with guanine"
+    },
+    {
+     "id": "B",
+     "text": "Adenine with guanine",
+     "misconception": "Purines pair with pyrimidines."
+    },
+    {
+     "id": "C",
+     "text": "Cytosine with thymine",
+     "misconception": "Check the hydrogen bonding pattern."
+    },
+    {
+     "id": "D",
+     "text": "Adenine with uracil",
+     "misconception": "Uracil is in RNA."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.14-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.14"
+   ],
+   "marks": 1,
+   "prompt": "Which reagent converts a nitrile into a primary amine?",
+   "options": [
+    {
+     "id": "A",
+     "text": "LiAlH~4~ (or H~2~ with a nickel catalyst)"
+    },
+    {
+     "id": "B",
+     "text": "NaBH~4~",
+     "misconception": "Not strong enough on this specification route."
+    },
+    {
+     "id": "C",
+     "text": "Acidified dichromate",
+     "misconception": "That is an oxidising agent."
+    },
+    {
+     "id": "D",
+     "text": "Ethanolic KOH",
+     "misconception": "That is for elimination."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.15-01",
+   "type": "mcq",
+   "specCodes": [
+    "3.3.15"
+   ],
+   "marks": 1,
+   "prompt": "Why is TMS used as the standard in NMR?",
+   "options": [
+    {
+     "id": "A",
+     "text": "It gives a single strong peak away from most other peaks"
+    },
+    {
+     "id": "B",
+     "text": "It is a good solvent for all compounds",
+     "misconception": "Deuterated solvents are used."
+    },
+    {
+     "id": "C",
+     "text": "It has no hydrogen atoms",
+     "misconception": "It has 12 equivalent H atoms."
+    },
+    {
+     "id": "D",
+     "text": "It reacts with the sample",
+     "misconception": "It is inert."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "taskId": "B-3.3.16-01",
+   "type": "numeric",
+   "specCodes": [
+    "3.3.16"
+   ],
+   "marks": 1,
+   "prompt": "In a TLC experiment the solvent front moves 8.0 cm and a spot moves 3.2 cm. Calculate the R~f~ value.",
+   "answer": 0.4,
+   "unit": "",
+   "tolerance": {
+    "mode": "percent",
+    "value": 1
+   },
+   "method": [
+    {
+     "step": "3.2 ÷ 8.0 = 0.40",
+     "marks": 1
+    }
+   ],
+   "print": {
+    "answerLines": 3,
+    "workingBox": true
+   },
+   "practicalId": 12
+  }
+ ]
+}
