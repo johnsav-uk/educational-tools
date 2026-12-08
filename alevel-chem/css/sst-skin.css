@@ -1,0 +1,33 @@
+/* johnsav.co.uk skin: maps the revision app's own colours onto the Savage
+   Science Tools tokens (--sst-* in ../assets/sst/sst.css), so the pages share
+   the site's look and follow its Light / Dark button. Loaded only in the
+   build for that site (tools/build_johnsav.py). */
+:root:root:root { /* specificity beats the apps' own dark-mode media blocks */
+  --bg: var(--sst-bg); --surface: var(--sst-card); --ink: var(--sst-text); --quiet: var(--sst-text-muted);
+  --line: var(--sst-line-strong);
+  --accent: #3fd0e2; --accent-ink: #0b1a1e; --accent-soft: #12333a; --brand-2: #ef86ac; /* school teal, dark version */
+  --ok: var(--sst-green); --ok-soft: var(--sst-good-bg);
+  --part: var(--sst-amber); --part-soft: var(--sst-warn-bg);
+  --no: var(--sst-red); --no-soft: var(--sst-bad-bg);
+  --bio: var(--sst-bio); --chem: var(--sst-chem); --phys: var(--sst-phys);
+  --font: "Lato", var(--sst-font);
+  --g: var(--sst-green); --g-soft: var(--sst-good-bg); --a: var(--sst-amber); --a-soft: var(--sst-warn-bg);
+  --r: var(--sst-red); --r-soft: var(--sst-bad-bg); --n-soft: var(--sst-raised);
+}
+/* Light mode: the school teal, with white text on buttons. */
+:root:root.theme-light { --accent: #007a8b; --accent-ink: #ffffff; --accent-soft: #dff3f6; --brand-2: #a8366a; }
+/* Tints are a light-mode reading aid; dark mode keeps the site's navy. */
+:root:root.theme-light[data-tint="cream"] { --bg: #f3ecd8; --surface: #fdf8ea; }
+:root:root.theme-light[data-tint="blue"] { --bg: #dfeaf5; --surface: #eef5fc; }
+:root:root.theme-light[data-tint="green"] { --bg: #dfefe2; --surface: #eff8f0; }
+:root:root[data-font="easy"] { --font: Verdana, Tahoma, "Segoe UI", sans-serif; }
+
+body { background: var(--bg); color: var(--ink); }
+/* Flat surfaces and hairline borders, as on the rest of the site. */
+.card, .tile, .topbar { box-shadow: none; }
+.card { border-color: var(--sst-line); }
+.topbar { background: var(--bar) bottom / 100% 6px no-repeat, var(--brand); border-bottom: 0; }
+.logo { border-radius: 8px; }
+.btn { border-radius: 8px; }
+:root:root[data-font="dyslexic"] { --font: "OpenDyslexic", Verdana, sans-serif; }
+:root[data-font="dyslexic"] body { line-height: 1.7; word-spacing: 0.08em; }

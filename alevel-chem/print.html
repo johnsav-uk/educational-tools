@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Print packs</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/print.css">
+<script type="module" src="js/print.js"></script>
+</head>
+<body>
+<form id="controls" class="controls" aria-label="What to print">
+  <h1>Print packs: A-Level Chemistry Revision</h1>
+  <div class="row">
+    <label>From session <input name="from" type="number" min="1" max="120" value="1"></label>
+    <label>To session <input name="to" type="number" min="1" max="120" value="5"></label>
+    <button type="submit">Print</button>
+  </div>
+  <fieldset><legend class="help">Include</legend>
+    <label><input type="checkbox" name="pack" checked> Question booklet</label>
+    <label><input type="checkbox" name="answers"> Answers and mark scheme booklet</label>
+  </fieldset>
+  <p id="summary" class="help" role="status"></p>
+  <p class="help">Each session starts on a new page. The answer booklet starts on a new page after the questions, so it can be handed out separately. Use A4, portrait, “Background graphics” off.</p>
+</form>
+<main id="packs"></main>
+</body>
+</html>
