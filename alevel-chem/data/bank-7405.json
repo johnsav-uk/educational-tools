@@ -15,26 +15,26 @@
    "options": [
     {
      "id": "A",
-     "text": "Chromium"
-    },
-    {
-     "id": "B",
      "text": "Manganese",
      "misconception": "Mn is 3d^5^ 4s^2^."
     },
     {
+     "id": "B",
+     "text": "Iron",
+     "misconception": "Fe is 3d^6^ 4s^2^."
+    },
+    {
      "id": "C",
-     "text": "Vanadium",
-     "misconception": "V is 3d^3^ 4s^2^."
+     "text": "Chromium"
     },
     {
      "id": "D",
-     "text": "Iron",
-     "misconception": "Fe is 3d^6^ 4s^2^."
+     "text": "Vanadium",
+     "misconception": "V is 3d^3^ 4s^2^."
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -48,7 +48,8 @@
    "options": [
     {
      "id": "A",
-     "text": "The outer electron is in a 3p subshell, which is higher in energy"
+     "text": "Aluminium has more shells",
+     "misconception": "Both are in Period 3."
     },
     {
      "id": "B",
@@ -57,17 +58,16 @@
     },
     {
      "id": "C",
-     "text": "The electron is removed from a paired orbital",
-     "misconception": "That explains the drop at sulfur."
+     "text": "The outer electron is in a 3p subshell, which is higher in energy"
     },
     {
      "id": "D",
-     "text": "Aluminium has more shells",
-     "misconception": "Both are in Period 3."
+     "text": "The electron is removed from a paired orbital",
+     "misconception": "That explains the drop at sulfur."
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -81,7 +81,8 @@
    "options": [
     {
      "id": "A",
-     "text": "Ions with the smallest m/z"
+     "text": "Ions with the largest charge only",
+     "misconception": "It depends on m/z, not charge alone."
     },
     {
      "id": "B",
@@ -90,8 +91,7 @@
     },
     {
      "id": "C",
-     "text": "Ions with the largest charge only",
-     "misconception": "It depends on m/z, not charge alone."
+     "text": "Ions with the smallest m/z"
     },
     {
      "id": "D",
@@ -100,7 +100,7 @@
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -191,12 +191,13 @@
    "options": [
     {
      "id": "A",
-     "text": "Trigonal bipyramidal"
+     "text": "Square pyramidal",
+     "misconception": "That has 5 bonding pairs and 1 lone pair."
     },
     {
      "id": "B",
-     "text": "Square pyramidal",
-     "misconception": "That has 5 bonding pairs and 1 lone pair."
+     "text": "Tetrahedral",
+     "misconception": "That has 4 bonding pairs."
     },
     {
      "id": "C",
@@ -205,12 +206,11 @@
     },
     {
      "id": "D",
-     "text": "Tetrahedral",
-     "misconception": "That has 4 bonding pairs."
+     "text": "Trigonal bipyramidal"
     }
    ],
    "answer": [
-    "A"
+    "D"
    ]
   },
   {
@@ -261,8 +261,8 @@
     },
     {
      "id": "B",
-     "text": "CH~3~Cl",
-     "misconception": "H must be bonded to N, O or F."
+     "text": "HCl",
+     "misconception": "Cl is not electronegative enough here; H must be on N, O or F."
     },
     {
      "id": "C",
@@ -271,8 +271,8 @@
     },
     {
      "id": "D",
-     "text": "HCl",
-     "misconception": "Cl is not electronegative enough here; H must be on N, O or F."
+     "text": "CH~3~Cl",
+     "misconception": "H must be bonded to N, O or F."
     }
    ],
    "answer": [
@@ -290,26 +290,26 @@
    "options": [
     {
      "id": "A",
-     "text": "A catalyst is present"
-    },
-    {
-     "id": "B",
      "text": "100 kPa",
      "misconception": "This is a standard condition."
     },
     {
-     "id": "C",
-     "text": "A stated temperature, usually 298 K",
+     "id": "B",
+     "text": "Solutions at 1.00 mol dm^−3^",
      "misconception": "This is a standard condition."
     },
     {
+     "id": "C",
+     "text": "A catalyst is present"
+    },
+    {
      "id": "D",
-     "text": "Solutions at 1.00 mol dm^−3^",
+     "text": "A stated temperature, usually 298 K",
      "misconception": "This is a standard condition."
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -361,13 +361,13 @@
     },
     {
      "id": "C",
-     "text": "It shifts the Maxwell–Boltzmann curve to the right",
-     "misconception": "The curve is unchanged; the E~a~ line moves left."
+     "text": "It increases the equilibrium yield",
+     "misconception": "Catalysts do not change the position of equilibrium."
     },
     {
      "id": "D",
-     "text": "It increases the equilibrium yield",
-     "misconception": "Catalysts do not change the position of equilibrium."
+     "text": "It shifts the Maxwell–Boltzmann curve to the right",
+     "misconception": "The curve is unchanged; the E~a~ line moves left."
     }
    ],
    "answer": [
@@ -412,17 +412,17 @@
    "options": [
     {
      "id": "A",
-     "text": "It decreases"
+     "text": "It is unchanged",
+     "misconception": "Temperature changes the position of equilibrium."
     },
     {
      "id": "B",
-     "text": "It increases",
-     "misconception": "The equilibrium moves in the endothermic direction."
+     "text": "It decreases"
     },
     {
      "id": "C",
-     "text": "It is unchanged",
-     "misconception": "Temperature changes the position of equilibrium."
+     "text": "It increases",
+     "misconception": "The equilibrium moves in the endothermic direction."
     },
     {
      "id": "D",
@@ -431,7 +431,7 @@
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -445,7 +445,8 @@
    "options": [
     {
      "id": "A",
-     "text": "mol^−1^ dm^3^"
+     "text": "No units",
+     "misconception": "The powers do not cancel here."
     },
     {
      "id": "B",
@@ -454,8 +455,7 @@
     },
     {
      "id": "C",
-     "text": "No units",
-     "misconception": "The powers do not cancel here."
+     "text": "mol^−1^ dm^3^"
     },
     {
      "id": "D",
@@ -464,7 +464,7 @@
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -478,26 +478,26 @@
    "options": [
     {
      "id": "A",
-     "text": "+6"
+     "text": "+12",
+     "misconception": "Divide by the two Cr atoms."
     },
     {
      "id": "B",
-     "text": "+7",
-     "misconception": "2x − 14 = −2."
-    },
-    {
-     "id": "C",
      "text": "+3",
      "misconception": "That is Cr^3+^."
     },
     {
+     "id": "C",
+     "text": "+6"
+    },
+    {
      "id": "D",
-     "text": "+12",
-     "misconception": "Divide by the two Cr atoms."
+     "text": "+7",
+     "misconception": "2x − 14 = −2."
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -535,17 +535,17 @@
    "options": [
     {
      "id": "A",
-     "text": "H~2~O(l) → H~2~O(g)"
-    },
-    {
-     "id": "B",
      "text": "H~2~O(g) → H~2~O(l)",
      "misconception": "Entropy decreases."
     },
     {
-     "id": "C",
+     "id": "B",
      "text": "H~2~O(s) → H~2~O(l)",
      "misconception": "Melting increases entropy, but less than boiling."
+    },
+    {
+     "id": "C",
+     "text": "H~2~O(l) → H~2~O(g)"
     },
     {
      "id": "D",
@@ -554,7 +554,7 @@
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -577,13 +577,13 @@
     },
     {
      "id": "C",
-     "text": "Ag^+^ is larger than expected",
-     "misconception": "The difference comes from polarisation."
+     "text": "The Born–Haber cycle is wrong",
+     "misconception": "Born–Haber gives the experimental value."
     },
     {
      "id": "D",
-     "text": "The Born–Haber cycle is wrong",
-     "misconception": "Born–Haber gives the experimental value."
+     "text": "Ag^+^ is larger than expected",
+     "misconception": "The difference comes from polarisation."
     }
    ],
    "answer": [
@@ -601,7 +601,8 @@
    "options": [
     {
      "id": "A",
-     "text": "It increases"
+     "text": "It decreases",
+     "misconception": "The Arrhenius equation shows k rises with T."
     },
     {
      "id": "B",
@@ -610,8 +611,7 @@
     },
     {
      "id": "C",
-     "text": "It decreases",
-     "misconception": "The Arrhenius equation shows k rises with T."
+     "text": "It increases"
     },
     {
      "id": "D",
@@ -620,7 +620,7 @@
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -667,26 +667,26 @@
    "options": [
     {
      "id": "A",
-     "text": "1"
-    },
-    {
-     "id": "B",
-     "text": "100",
-     "misconception": "Mole fractions are not percentages."
-    },
-    {
-     "id": "C",
      "text": "The total pressure",
      "misconception": "Partial pressures add up to the total pressure."
     },
     {
-     "id": "D",
+     "id": "B",
+     "text": "1"
+    },
+    {
+     "id": "C",
      "text": "It depends on the mixture",
      "misconception": "It is always 1."
+    },
+    {
+     "id": "D",
+     "text": "100",
+     "misconception": "Mole fractions are not percentages."
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -725,26 +725,26 @@
    "options": [
     {
      "id": "A",
-     "text": "Filter paper soaked in saturated potassium nitrate solution"
-    },
-    {
-     "id": "B",
      "text": "A copper wire",
      "misconception": "A wire would not allow ions to move."
     },
     {
+     "id": "B",
+     "text": "Filter paper soaked in saturated potassium nitrate solution"
+    },
+    {
      "id": "C",
-     "text": "Filter paper soaked in sodium chloride solution",
-     "misconception": "Chloride ions can react with some ions in the half-cells."
+     "text": "A glass rod",
+     "misconception": "Glass does not conduct."
     },
     {
      "id": "D",
-     "text": "A glass rod",
-     "misconception": "Glass does not conduct."
+     "text": "Filter paper soaked in sodium chloride solution",
+     "misconception": "Chloride ions can react with some ions in the half-cells."
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -758,7 +758,8 @@
    "options": [
     {
      "id": "A",
-     "text": "The reactants are supplied continuously and the product (water) leaves the cell"
+     "text": "It contains lithium",
+     "misconception": "Those are lithium cells."
     },
     {
      "id": "B",
@@ -772,12 +773,11 @@
     },
     {
      "id": "D",
-     "text": "It contains lithium",
-     "misconception": "Those are lithium cells."
+     "text": "The reactants are supplied continuously and the product (water) leaves the cell"
     }
    ],
    "answer": [
-    "A"
+    "D"
    ]
   },
   {
@@ -791,26 +791,26 @@
    "options": [
     {
      "id": "A",
-     "text": "p"
-    },
-    {
-     "id": "B",
      "text": "s",
      "misconception": "Its outer electrons are 3s^2^ 3p^4^."
     },
     {
+     "id": "B",
+     "text": "p"
+    },
+    {
      "id": "C",
-     "text": "d",
-     "misconception": "d-block starts at scandium."
+     "text": "f",
+     "misconception": "f-block is the lanthanides and actinides."
     },
     {
      "id": "D",
-     "text": "f",
-     "misconception": "f-block is the lanthanides and actinides."
+     "text": "d",
+     "misconception": "d-block starts at scandium."
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -857,12 +857,13 @@
    "options": [
     {
      "id": "A",
-     "text": "To reduce TiCl~4~ to titanium"
+     "text": "To oxidise TiO~2~",
+     "misconception": "Mg is a reducing agent."
     },
     {
      "id": "B",
-     "text": "To oxidise TiO~2~",
-     "misconception": "Mg is a reducing agent."
+     "text": "To make the electrolyte",
+     "misconception": "Titanium is not extracted by electrolysis here."
     },
     {
      "id": "C",
@@ -871,12 +872,11 @@
     },
     {
      "id": "D",
-     "text": "To make the electrolyte",
-     "misconception": "Titanium is not extracted by electrolysis here."
+     "text": "To reduce TiCl~4~ to titanium"
     }
    ],
    "answer": [
-    "A"
+    "D"
    ]
   },
   {
@@ -890,17 +890,17 @@
    "options": [
     {
      "id": "A",
-     "text": "Barium sulfate is used in X-ray \"barium meals\""
+     "text": "Magnesium hydroxide is used to raise soil pH, as lime",
+     "misconception": "Lime is calcium hydroxide."
     },
     {
      "id": "B",
-     "text": "Barium chloride is used in barium meals",
-     "misconception": "BaCl~2~ is soluble and toxic."
+     "text": "Barium sulfate is used in X-ray \"barium meals\""
     },
     {
      "id": "C",
-     "text": "Magnesium hydroxide is used to raise soil pH, as lime",
-     "misconception": "Lime is calcium hydroxide."
+     "text": "Barium chloride is used in barium meals",
+     "misconception": "BaCl~2~ is soluble and toxic."
     },
     {
      "id": "D",
@@ -909,7 +909,7 @@
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -923,12 +923,12 @@
    "options": [
     {
      "id": "A",
-     "text": "I^−^"
+     "text": "F^−^",
+     "misconception": "Fluoride is the weakest reducing agent."
     },
     {
      "id": "B",
-     "text": "Cl^−^",
-     "misconception": "Chloride is too weak a reducing agent."
+     "text": "I^−^"
     },
     {
      "id": "C",
@@ -937,12 +937,12 @@
     },
     {
      "id": "D",
-     "text": "F^−^",
-     "misconception": "Fluoride is the weakest reducing agent."
+     "text": "Cl^−^",
+     "misconception": "Chloride is too weak a reducing agent."
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -956,26 +956,26 @@
    "options": [
     {
      "id": "A",
-     "text": "NaCl, NaClO and H~2~O"
-    },
-    {
-     "id": "B",
-     "text": "NaCl and H~2~",
-     "misconception": "No hydrogen forms."
-    },
-    {
-     "id": "C",
      "text": "NaClO~3~ only",
      "misconception": "That needs hot alkali and also gives NaCl."
     },
     {
-     "id": "D",
+     "id": "B",
+     "text": "NaCl, NaClO and H~2~O"
+    },
+    {
+     "id": "C",
      "text": "HCl and NaOCl",
      "misconception": "In alkali, acid is neutralised."
+    },
+    {
+     "id": "D",
+     "text": "NaCl and H~2~",
+     "misconception": "No hydrogen forms."
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -993,18 +993,18 @@
     },
     {
      "id": "B",
-     "text": "But-1-ene",
-     "misconception": "One carbon of the C=C has two H atoms."
-    },
-    {
-     "id": "C",
      "text": "Propene",
      "misconception": "One carbon of the C=C has two H atoms."
     },
     {
-     "id": "D",
+     "id": "C",
      "text": "2-methylpropene",
      "misconception": "One carbon has two CH~3~ groups."
+    },
+    {
+     "id": "D",
+     "text": "But-1-ene",
+     "misconception": "One carbon of the C=C has two H atoms."
     }
    ],
    "answer": [
@@ -1022,26 +1022,26 @@
    "options": [
     {
      "id": "A",
-     "text": "2-methylbutane"
+     "text": "2-ethylpropane",
+     "misconception": "Find the longest chain: four carbons."
     },
     {
      "id": "B",
-     "text": "3-methylbutane",
-     "misconception": "Number from the end that gives the lowest locant."
-    },
-    {
-     "id": "C",
      "text": "Pentane",
      "misconception": "It is branched."
     },
     {
+     "id": "C",
+     "text": "2-methylbutane"
+    },
+    {
      "id": "D",
-     "text": "2-ethylpropane",
-     "misconception": "Find the longest chain: four carbons."
+     "text": "3-methylbutane",
+     "misconception": "Number from the end that gives the lowest locant."
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -1055,26 +1055,26 @@
    "options": [
     {
      "id": "A",
-     "text": "CH~3~• + Cl• → CH~3~Cl"
-    },
-    {
-     "id": "B",
      "text": "Cl~2~ → 2Cl•",
      "misconception": "That is initiation."
     },
     {
+     "id": "B",
+     "text": "CH~3~• + Cl• → CH~3~Cl"
+    },
+    {
      "id": "C",
-     "text": "CH~4~ + Cl• → CH~3~• + HCl",
+     "text": "CH~3~• + Cl~2~ → CH~3~Cl + Cl•",
      "misconception": "That is propagation."
     },
     {
      "id": "D",
-     "text": "CH~3~• + Cl~2~ → CH~3~Cl + Cl•",
+     "text": "CH~4~ + Cl• → CH~3~• + HCl",
      "misconception": "That is propagation."
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -1088,26 +1088,26 @@
    "options": [
     {
      "id": "A",
-     "text": "Nitrogen monoxide"
-    },
-    {
-     "id": "B",
      "text": "Carbon dioxide",
      "misconception": "CO~2~ is a product of the converter."
     },
     {
+     "id": "B",
+     "text": "Nitrogen monoxide"
+    },
+    {
      "id": "C",
-     "text": "Sulfur dioxide",
-     "misconception": "Flue gas desulfurisation removes SO~2~ at power stations."
+     "text": "Water vapour",
+     "misconception": "Water is not a pollutant here."
     },
     {
      "id": "D",
-     "text": "Water vapour",
-     "misconception": "Water is not a pollutant here."
+     "text": "Sulfur dioxide",
+     "misconception": "Flue gas desulfurisation removes SO~2~ at power stations."
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -1121,26 +1121,26 @@
    "options": [
     {
      "id": "A",
-     "text": "1-iodobutane"
+     "text": "1-fluorobutane",
+     "misconception": "C–F is the strongest bond."
     },
     {
      "id": "B",
-     "text": "1-chlorobutane",
-     "misconception": "The C–Cl bond is stronger."
-    },
-    {
-     "id": "C",
      "text": "1-bromobutane",
      "misconception": "C–Br is stronger than C–I."
     },
     {
+     "id": "C",
+     "text": "1-iodobutane"
+    },
+    {
      "id": "D",
-     "text": "1-fluorobutane",
-     "misconception": "C–F is the strongest bond."
+     "text": "1-chlorobutane",
+     "misconception": "The C–Cl bond is stronger."
     }
    ],
    "answer": [
-    "A"
+    "C"
    ],
    "explanation": "Bond enthalpy, not polarity, decides the rate: C–I is the weakest bond."
   },
@@ -1181,26 +1181,26 @@
    "options": [
     {
      "id": "A",
-     "text": "The secondary carbocation intermediate is more stable"
+     "text": "2-bromopropane has a lower M~r~",
+     "misconception": "Both have the same M~r~."
     },
     {
      "id": "B",
-     "text": "The primary carbocation is more stable",
-     "misconception": "Alkyl groups stabilise the positive charge."
-    },
-    {
-     "id": "C",
      "text": "Bromine is more electronegative than carbon",
      "misconception": "True, but not the reason."
     },
     {
+     "id": "C",
+     "text": "The secondary carbocation intermediate is more stable"
+    },
+    {
      "id": "D",
-     "text": "2-bromopropane has a lower M~r~",
-     "misconception": "Both have the same M~r~."
+     "text": "The primary carbocation is more stable",
+     "misconception": "Alkyl groups stabilise the positive charge."
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -1214,12 +1214,13 @@
    "options": [
     {
      "id": "A",
-     "text": "It changes from orange to colourless"
+     "text": "It changes from colourless to orange",
+     "misconception": "Bromine is orange to start with."
     },
     {
      "id": "B",
-     "text": "It changes from colourless to orange",
-     "misconception": "Bromine is orange to start with."
+     "text": "No change",
+     "misconception": "That is for an alkane."
     },
     {
      "id": "C",
@@ -1228,12 +1229,11 @@
     },
     {
      "id": "D",
-     "text": "No change",
-     "misconception": "That is for an alkane."
+     "text": "It changes from orange to colourless"
     }
    ],
    "answer": [
-    "A"
+    "D"
    ],
    "practicalId": 6
   },
@@ -1248,26 +1248,26 @@
    "options": [
     {
      "id": "A",
-     "text": "2-methylpropan-2-ol"
-    },
-    {
-     "id": "B",
-     "text": "Propan-2-ol",
-     "misconception": "Secondary alcohols oxidise to ketones."
-    },
-    {
-     "id": "C",
      "text": "Ethanol",
      "misconception": "Primary alcohols oxidise."
     },
     {
-     "id": "D",
+     "id": "B",
      "text": "Butan-1-ol",
      "misconception": "Primary alcohols oxidise."
+    },
+    {
+     "id": "C",
+     "text": "Propan-2-ol",
+     "misconception": "Secondary alcohols oxidise to ketones."
+    },
+    {
+     "id": "D",
+     "text": "2-methylpropan-2-ol"
     }
    ],
    "answer": [
-    "A"
+    "D"
    ],
    "practicalId": 6
   },
@@ -1282,26 +1282,26 @@
    "options": [
     {
      "id": "A",
-     "text": "Yeast, 35 °C, anaerobic"
-    },
-    {
-     "id": "B",
-     "text": "Phosphoric acid catalyst, 300 °C",
-     "misconception": "That is the hydration of ethene."
-    },
-    {
-     "id": "C",
      "text": "Yeast, 80 °C, aerobic",
      "misconception": "Enzymes denature, and oxygen gives ethanoic acid."
     },
     {
-     "id": "D",
+     "id": "B",
      "text": "Nickel catalyst, 150 °C",
      "misconception": "That is hydrogenation."
+    },
+    {
+     "id": "C",
+     "text": "Yeast, 35 °C, anaerobic"
+    },
+    {
+     "id": "D",
+     "text": "Phosphoric acid catalyst, 300 °C",
+     "misconception": "That is the hydration of ethene."
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -1315,12 +1315,12 @@
    "options": [
     {
      "id": "A",
-     "text": "Carboxylic acid"
+     "text": "Alcohol",
+     "misconception": "Alcohol O–H is at 3230–3550 cm^−1^ and there would be no C=O."
     },
     {
      "id": "B",
-     "text": "Alcohol",
-     "misconception": "Alcohol O–H is at 3230–3550 cm^−1^ and there would be no C=O."
+     "text": "Carboxylic acid"
     },
     {
      "id": "C",
@@ -1334,7 +1334,7 @@
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -1348,26 +1348,26 @@
    "options": [
     {
      "id": "A",
-     "text": "It measures M~r~ to several decimal places, which differ for different formulae"
-    },
-    {
-     "id": "B",
      "text": "It shows their functional groups",
      "misconception": "That is infrared."
     },
     {
-     "id": "C",
+     "id": "B",
      "text": "It shows how many H environments they have",
      "misconception": "That is NMR."
     },
     {
-     "id": "D",
+     "id": "C",
      "text": "It cannot",
      "misconception": "Precise masses differ: e.g. CO~2~ 43.990 and C~3~H~8~ 44.063."
+    },
+    {
+     "id": "D",
+     "text": "It measures M~r~ to several decimal places, which differ for different formulae"
     }
    ],
    "answer": [
-    "A"
+    "D"
    ]
   },
   {
@@ -1381,17 +1381,17 @@
    "options": [
     {
      "id": "A",
-     "text": "They rotate plane-polarised light in opposite directions"
+     "text": "They have different IR spectra",
+     "misconception": "Their IR spectra are the same."
     },
     {
      "id": "B",
-     "text": "They have different boiling points",
-     "misconception": "Their physical properties are the same."
+     "text": "They rotate plane-polarised light in opposite directions"
     },
     {
      "id": "C",
-     "text": "They have different IR spectra",
-     "misconception": "Their IR spectra are the same."
+     "text": "They have different boiling points",
+     "misconception": "Their physical properties are the same."
     },
     {
      "id": "D",
@@ -1400,7 +1400,7 @@
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -1414,12 +1414,12 @@
    "options": [
     {
      "id": "A",
-     "text": "The C=O group is planar, so the nucleophile can attack from either side equally"
+     "text": "The reaction is reversible",
+     "misconception": "Not the reason."
     },
     {
      "id": "B",
-     "text": "The product has no chiral centre",
-     "misconception": "It does (except from methanal)."
+     "text": "The C=O group is planar, so the nucleophile can attack from either side equally"
     },
     {
      "id": "C",
@@ -1428,12 +1428,12 @@
     },
     {
      "id": "D",
-     "text": "The reaction is reversible",
-     "misconception": "Not the reason."
+     "text": "The product has no chiral centre",
+     "misconception": "It does (except from methanal)."
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -1451,13 +1451,13 @@
     },
     {
      "id": "B",
-     "text": "Soap and glycerol",
-     "misconception": "Soap comes from hydrolysis with NaOH."
+     "text": "Margarine",
+     "misconception": "That needs hydrogenation."
     },
     {
      "id": "C",
-     "text": "Margarine",
-     "misconception": "That needs hydrogenation."
+     "text": "Soap and glycerol",
+     "misconception": "Soap comes from hydrolysis with NaOH."
     },
     {
      "id": "D",
@@ -1480,12 +1480,13 @@
    "options": [
     {
      "id": "A",
-     "text": "Its π electrons are delocalised"
+     "text": "It has three C=C bonds",
+     "misconception": "That describes the hypothetical structure."
     },
     {
      "id": "B",
-     "text": "It has three C=C bonds",
-     "misconception": "That describes the hypothetical structure."
+     "text": "It is a liquid",
+     "misconception": "Not the reason."
     },
     {
      "id": "C",
@@ -1494,12 +1495,11 @@
     },
     {
      "id": "D",
-     "text": "It is a liquid",
-     "misconception": "Not the reason."
+     "text": "Its π electrons are delocalised"
     }
    ],
    "answer": [
-    "A"
+    "D"
    ],
    "explanation": "The enthalpy of hydrogenation of benzene is about 150 kJ mol^−1^ less exothermic than three times that of cyclohexene."
   },
@@ -1514,26 +1514,26 @@
    "options": [
     {
      "id": "A",
-     "text": "Ethylamine"
+     "text": "Ethanamide",
+     "misconception": "Amides are not basic here."
     },
     {
      "id": "B",
-     "text": "Ammonia",
-     "misconception": "The alkyl group pushes electron density onto N in ethylamine."
-    },
-    {
-     "id": "C",
      "text": "Phenylamine",
      "misconception": "The lone pair is delocalised into the ring."
     },
     {
+     "id": "C",
+     "text": "Ammonia",
+     "misconception": "The alkyl group pushes electron density onto N in ethylamine."
+    },
+    {
      "id": "D",
-     "text": "Ethanamide",
-     "misconception": "Amides are not basic here."
+     "text": "Ethylamine"
     }
    ],
    "answer": [
-    "A"
+    "D"
    ]
   },
   {
@@ -1551,18 +1551,18 @@
     },
     {
      "id": "B",
-     "text": "They have no polar bonds",
-     "misconception": "They have polar C=O and C–O/C–N bonds."
-    },
-    {
-     "id": "C",
      "text": "They are addition polymers",
      "misconception": "They are condensation polymers."
     },
     {
-     "id": "D",
+     "id": "C",
      "text": "They have lower M~r~",
      "misconception": "Not the reason."
+    },
+    {
+     "id": "D",
+     "text": "They have no polar bonds",
+     "misconception": "They have polar C=O and C–O/C–N bonds."
     }
    ],
    "answer": [
@@ -1580,7 +1580,8 @@
    "options": [
     {
      "id": "A",
-     "text": "Adenine with thymine, cytosine with guanine"
+     "text": "Cytosine with thymine",
+     "misconception": "Check the hydrogen bonding pattern."
     },
     {
      "id": "B",
@@ -1589,8 +1590,7 @@
     },
     {
      "id": "C",
-     "text": "Cytosine with thymine",
-     "misconception": "Check the hydrogen bonding pattern."
+     "text": "Adenine with thymine, cytosine with guanine"
     },
     {
      "id": "D",
@@ -1599,7 +1599,7 @@
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
@@ -1613,26 +1613,26 @@
    "options": [
     {
      "id": "A",
-     "text": "LiAlH~4~ (or H~2~ with a nickel catalyst)"
-    },
-    {
-     "id": "B",
      "text": "NaBH~4~",
      "misconception": "Not strong enough on this specification route."
     },
     {
+     "id": "B",
+     "text": "LiAlH~4~ (or H~2~ with a nickel catalyst)"
+    },
+    {
      "id": "C",
-     "text": "Acidified dichromate",
-     "misconception": "That is an oxidising agent."
+     "text": "Ethanolic KOH",
+     "misconception": "That is for elimination."
     },
     {
      "id": "D",
-     "text": "Ethanolic KOH",
-     "misconception": "That is for elimination."
+     "text": "Acidified dichromate",
+     "misconception": "That is an oxidising agent."
     }
    ],
    "answer": [
-    "A"
+    "B"
    ]
   },
   {
@@ -1650,18 +1650,18 @@
     },
     {
      "id": "B",
+     "text": "It reacts with the sample",
+     "misconception": "It is inert."
+    },
+    {
+     "id": "C",
      "text": "It is a good solvent for all compounds",
      "misconception": "Deuterated solvents are used."
     },
     {
-     "id": "C",
+     "id": "D",
      "text": "It has no hydrogen atoms",
      "misconception": "It has 12 equivalent H atoms."
-    },
-    {
-     "id": "D",
-     "text": "It reacts with the sample",
-     "misconception": "It is inert."
     }
    ],
    "answer": [

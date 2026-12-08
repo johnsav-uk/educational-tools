@@ -93,3 +93,19 @@ h2 { break-after: avoid; font-size: 12pt; margin: 0 0 2pt; border-bottom: 1.5pt 
 .answers .why { font-size: 10pt; font-style: italic; }
 .answers .model, .answers .dna { font-size: 10pt; }
 .error { color: #b0262c; font-weight: 700; padding: 16px; }
+
+/* ---------- A-Level: the answer booklet is separate ---------- */
+.controls fieldset { border: 0; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 16px; }
+.controls fieldset label { flex-direction: row; gap: 6px; align-items: center; font-weight: 600; }
+.controls fieldset input { width: auto; min-height: 0; }
+.answers-booklet { border-top: 2px dashed #999; margin-top: 16px; }
+.answers-booklet::before { content: "Answers and mark scheme booklet (prints only from the Print button with its box ticked)"; display: block; font: 600 13px system-ui, sans-serif; color: #555; padding: 8px 0; }
+@media print {
+  /* A plain Ctrl+P never prints the mark scheme. */
+  body:not(.print-answers) .answers-booklet { display: none; }
+  body.print-answers:not(.print-pack) .day:not(.answers) { display: none; }
+  .answers-booklet { border: 0; margin: 0; }
+  .answers-booklet::before { content: none; }
+  .answers-booklet > .day:first-child { break-before: page; }
+}
+.stimulus-svg svg { max-width: 100%; height: auto; }

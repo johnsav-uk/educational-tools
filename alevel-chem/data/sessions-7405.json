@@ -34,7 +34,7 @@
        ],
        "marks": 3,
        "prompt": "25.0 cm^3^ of 0.150 mol dm^−3^ sodium hydroxide is neutralised by 0.120 mol dm^−3^ sulfuric acid.\n\n2NaOH + H~2~SO~4~ → Na~2~SO~4~ + 2H~2~O\n\nCalculate the volume of sulfuric acid needed.",
-       "answer": 15.625,
+       "answer": 15.6,
        "unit": "cm³",
        "tolerance": {
         "mode": "percent",
@@ -74,7 +74,7 @@
        ],
        "marks": 2,
        "prompt": "Calculate the volume, in m^3^, occupied by 0.0500 mol of a gas at 298 K and 100 kPa.\n\nR = 8.31 J K^−1^ mol^−1^",
-       "answer": 0.001238,
+       "answer": 0.00124,
        "unit": "m³",
        "tolerance": {
         "mode": "percent",
@@ -118,26 +118,26 @@
        "options": [
         {
          "id": "A",
-         "text": "It doubles"
+         "text": "It halves",
+         "misconception": "Check the order of each reactant."
         },
         {
          "id": "B",
+         "text": "It doubles"
+        },
+        {
+         "id": "C",
          "text": "It quadruples",
          "misconception": "Doubling [A] alone would quadruple the rate, but halving [B] halves it again."
         },
         {
-         "id": "C",
+         "id": "D",
          "text": "It stays the same",
          "misconception": "The two changes do not cancel: [A] is squared."
-        },
-        {
-         "id": "D",
-         "text": "It halves",
-         "misconception": "Check the order of each reactant."
         }
        ],
        "answer": [
-        "A"
+        "B"
        ],
        "explanation": "2^2^ × ½ = 2, so the rate doubles."
       },
@@ -182,26 +182,26 @@
        "options": [
         {
          "id": "A",
-         "text": "250 K"
+         "text": "It is never feasible",
+         "misconception": "With ΔS positive, −TΔS becomes more negative as T rises."
         },
         {
          "id": "B",
+         "text": "250 K"
+        },
+        {
+         "id": "C",
          "text": "0.25 K",
          "misconception": "ΔS must be converted to kJ K^−1^ mol^−1^ before dividing."
         },
         {
-         "id": "C",
+         "id": "D",
          "text": "4000 K",
          "misconception": "T = ΔH ÷ ΔS, not ΔS ÷ ΔH."
-        },
-        {
-         "id": "D",
-         "text": "It is never feasible",
-         "misconception": "With ΔS positive, −TΔS becomes more negative as T rises."
         }
        ],
        "answer": [
-        "A"
+        "B"
        ],
        "explanation": "ΔG = 0 when T = ΔH/ΔS = 50.0 ÷ 0.200 = 250 K. Above this, ΔG is negative.",
        "mathsStrand": "thermo"
@@ -315,26 +315,26 @@
        "options": [
         {
          "id": "A",
-         "text": "Ethene"
-        },
-        {
-         "id": "B",
          "text": "Ethanol",
          "misconception": "Ethanol forms with aqueous KOH (substitution), not ethanolic KOH."
         },
         {
+         "id": "B",
+         "text": "Ethylamine",
+         "misconception": "That needs excess ammonia."
+        },
+        {
          "id": "C",
-         "text": "Ethoxyethane",
-         "misconception": "Not a product on this specification route."
+         "text": "Ethene"
         },
         {
          "id": "D",
-         "text": "Ethylamine",
-         "misconception": "That needs excess ammonia."
+         "text": "Ethoxyethane",
+         "misconception": "Not a product on this specification route."
         }
        ],
        "answer": [
-        "A"
+        "C"
        ],
        "explanation": "Hot ethanolic KOH acts as a base: elimination gives ethene, KBr and water."
       },
@@ -392,26 +392,26 @@
        "options": [
         {
          "id": "A",
-         "text": "2"
-        },
-        {
-         "id": "B",
-         "text": "3",
-         "misconception": "The two CH~3~ carbons are in the same environment."
-        },
-        {
-         "id": "C",
          "text": "1",
          "misconception": "The CH carbon is bonded to O, so it is different from the CH~3~ carbons."
         },
         {
-         "id": "D",
+         "id": "B",
+         "text": "2"
+        },
+        {
+         "id": "C",
          "text": "4",
          "misconception": "Count carbon environments, not all atoms."
+        },
+        {
+         "id": "D",
+         "text": "3",
+         "misconception": "The two CH~3~ carbons are in the same environment."
         }
        ],
        "answer": [
-        "A"
+        "B"
        ]
       },
       {
@@ -429,8 +429,8 @@
         },
         {
          "id": "B",
-         "text": "Quartet",
-         "misconception": "That is the CH~2~, next to a CH~3~."
+         "text": "Doublet",
+         "misconception": "It has 2 neighbouring H, so n + 1 = 3."
         },
         {
          "id": "C",
@@ -439,8 +439,8 @@
         },
         {
          "id": "D",
-         "text": "Doublet",
-         "misconception": "It has 2 neighbouring H, so n + 1 = 3."
+         "text": "Quartet",
+         "misconception": "That is the CH~2~, next to a CH~3~."
         }
        ],
        "answer": [
@@ -467,13 +467,13 @@
         },
         {
          "id": "C",
-         "text": "Concentrated nitric acid with an AlCl~3~ catalyst",
-         "misconception": "AlCl~3~ is for Friedel–Crafts acylation."
+         "text": "Sodium nitrite and hydrochloric acid",
+         "misconception": "Not on this route."
         },
         {
          "id": "D",
-         "text": "Sodium nitrite and hydrochloric acid",
-         "misconception": "Not on this route."
+         "text": "Concentrated nitric acid with an AlCl~3~ catalyst",
+         "misconception": "AlCl~3~ is for Friedel–Crafts acylation."
         }
        ],
        "answer": [
@@ -496,17 +496,17 @@
         },
         {
          "id": "B",
+         "text": "Propanone",
+         "misconception": "No carbon has four different groups."
+        },
+        {
+         "id": "C",
          "text": "Propan-2-ol",
          "misconception": "Its central carbon has two identical CH~3~ groups."
         },
         {
-         "id": "C",
-         "text": "Butan-1-ol",
-         "misconception": "No carbon has four different groups."
-        },
-        {
          "id": "D",
-         "text": "Propanone",
+         "text": "Butan-1-ol",
          "misconception": "No carbon has four different groups."
         }
        ],
@@ -631,26 +631,26 @@
        "options": [
         {
          "id": "A",
-         "text": "To remove carbonate ions, which would also give a white precipitate"
+         "text": "To speed up the reaction",
+         "misconception": "Precipitation is already very fast."
         },
         {
          "id": "B",
-         "text": "To make the barium sulfate precipitate dissolve",
-         "misconception": "Barium sulfate is insoluble in acid."
-        },
-        {
-         "id": "C",
          "text": "To provide the chloride ions for the test",
          "misconception": "Barium chloride already contains chloride."
         },
         {
+         "id": "C",
+         "text": "To make the barium sulfate precipitate dissolve",
+         "misconception": "Barium sulfate is insoluble in acid."
+        },
+        {
          "id": "D",
-         "text": "To speed up the reaction",
-         "misconception": "Precipitation is already very fast."
+         "text": "To remove carbonate ions, which would also give a white precipitate"
         }
        ],
        "answer": [
-        "A"
+        "D"
        ],
        "practicalId": 4
       },
@@ -701,7 +701,7 @@
        ],
        "marks": 2,
        "prompt": "Each burette reading has an uncertainty of ±0.05 cm^3^. A titre is 22.40 cm^3^, found from two readings.\n\nCalculate the percentage uncertainty in the titre.",
-       "answer": 0.446,
+       "answer": 0.45,
        "unit": "%",
        "tolerance": {
         "mode": "percent",
@@ -735,26 +735,26 @@
        "options": [
         {
          "id": "A",
-         "text": "Silicon"
+         "text": "Sulfur",
+         "misconception": "S~8~ molecules are held by van der Waals forces."
         },
         {
          "id": "B",
-         "text": "Aluminium",
-         "misconception": "Metallic bonding in Al is weaker than the macromolecular covalent bonding in Si."
-        },
-        {
-         "id": "C",
          "text": "Phosphorus",
          "misconception": "P~4~ molecules are held by weak van der Waals forces."
         },
         {
+         "id": "C",
+         "text": "Aluminium",
+         "misconception": "Metallic bonding in Al is weaker than the macromolecular covalent bonding in Si."
+        },
+        {
          "id": "D",
-         "text": "Sulfur",
-         "misconception": "S~8~ molecules are held by van der Waals forces."
+         "text": "Silicon"
         }
        ],
        "answer": [
-        "A"
+        "D"
        ],
        "explanation": "Silicon is macromolecular: melting it breaks many strong covalent bonds."
       },
@@ -876,26 +876,26 @@
        "options": [
         {
          "id": "A",
-         "text": "rate = k[A]^2^"
-        },
-        {
-         "id": "B",
-         "text": "rate = k[A][B]",
-         "misconception": "Doubling [B] (experiment 3) leaves the rate unchanged, so B is zero order."
-        },
-        {
-         "id": "C",
          "text": "rate = k[A]",
          "misconception": "Doubling [A] quadruples the rate."
         },
         {
-         "id": "D",
+         "id": "B",
          "text": "rate = k[A]^2^[B]",
          "misconception": "Check experiments 1 and 3."
+        },
+        {
+         "id": "C",
+         "text": "rate = k[A][B]",
+         "misconception": "Doubling [B] (experiment 3) leaves the rate unchanged, so B is zero order."
+        },
+        {
+         "id": "D",
+         "text": "rate = k[A]^2^"
         }
        ],
        "answer": [
-        "A"
+        "D"
        ],
        "stimulus": {
         "table": {
@@ -1002,26 +1002,26 @@
        "options": [
         {
          "id": "A",
-         "text": "dm^6^ mol^−2^ s^−1^"
-        },
-        {
-         "id": "B",
          "text": "mol^2^ dm^−6^ s^−1^",
          "misconception": "The units are upside down."
         },
         {
+         "id": "B",
+         "text": "s^−1^",
+         "misconception": "That is for a first-order reaction."
+        },
+        {
          "id": "C",
-         "text": "dm^3^ mol^−1^ s^−1^",
-         "misconception": "That is for an overall order of 2."
+         "text": "dm^6^ mol^−2^ s^−1^"
         },
         {
          "id": "D",
-         "text": "s^−1^",
-         "misconception": "That is for a first-order reaction."
+         "text": "dm^3^ mol^−1^ s^−1^",
+         "misconception": "That is for an overall order of 2."
         }
        ],
        "answer": [
-        "A"
+        "C"
        ],
        "explanation": "Overall order 3: k = rate ÷ conc^3^ = mol dm^−3^ s^−1^ ÷ mol^3^ dm^−9^ = dm^6^ mol^−2^ s^−1^.",
        "mathsStrand": "rate-eq"
@@ -1201,26 +1201,26 @@
        "options": [
         {
          "id": "A",
-         "text": "The enthalpy change when 1 mole of a solid ionic compound is formed from its gaseous ions"
+         "text": "The energy needed to separate 1 mole of a solid into gaseous ions",
+         "misconception": "That is lattice dissociation."
         },
         {
          "id": "B",
+         "text": "The enthalpy change when 1 mole of a solid ionic compound is formed from its gaseous ions"
+        },
+        {
+         "id": "C",
          "text": "The enthalpy change when 1 mole of a solid ionic compound is formed from its elements",
          "misconception": "That is the enthalpy of formation."
         },
         {
-         "id": "C",
+         "id": "D",
          "text": "The enthalpy change when 1 mole of an ionic compound dissolves in water",
          "misconception": "That is the enthalpy of solution."
-        },
-        {
-         "id": "D",
-         "text": "The energy needed to separate 1 mole of a solid into gaseous ions",
-         "misconception": "That is lattice dissociation."
         }
        ],
        "answer": [
-        "A"
+        "B"
        ]
       },
       {
@@ -1443,26 +1443,26 @@
        "options": [
         {
          "id": "A",
-         "text": "Butan-2-ol"
-        },
-        {
-         "id": "B",
          "text": "Butan-1-ol",
          "misconception": "Reducing a ketone gives a secondary alcohol."
         },
         {
+         "id": "B",
+         "text": "Butanal",
+         "misconception": "Ketones cannot be reduced to aldehydes."
+        },
+        {
          "id": "C",
-         "text": "Butanoic acid",
-         "misconception": "That would be oxidation."
+         "text": "Butan-2-ol"
         },
         {
          "id": "D",
-         "text": "Butanal",
-         "misconception": "Ketones cannot be reduced to aldehydes."
+         "text": "Butanoic acid",
+         "misconception": "That would be oxidation."
         }
        ],
        "answer": [
-        "A"
+        "C"
        ]
       },
       {
@@ -1476,26 +1476,26 @@
        "options": [
         {
          "id": "A",
-         "text": "A silver mirror forms when it is warmed with Tollens' reagent"
+         "text": "It fizzes with sodium carbonate solution",
+         "misconception": "That is the test for a carboxylic acid."
         },
         {
          "id": "B",
+         "text": "Fehling's solution stays blue",
+         "misconception": "An aldehyde turns Fehling's brick red."
+        },
+        {
+         "id": "C",
          "text": "It decolourises bromine water",
          "misconception": "That tests for C=C."
         },
         {
-         "id": "C",
-         "text": "It gives an orange precipitate with 2,4-DNPH",
-         "misconception": "Both carbonyls do this."
-        },
-        {
          "id": "D",
-         "text": "Fehling's solution stays blue",
-         "misconception": "An aldehyde turns Fehling's brick red."
+         "text": "A silver mirror forms when it is warmed with Tollens' reagent"
         }
        ],
        "answer": [
-        "A"
+        "D"
        ]
       },
       {
@@ -1548,17 +1548,17 @@
        "options": [
         {
          "id": "A",
-         "text": "Ethanoic anhydride gives a higher atom economy in every case"
-        },
-        {
-         "id": "B",
          "text": "It is cheaper",
          "misconception": "This is a real reason."
         },
         {
-         "id": "C",
+         "id": "B",
          "text": "It is less corrosive and reacts less violently",
          "misconception": "This is a real reason."
+        },
+        {
+         "id": "C",
+         "text": "Ethanoic anhydride gives a higher atom economy in every case"
         },
         {
          "id": "D",
@@ -1567,7 +1567,7 @@
         }
        ],
        "answer": [
-        "A"
+        "C"
        ],
        "explanation": "The by-product of the anhydride route, ethanoic acid, is heavier than HCl, so atom economy is not the reason."
       },
@@ -1582,17 +1582,17 @@
        "options": [
         {
          "id": "A",
-         "text": "Sodium propanoate and methanol"
-        },
-        {
-         "id": "B",
          "text": "Propanoic acid and methanol",
          "misconception": "In alkali the acid is deprotonated to its salt."
         },
         {
-         "id": "C",
+         "id": "B",
          "text": "Sodium methanoate and propan-1-ol",
          "misconception": "Look at which side of the ester each part came from."
+        },
+        {
+         "id": "C",
+         "text": "Sodium propanoate and methanol"
         },
         {
          "id": "D",
@@ -1601,7 +1601,7 @@
         }
        ],
        "answer": [
-        "A"
+        "C"
        ]
       }
      ]
@@ -1723,7 +1723,8 @@
        "options": [
         {
          "id": "A",
-         "text": "It stays the same"
+         "text": "It decreases",
+         "misconception": "The position of equilibrium moves left, but K~p~ is unchanged."
         },
         {
          "id": "B",
@@ -1732,8 +1733,7 @@
         },
         {
          "id": "C",
-         "text": "It decreases",
-         "misconception": "The position of equilibrium moves left, but K~p~ is unchanged."
+         "text": "It stays the same"
         },
         {
          "id": "D",
@@ -1742,7 +1742,7 @@
         }
        ],
        "answer": [
-        "A"
+        "C"
        ]
       },
       {
@@ -1756,26 +1756,26 @@
        "options": [
         {
          "id": "A",
-         "text": "Cl~2~"
-        },
-        {
-         "id": "B",
          "text": "Zn",
          "misconception": "Zn is the strongest reducing agent."
         },
         {
-         "id": "C",
+         "id": "B",
          "text": "Cl^−^",
          "misconception": "The oxidising agent is on the left of the half-equation."
         },
         {
-         "id": "D",
+         "id": "C",
          "text": "Fe^3+^",
          "misconception": "Its E° is less positive than chlorine's."
+        },
+        {
+         "id": "D",
+         "text": "Cl~2~"
         }
        ],
        "answer": [
-        "A"
+        "D"
        ]
       },
       {
@@ -1789,26 +1789,26 @@
        "options": [
         {
          "id": "A",
-         "text": "2Fe^3+^ + 2I^−^ → 2Fe^2+^ + I~2~"
+         "text": "I~2~ + 2Cl^−^ → 2I^−^ + Cl~2~",
+         "misconception": "Iodine cannot oxidise chloride."
         },
         {
          "id": "B",
+         "text": "2Fe^3+^ + 2I^−^ → 2Fe^2+^ + I~2~"
+        },
+        {
+         "id": "C",
          "text": "2Fe^2+^ + I~2~ → 2Fe^3+^ + 2I^−^",
          "misconception": "This is the reverse of the feasible reaction."
         },
         {
-         "id": "C",
+         "id": "D",
          "text": "Zn^2+^ + 2Cl^−^ → Zn + Cl~2~",
          "misconception": "Zn^2+^ is a very weak oxidising agent."
-        },
-        {
-         "id": "D",
-         "text": "I~2~ + 2Cl^−^ → 2I^−^ + Cl~2~",
-         "misconception": "Iodine cannot oxidise chloride."
         }
        ],
        "answer": [
-        "A"
+        "B"
        ],
        "explanation": "Fe^3+^/Fe^2+^ (+0.77 V) is more positive than I~2~/I^−^ (+0.54 V), so Fe^3+^ oxidises I^−^."
       },
@@ -1823,7 +1823,8 @@
        "options": [
         {
          "id": "A",
-         "text": "3 : 2 : 1"
+         "text": "2 : 2 : 2",
+         "misconception": "The areas are proportional to the number of H in each environment."
         },
         {
          "id": "B",
@@ -1832,17 +1833,16 @@
         },
         {
          "id": "C",
-         "text": "6 : 1",
-         "misconception": "Propanal has 6 H in three environments."
+         "text": "3 : 2 : 1"
         },
         {
          "id": "D",
-         "text": "2 : 2 : 2",
-         "misconception": "The areas are proportional to the number of H in each environment."
+         "text": "6 : 1",
+         "misconception": "Propanal has 6 H in three environments."
         }
        ],
        "answer": [
-        "A"
+        "C"
        ]
       }
      ]
