@@ -37,7 +37,7 @@
 
 **Files:**
 - Create: `alevel-chem/` with `index.html`, `print.html`, `teacher.html`, `config.js`, `css/` (copied from `revision/css/`), `img/wa-crescent.png`, `fonts/` (Bebas Neue, Lato as in revision, plus OpenDyslexic woff2, OFL)
-- Modify: `assets/sst/tools.js` (one entry, `kind: "Interactive"`, `levels: ["A-Level"]`, title "A-Level Chemistry Revision (beta)")
+- Not added to `assets/sst/tools.js`: like `revision/`, it is a class platform reached by link, not a catalogue tool.
 
 - [ ] Copy, rename brand strings to "A-Level Chemistry Revision", course "AQA A-level Chemistry (7405)". `config.js` keeps the same `SYNC` values as `revision/config.js`.
 - [ ] Add a "Dyslexia-friendly font" setting that sets `data-font="dyslexic"` on `<html>`.

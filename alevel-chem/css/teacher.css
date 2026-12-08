@@ -93,3 +93,12 @@ table.grid { width: 100%; border-collapse: collapse; font-variant-numeric: tabul
 #cl-out { display: grid; gap: 6px; margin-top: 10px; }
 .cl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .cl-row code { word-break: break-all; font-family: inherit; font-size: 0.9em; color: var(--muted, inherit); }
+
+/* ---------- A-Level additions ---------- */
+.matrix th[scope="row"] { font-weight: 600; text-align: left; }
+.matrix td, .matrix th { padding: 6px 8px; vertical-align: middle; }
+.taught tr.top th { padding-top: 14px; }
+.taught input[type="date"] { font: inherit; min-height: 40px; }
+.tag-AS, .tag-A2 { font-size: 0.75rem; font-weight: 700; padding: 1px 6px; border-radius: 5px; margin-left: 4px; }
+.tag-AS { background: var(--accent-soft); color: var(--accent); }
+.tag-A2 { background: var(--r-soft); color: var(--brand-2); }
