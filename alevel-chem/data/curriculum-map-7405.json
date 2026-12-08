@@ -1,0 +1,2070 @@
+{
+ "meta": {
+  "spec": "AQA A-level Chemistry 7405 (AS 7404 content tagged AS)",
+  "spec_url": "https://www.aqa.org.uk/subjects/chemistry/a-level/chemistry-7405/specification",
+  "map_version": "1.2.0",
+  "prepared": "2026-12-08",
+  "level_rule": "AS = in both 7404 and 7405. A2 = A-level (7405) only. The AS pathway must never include an A2 item.",
+  "paper_rule": "A-level Paper 1 = physical 3.1.1-3.1.4, 3.1.6-3.1.8, 3.1.10-3.1.12 + all inorganic 3.2. Paper 2 = physical 3.1.2-3.1.6, 3.1.9 + all organic 3.3. Paper 3 = any content + practical skills.",
+  "high_yield_rule": "High yield = heavily calculation- or mechanism-based, synoptic across papers, or a common source of lost marks. Revisited at shorter intervals."
+ },
+ "exams": [
+  {
+   "paper": "7405/1",
+   "title": "Inorganic and physical chemistry",
+   "date": "2027-05-28",
+   "session": "AM",
+   "duration_min": 120,
+   "marks": 105,
+   "weight_pct": 35,
+   "format": "Short and long answer",
+   "confirmed": true,
+   "source": "AQA exam timetable May/June 2027 v1.2 (confirmed)"
+  },
+  {
+   "paper": "7405/2",
+   "title": "Organic and physical chemistry",
+   "date": "2027-06-10",
+   "session": "AM",
+   "duration_min": 120,
+   "marks": 105,
+   "weight_pct": 35,
+   "format": "Short and long answer",
+   "confirmed": true,
+   "source": "AQA exam timetable May/June 2027 v1.2 (confirmed)"
+  },
+  {
+   "paper": "7405/3",
+   "title": "Any content, practical skills",
+   "date": "2027-06-17",
+   "session": "AM",
+   "duration_min": 120,
+   "marks": 90,
+   "weight_pct": 30,
+   "format": "40 marks practical techniques and data analysis, 20 marks across the specification, 30 marks multiple choice",
+   "confirmed": true,
+   "source": "AQA exam timetable May/June 2027 v1.2 (confirmed)"
+  },
+  {
+   "paper": "contingency",
+   "title": "AQA contingency day",
+   "date": "2027-06-23",
+   "session": "AM",
+   "confirmed": true,
+   "source": "AQA exam timetable May/June 2027 v1.2"
+  }
+ ],
+ "sections": [
+  {
+   "code": "3.1.1",
+   "title": "Atomic structure",
+   "branch": "physical",
+   "level": "AS",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.1.1.1",
+     "Fundamental particles"
+    ],
+    [
+     "3.1.1.2",
+     "Mass number and isotopes (incl. TOF mass spectrometry)"
+    ],
+    [
+     "3.1.1.3",
+     "Electron configuration and ionisation energies"
+    ]
+   ],
+   "maths": [
+    "MS 0.0",
+    "MS 0.1",
+    "MS 0.2",
+    "MS 1.1",
+    "MS 2.3"
+   ],
+   "practicals": [],
+   "synoptic": [
+    "3.2.1",
+    "3.2.5",
+    "3.3.6"
+   ],
+   "maths_focus": [
+    "Relative atomic mass from mass spectra",
+    "TOF kinetic energy and time calculations"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.1.2",
+   "title": "Amount of substance",
+   "branch": "physical",
+   "level": "AS",
+   "papers": [
+    1,
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.1.2.1",
+     "Relative atomic mass and relative molecular mass"
+    ],
+    [
+     "3.1.2.2",
+     "The mole and the Avogadro constant"
+    ],
+    [
+     "3.1.2.3",
+     "The ideal gas equation"
+    ],
+    [
+     "3.1.2.4",
+     "Empirical and molecular formula"
+    ],
+    [
+     "3.1.2.5",
+     "Balanced equations, percentage yield and atom economy"
+    ]
+   ],
+   "maths": [
+    "MS 0.0",
+    "MS 0.1",
+    "MS 0.2",
+    "MS 0.4",
+    "MS 1.1",
+    "MS 1.2",
+    "MS 2.2",
+    "MS 2.3",
+    "MS 2.4"
+   ],
+   "practicals": [
+    1
+   ],
+   "synoptic": [
+    "3.1.4",
+    "3.1.6",
+    "3.1.12",
+    "3.2.5",
+    "3.3.14"
+   ],
+   "maths_focus": [
+    "Moles, concentration and gas volumes",
+    "pV = nRT with unit conversions",
+    "Titration calculations",
+    "Percentage yield and atom economy"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.1.3",
+   "title": "Bonding",
+   "branch": "physical",
+   "level": "AS",
+   "papers": [
+    1,
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.1.3.1",
+     "Ionic bonding"
+    ],
+    [
+     "3.1.3.2",
+     "Nature of covalent and dative covalent bonds"
+    ],
+    [
+     "3.1.3.3",
+     "Metallic bonding"
+    ],
+    [
+     "3.1.3.4",
+     "Bonding and physical properties"
+    ],
+    [
+     "3.1.3.5",
+     "Shapes of simple molecules and ions"
+    ],
+    [
+     "3.1.3.6",
+     "Bond polarity"
+    ],
+    [
+     "3.1.3.7",
+     "Forces between molecules"
+    ]
+   ],
+   "maths": [
+    "MS 4.1",
+    "MS 4.2",
+    "MS 4.3"
+   ],
+   "practicals": [],
+   "synoptic": [
+    "3.2.1",
+    "3.2.4",
+    "3.2.5",
+    "3.3.5",
+    "3.3.13"
+   ],
+   "maths_focus": [
+    "Bond angles and 3D shapes"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.1.4",
+   "title": "Energetics",
+   "branch": "physical",
+   "level": "AS",
+   "papers": [
+    1,
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.1.4.1",
+     "Energy changes in reactions"
+    ],
+    [
+     "3.1.4.2",
+     "Calorimetry"
+    ],
+    [
+     "3.1.4.3",
+     "Applications of Hess's law"
+    ],
+    [
+     "3.1.4.4",
+     "Bond enthalpies"
+    ]
+   ],
+   "maths": [
+    "MS 0.0",
+    "MS 1.1",
+    "MS 1.3",
+    "MS 2.2",
+    "MS 2.3",
+    "MS 2.4",
+    "MS 3.1",
+    "MS 3.2"
+   ],
+   "practicals": [
+    2
+   ],
+   "synoptic": [
+    "3.1.8",
+    "3.3.2"
+   ],
+   "maths_focus": [
+    "q = mcΔT and ΔH per mole",
+    "Hess cycles",
+    "Mean bond enthalpy calculations",
+    "Percentage uncertainty in calorimetry",
+    "Extrapolating cooling curves"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.1.5",
+   "title": "Kinetics",
+   "branch": "physical",
+   "level": "AS",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.1.5.1",
+     "Collision theory"
+    ],
+    [
+     "3.1.5.2",
+     "Maxwell-Boltzmann distribution"
+    ],
+    [
+     "3.1.5.3",
+     "Effect of temperature on reaction rate"
+    ],
+    [
+     "3.1.5.4",
+     "Effect of concentration and pressure"
+    ],
+    [
+     "3.1.5.5",
+     "Catalysts"
+    ]
+   ],
+   "maths": [
+    "MS 3.1",
+    "MS 3.2",
+    "MS 3.5"
+   ],
+   "practicals": [
+    3
+   ],
+   "synoptic": [
+    "3.1.9",
+    "3.2.5"
+   ],
+   "maths_focus": [
+    "Tangent to a curve as rate",
+    "Interpreting Maxwell-Boltzmann curves"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.1.6",
+   "title": "Chemical equilibria, Le Chatelier's principle and Kc",
+   "branch": "physical",
+   "level": "AS",
+   "papers": [
+    1,
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.1.6.1",
+     "Chemical equilibria and Le Chatelier's principle"
+    ],
+    [
+     "3.1.6.2",
+     "Equilibrium constant Kc for homogeneous systems"
+    ]
+   ],
+   "maths": [
+    "MS 0.0",
+    "MS 1.1",
+    "MS 2.1",
+    "MS 2.2",
+    "MS 2.3",
+    "MS 2.4"
+   ],
+   "practicals": [],
+   "synoptic": [
+    "3.1.10",
+    "3.1.12",
+    "3.1.8"
+   ],
+   "maths_focus": [
+    "Kc from equilibrium moles (ICE tables)",
+    "Units of Kc"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.1.7",
+   "title": "Oxidation, reduction and redox equations",
+   "branch": "physical",
+   "level": "AS",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.1.7",
+     "Oxidation states, half-equations and combining redox equations"
+    ]
+   ],
+   "maths": [
+    "MS 0.2",
+    "MS 2.4"
+   ],
+   "practicals": [],
+   "synoptic": [
+    "3.1.11",
+    "3.2.3",
+    "3.2.5"
+   ],
+   "maths_focus": [
+    "Balancing half-equations"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.1.8",
+   "title": "Thermodynamics",
+   "branch": "physical",
+   "level": "A2",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.1.8.1",
+     "Born-Haber cycles"
+    ],
+    [
+     "3.1.8.2",
+     "Gibbs free-energy change ΔG, and entropy change ΔS"
+    ]
+   ],
+   "maths": [
+    "MS 0.0",
+    "MS 1.1",
+    "MS 2.2",
+    "MS 2.3",
+    "MS 2.4",
+    "MS 3.1",
+    "MS 3.3"
+   ],
+   "practicals": [],
+   "synoptic": [
+    "3.1.4",
+    "3.1.3",
+    "3.1.6"
+   ],
+   "maths_focus": [
+    "Born-Haber and enthalpy of solution cycles",
+    "ΔS from absolute entropies",
+    "ΔG = ΔH - TΔS with J/kJ conversion",
+    "Temperature at which a reaction becomes feasible",
+    "Gradient and intercept of ΔG against T"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.1.9",
+   "title": "Rate equations",
+   "branch": "physical",
+   "level": "A2",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.1.9.1",
+     "Rate equations (orders, rate constant, Arrhenius equation)"
+    ],
+    [
+     "3.1.9.2",
+     "Determination of rate equation (initial rates, concentration-time graphs, rate-determining step)"
+    ]
+   ],
+   "maths": [
+    "MS 0.0",
+    "MS 0.4",
+    "MS 1.1",
+    "MS 2.2",
+    "MS 2.3",
+    "MS 2.4",
+    "MS 2.5",
+    "MS 3.1",
+    "MS 3.2",
+    "MS 3.3",
+    "MS 3.4",
+    "MS 3.5"
+   ],
+   "practicals": [
+    7
+   ],
+   "synoptic": [
+    "3.1.5",
+    "3.3.3"
+   ],
+   "maths_focus": [
+    "Orders from initial-rate data",
+    "Units of k",
+    "Arrhenius: ln k = -Ea/RT + ln A",
+    "Ea from gradient of ln k against 1/T",
+    "Rate from tangents to concentration-time curves"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.1.10",
+   "title": "Equilibrium constant Kp for homogeneous systems",
+   "branch": "physical",
+   "level": "A2",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.1.10",
+     "Mole fractions, partial pressures and Kp"
+    ]
+   ],
+   "maths": [
+    "MS 0.0",
+    "MS 0.2",
+    "MS 1.1",
+    "MS 2.2",
+    "MS 2.3",
+    "MS 2.4"
+   ],
+   "practicals": [],
+   "synoptic": [
+    "3.1.6",
+    "3.1.2"
+   ],
+   "maths_focus": [
+    "Mole fraction and partial pressure",
+    "Kp expressions and units",
+    "Effect of temperature and pressure on Kp"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.1.11",
+   "title": "Electrode potentials and electrochemical cells",
+   "branch": "physical",
+   "level": "A2",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.1.11.1",
+     "Electrode potentials and cells"
+    ],
+    [
+     "3.1.11.2",
+     "Commercial applications of electrochemical cells"
+    ]
+   ],
+   "maths": [
+    "MS 0.0",
+    "MS 2.3",
+    "MS 2.4"
+   ],
+   "practicals": [
+    8
+   ],
+   "synoptic": [
+    "3.1.7",
+    "3.2.5"
+   ],
+   "maths_focus": [
+    "EMF = E(right) - E(left)",
+    "Predicting feasibility from E values"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.1.12",
+   "title": "Acids and bases",
+   "branch": "physical",
+   "level": "A2",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.1.12.1",
+     "Brønsted-Lowry acid-base equilibria in aqueous solution"
+    ],
+    [
+     "3.1.12.2",
+     "Definition and determination of pH"
+    ],
+    [
+     "3.1.12.3",
+     "The ionic product of water, Kw"
+    ],
+    [
+     "3.1.12.4",
+     "Weak acids and bases: Ka for weak acids"
+    ],
+    [
+     "3.1.12.5",
+     "pH curves, titrations and indicators"
+    ],
+    [
+     "3.1.12.6",
+     "Buffer action"
+    ]
+   ],
+   "maths": [
+    "MS 0.0",
+    "MS 0.4",
+    "MS 1.1",
+    "MS 2.2",
+    "MS 2.3",
+    "MS 2.4",
+    "MS 2.5",
+    "MS 3.1",
+    "MS 3.2"
+   ],
+   "practicals": [
+    9
+   ],
+   "synoptic": [
+    "3.1.6",
+    "3.1.2",
+    "3.3.9",
+    "3.3.11"
+   ],
+   "maths_focus": [
+    "pH of strong acids and strong bases (via Kw)",
+    "Ka and pKa for weak acids",
+    "pH after partial neutralisation",
+    "Buffer pH calculations",
+    "Reading pH curves and choosing indicators"
+   ],
+   "available_from": "rolling"
+  },
+  {
+   "code": "3.2.1",
+   "title": "Periodicity",
+   "branch": "inorganic",
+   "level": "AS",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.2.1.1",
+     "Classification"
+    ],
+    [
+     "3.2.1.2",
+     "Physical properties of Period 3 elements"
+    ]
+   ],
+   "maths": [
+    "MS 3.1"
+   ],
+   "practicals": [],
+   "synoptic": [
+    "3.1.1",
+    "3.1.3",
+    "3.2.4"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.2.2",
+   "title": "Group 2, the alkaline earth metals",
+   "branch": "inorganic",
+   "level": "AS",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.2.2",
+     "Trends, reactions with water, hydroxide and sulfate solubility, uses, extraction of titanium"
+    ]
+   ],
+   "maths": [],
+   "practicals": [
+    4
+   ],
+   "synoptic": [
+    "3.1.1",
+    "3.1.3",
+    "3.2.6"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.2.3",
+   "title": "Group 7(17), the halogens",
+   "branch": "inorganic",
+   "level": "AS",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.2.3.1",
+     "Trends in properties (incl. halide reactions with sulfuric acid, silver nitrate tests)"
+    ],
+    [
+     "3.2.3.2",
+     "Uses of chlorine and chlorate(I)"
+    ]
+   ],
+   "maths": [],
+   "practicals": [
+    4
+   ],
+   "synoptic": [
+    "3.1.7",
+    "3.1.3"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.2.4",
+   "title": "Properties of Period 3 elements and their oxides",
+   "branch": "inorganic",
+   "level": "A2",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.2.4",
+     "Reactions of Period 3 elements with water and oxygen; structure, bonding and acid-base character of the oxides"
+    ]
+   ],
+   "maths": [],
+   "practicals": [],
+   "synoptic": [
+    "3.1.3",
+    "3.2.1",
+    "3.1.12"
+   ],
+   "maths_focus": [],
+   "available_from": "rolling"
+  },
+  {
+   "code": "3.2.5",
+   "title": "Transition metals",
+   "branch": "inorganic",
+   "level": "A2",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.2.5.1",
+     "General properties of transition metals"
+    ],
+    [
+     "3.2.5.2",
+     "Substitution reactions"
+    ],
+    [
+     "3.2.5.3",
+     "Shapes of complex ions"
+    ],
+    [
+     "3.2.5.4",
+     "Formation of coloured ions"
+    ],
+    [
+     "3.2.5.5",
+     "Variable oxidation states (incl. redox titrations)"
+    ],
+    [
+     "3.2.5.6",
+     "Catalysts"
+    ]
+   ],
+   "maths": [
+    "MS 0.0",
+    "MS 1.1",
+    "MS 2.3",
+    "MS 3.1",
+    "MS 3.2",
+    "MS 4.1",
+    "MS 4.2",
+    "MS 4.3"
+   ],
+   "practicals": [
+    11
+   ],
+   "synoptic": [
+    "3.1.1",
+    "3.1.2",
+    "3.1.7",
+    "3.1.8",
+    "3.1.11",
+    "3.3.7"
+   ],
+   "maths_focus": [
+    "Redox titration calculations (MnO4- and Cr2O7 2-)",
+    "ΔE = hν and colorimetry calibration graphs",
+    "Entropy and the chelate effect"
+   ],
+   "available_from": "rolling"
+  },
+  {
+   "code": "3.2.6",
+   "title": "Reactions of ions in aqueous solution",
+   "branch": "inorganic",
+   "level": "A2",
+   "papers": [
+    1,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.2.6",
+     "Acidity of metal aqua ions; reactions with NaOH, NH3 and Na2CO3"
+    ]
+   ],
+   "maths": [],
+   "practicals": [
+    11
+   ],
+   "synoptic": [
+    "3.1.12",
+    "3.2.5"
+   ],
+   "maths_focus": [],
+   "available_from": "rolling"
+  },
+  {
+   "code": "3.3.1",
+   "title": "Introduction to organic chemistry",
+   "branch": "organic",
+   "level": "AS",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.3.1.1",
+     "Nomenclature"
+    ],
+    [
+     "3.3.1.2",
+     "Reaction mechanisms"
+    ],
+    [
+     "3.3.1.3",
+     "Isomerism (structural and E/Z)"
+    ]
+   ],
+   "maths": [
+    "MS 4.2",
+    "MS 4.3"
+   ],
+   "practicals": [],
+   "synoptic": [
+    "3.3.7"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.2",
+   "title": "Alkanes",
+   "branch": "organic",
+   "level": "AS",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.3.2.1",
+     "Fractional distillation of crude oil"
+    ],
+    [
+     "3.3.2.2",
+     "Modification of alkanes by cracking"
+    ],
+    [
+     "3.3.2.3",
+     "Combustion of alkanes"
+    ],
+    [
+     "3.3.2.4",
+     "Chlorination of alkanes (free-radical substitution)"
+    ]
+   ],
+   "maths": [],
+   "practicals": [],
+   "synoptic": [
+    "3.1.3",
+    "3.1.4",
+    "3.3.3"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.3",
+   "title": "Halogenoalkanes",
+   "branch": "organic",
+   "level": "AS",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.3.3.1",
+     "Nucleophilic substitution"
+    ],
+    [
+     "3.3.3.2",
+     "Elimination"
+    ],
+    [
+     "3.3.3.3",
+     "Ozone depletion"
+    ]
+   ],
+   "maths": [],
+   "practicals": [],
+   "synoptic": [
+    "3.1.3",
+    "3.3.11",
+    "3.3.14"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.4",
+   "title": "Alkenes",
+   "branch": "organic",
+   "level": "AS",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.3.4.1",
+     "Structure, bonding and reactivity"
+    ],
+    [
+     "3.3.4.2",
+     "Addition reactions of alkenes (electrophilic addition, carbocation stability)"
+    ],
+    [
+     "3.3.4.3",
+     "Addition polymers"
+    ]
+   ],
+   "maths": [],
+   "practicals": [
+    6
+   ],
+   "synoptic": [
+    "3.3.1",
+    "3.3.12",
+    "3.3.14"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.5",
+   "title": "Alcohols",
+   "branch": "organic",
+   "level": "AS",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.3.5.1",
+     "Alcohol production"
+    ],
+    [
+     "3.3.5.2",
+     "Oxidation of alcohols"
+    ],
+    [
+     "3.3.5.3",
+     "Elimination"
+    ]
+   ],
+   "maths": [],
+   "practicals": [
+    5,
+    6
+   ],
+   "synoptic": [
+    "3.3.8",
+    "3.3.9",
+    "3.3.14"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.6",
+   "title": "Organic analysis",
+   "branch": "organic",
+   "level": "AS",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.3.6.1",
+     "Identification of functional groups by test-tube reactions"
+    ],
+    [
+     "3.3.6.2",
+     "Mass spectrometry (high resolution, precise Mr)"
+    ],
+    [
+     "3.3.6.3",
+     "Infrared spectroscopy"
+    ]
+   ],
+   "maths": [
+    "MS 1.1",
+    "MS 3.1"
+   ],
+   "practicals": [
+    6
+   ],
+   "synoptic": [
+    "3.3.15",
+    "3.3.16",
+    "3.1.1"
+   ],
+   "maths_focus": [
+    "Precise Mr to distinguish molecular formulae"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.7",
+   "title": "Optical isomerism",
+   "branch": "organic",
+   "level": "A2",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.3.7",
+     "Chiral centres, enantiomers, racemates and planar carbonyl attack"
+    ]
+   ],
+   "maths": [
+    "MS 4.1",
+    "MS 4.2",
+    "MS 4.3"
+   ],
+   "practicals": [],
+   "synoptic": [
+    "3.3.1",
+    "3.3.8",
+    "3.3.13"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.8",
+   "title": "Aldehydes and ketones",
+   "branch": "organic",
+   "level": "A2",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.3.8",
+     "Oxidation, reduction with NaBH4, nucleophilic addition of KCN/HCN"
+    ]
+   ],
+   "maths": [],
+   "practicals": [
+    6
+   ],
+   "synoptic": [
+    "3.3.5",
+    "3.3.7",
+    "3.3.14"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.9",
+   "title": "Carboxylic acids and derivatives",
+   "branch": "organic",
+   "level": "A2",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.3.9.1",
+     "Carboxylic acids and esters (incl. hydrolysis, fats, biodiesel)"
+    ],
+    [
+     "3.3.9.2",
+     "Acylation (nucleophilic addition-elimination)"
+    ]
+   ],
+   "maths": [],
+   "practicals": [
+    6,
+    10
+   ],
+   "synoptic": [
+    "3.1.12",
+    "3.3.11",
+    "3.3.12",
+    "3.3.14"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.10",
+   "title": "Aromatic chemistry",
+   "branch": "organic",
+   "level": "A2",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.3.10.1",
+     "Bonding (delocalisation, stability of benzene)"
+    ],
+    [
+     "3.3.10.2",
+     "Electrophilic substitution (nitration, Friedel-Crafts acylation)"
+    ]
+   ],
+   "maths": [],
+   "practicals": [
+    10
+   ],
+   "synoptic": [
+    "3.1.4",
+    "3.3.11",
+    "3.3.14"
+   ],
+   "maths_focus": [
+    "Enthalpy of hydrogenation evidence for delocalisation"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.11",
+   "title": "Amines",
+   "branch": "organic",
+   "level": "A2",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.3.11.1",
+     "Preparation"
+    ],
+    [
+     "3.3.11.2",
+     "Base properties"
+    ],
+    [
+     "3.3.11.3",
+     "Nucleophilic properties"
+    ]
+   ],
+   "maths": [],
+   "practicals": [],
+   "synoptic": [
+    "3.3.3",
+    "3.3.9",
+    "3.3.10",
+    "3.1.12"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.12",
+   "title": "Polymers",
+   "branch": "organic",
+   "level": "A2",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.3.12.1",
+     "Condensation polymers"
+    ],
+    [
+     "3.3.12.2",
+     "Biodegradability and disposal of polymers"
+    ]
+   ],
+   "maths": [],
+   "practicals": [],
+   "synoptic": [
+    "3.3.4",
+    "3.3.9",
+    "3.3.13"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.13",
+   "title": "Amino acids, proteins and DNA",
+   "branch": "organic",
+   "level": "A2",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.3.13.1",
+     "Amino acids"
+    ],
+    [
+     "3.3.13.2",
+     "Proteins"
+    ],
+    [
+     "3.3.13.3",
+     "Enzymes"
+    ],
+    [
+     "3.3.13.4",
+     "DNA"
+    ],
+    [
+     "3.3.13.5",
+     "Action of anticancer drugs"
+    ]
+   ],
+   "maths": [
+    "MS 4.2"
+   ],
+   "practicals": [
+    12
+   ],
+   "synoptic": [
+    "3.1.3",
+    "3.3.7",
+    "3.3.12",
+    "3.2.5"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.14",
+   "title": "Organic synthesis",
+   "branch": "organic",
+   "level": "A2",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.3.14",
+     "Multi-step synthesis routes, reagents and conditions"
+    ]
+   ],
+   "maths": [],
+   "practicals": [
+    5,
+    10
+   ],
+   "synoptic": [
+    "3.3.3",
+    "3.3.4",
+    "3.3.5",
+    "3.3.8",
+    "3.3.9",
+    "3.3.10",
+    "3.3.11"
+   ],
+   "maths_focus": [],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.15",
+   "title": "Nuclear magnetic resonance spectroscopy",
+   "branch": "organic",
+   "level": "A2",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": true,
+   "subtopics": [
+    [
+     "3.3.15",
+     "13C and 1H NMR: chemical shift, integration, n+1 splitting, TMS and solvents"
+    ]
+   ],
+   "maths": [
+    "MS 3.1"
+   ],
+   "practicals": [],
+   "synoptic": [
+    "3.3.6",
+    "3.3.14"
+   ],
+   "maths_focus": [
+    "Integration ratios"
+   ],
+   "available_from": "2026-12-08"
+  },
+  {
+   "code": "3.3.16",
+   "title": "Chromatography",
+   "branch": "organic",
+   "level": "A2",
+   "papers": [
+    2,
+    3
+   ],
+   "high_yield": false,
+   "subtopics": [
+    [
+     "3.3.16",
+     "TLC, column and gas chromatography; Rf values"
+    ]
+   ],
+   "maths": [
+    "MS 0.2",
+    "MS 1.1"
+   ],
+   "practicals": [
+    12
+   ],
+   "synoptic": [
+    "3.3.13",
+    "3.3.6"
+   ],
+   "maths_focus": [
+    "Rf values"
+   ],
+   "available_from": "2026-12-08"
+  }
+ ],
+ "required_practicals": [
+  {
+   "id": 1,
+   "level": "AS",
+   "title": "Make up a volumetric solution and carry out a simple acid-base titration",
+   "spec": [
+    "3.1.2"
+   ],
+   "at": [
+    "a",
+    "d",
+    "e",
+    "f",
+    "k"
+   ],
+   "cpac": [
+    "1a",
+    "2a",
+    "2b",
+    "4b"
+   ],
+   "cpac_focus": [
+    "Standard solution technique and rinsing",
+    "Concordant titres within 0.10 cm3",
+    "Burette and pipette uncertainty",
+    "Percentage uncertainty in a titre"
+   ]
+  },
+  {
+   "id": 2,
+   "level": "AS",
+   "title": "Measurement of an enthalpy change",
+   "spec": [
+    "3.1.4"
+   ],
+   "at": [
+    "a",
+    "d",
+    "k"
+   ],
+   "cpac": [
+    "1a",
+    "2b",
+    "4b",
+    "5a"
+   ],
+   "cpac_focus": [
+    "Heat loss as the main systematic error",
+    "Extrapolating a cooling curve to find ΔT",
+    "Thermometer uncertainty on a difference",
+    "Control variables"
+   ]
+  },
+  {
+   "id": 3,
+   "level": "AS",
+   "title": "Investigation of how the rate of a reaction changes with temperature",
+   "spec": [
+    "3.1.5"
+   ],
+   "at": [
+    "a",
+    "b",
+    "k"
+   ],
+   "cpac": [
+    "2a",
+    "2c",
+    "3a",
+    "4b"
+   ],
+   "cpac_focus": [
+    "Independent, dependent and control variables",
+    "1/t as a measure of rate",
+    "Reaction timing errors",
+    "Hazards of sodium thiosulfate and acid (SO2)"
+   ]
+  },
+  {
+   "id": 4,
+   "level": "AS",
+   "title": "Simple test-tube reactions to identify cations (Group 2, NH4+) and anions (halides, OH-, CO3 2-, SO4 2-)",
+   "spec": [
+    "3.2.2",
+    "3.2.3"
+   ],
+   "at": [
+    "d",
+    "k"
+   ],
+   "cpac": [
+    "1a",
+    "3a",
+    "3b",
+    "4a"
+   ],
+   "cpac_focus": [
+    "Order of tests to avoid false positives",
+    "Acidifying before AgNO3 and BaCl2",
+    "Recording observations precisely"
+   ]
+  },
+  {
+   "id": 5,
+   "level": "AS",
+   "title": "Distillation of a product from a reaction",
+   "spec": [
+    "3.3.5"
+   ],
+   "at": [
+    "b",
+    "d",
+    "k"
+   ],
+   "cpac": [
+    "1a",
+    "2a",
+    "3a",
+    "3b"
+   ],
+   "cpac_focus": [
+    "Apparatus set-up and labelled diagrams",
+    "Collecting at the right temperature",
+    "Flammability hazards and control measures"
+   ]
+  },
+  {
+   "id": 6,
+   "level": "AS",
+   "title": "Tests for alcohol, aldehyde, alkene and carboxylic acid",
+   "spec": [
+    "3.3.4",
+    "3.3.5",
+    "3.3.6"
+   ],
+   "at": [
+    "b",
+    "d",
+    "k"
+   ],
+   "cpac": [
+    "1a",
+    "3a",
+    "4a"
+   ],
+   "cpac_focus": [
+    "Expected observations for each test",
+    "Water bath rather than naked flame",
+    "Interpreting a set of results to identify an unknown"
+   ]
+  },
+  {
+   "id": 7,
+   "level": "A2",
+   "title": "Measuring the rate of reaction by an initial rate method and by a continuous monitoring method",
+   "spec": [
+    "3.1.9"
+   ],
+   "at": [
+    "a",
+    "k",
+    "l"
+   ],
+   "cpac": [
+    "2a",
+    "2c",
+    "4b",
+    "5a"
+   ],
+   "cpac_focus": [
+    "Clock reactions and initial rate",
+    "Concentration-time graphs and tangents",
+    "Order from graph shape",
+    "Variables and repeats"
+   ]
+  },
+  {
+   "id": 8,
+   "level": "A2",
+   "title": "Measuring the EMF of an electrochemical cell",
+   "spec": [
+    "3.1.11"
+   ],
+   "at": [
+    "j",
+    "k"
+   ],
+   "cpac": [
+    "1a",
+    "2a",
+    "2d",
+    "4b"
+   ],
+   "cpac_focus": [
+    "Salt bridge choice and preparation",
+    "High-resistance voltmeter",
+    "Standard conditions and their effect on EMF"
+   ]
+  },
+  {
+   "id": 9,
+   "level": "A2",
+   "title": "Investigate how pH changes when a weak acid reacts with a strong base and when a strong acid reacts with a weak base",
+   "spec": [
+    "3.1.12"
+   ],
+   "at": [
+    "a",
+    "c",
+    "d",
+    "k"
+   ],
+   "cpac": [
+    "2a",
+    "2b",
+    "4b",
+    "5a"
+   ],
+   "cpac_focus": [
+    "pH meter calibration with buffers",
+    "Plotting pH curves and finding half-equivalence",
+    "pKa from half-neutralisation",
+    "Choosing an indicator"
+   ]
+  },
+  {
+   "id": 10,
+   "level": "A2",
+   "title": "Preparation of a pure organic solid and test of its purity; preparation of a pure organic liquid",
+   "spec": [
+    "3.3.9",
+    "3.3.10",
+    "3.3.14"
+   ],
+   "at": [
+    "b",
+    "d",
+    "g",
+    "h",
+    "k"
+   ],
+   "cpac": [
+    "1a",
+    "2a",
+    "3a",
+    "3b",
+    "4a"
+   ],
+   "cpac_focus": [
+    "Recrystallisation steps and reasons",
+    "Melting point range as a purity test",
+    "Separating funnel, drying agent and redistillation",
+    "Percentage yield and where product is lost"
+   ]
+  },
+  {
+   "id": 11,
+   "level": "A2",
+   "title": "Simple test-tube reactions to identify transition metal ions in aqueous solution",
+   "spec": [
+    "3.2.5",
+    "3.2.6"
+   ],
+   "at": [
+    "d",
+    "k"
+   ],
+   "cpac": [
+    "1a",
+    "3a",
+    "4a"
+   ],
+   "cpac_focus": [
+    "Colours and precipitates with NaOH, NH3 and Na2CO3",
+    "Dropwise then excess",
+    "Recording observations precisely"
+   ]
+  },
+  {
+   "id": 12,
+   "level": "A2",
+   "title": "Separation of species by thin-layer chromatography",
+   "spec": [
+    "3.3.16"
+   ],
+   "at": [
+    "i",
+    "k"
+   ],
+   "cpac": [
+    "1a",
+    "2a",
+    "3a",
+    "4a",
+    "4b"
+   ],
+   "cpac_focus": [
+    "Pencil baseline above solvent level",
+    "Covering the tank",
+    "Locating spots (UV or iodine)",
+    "Calculating and comparing Rf values"
+   ]
+  }
+ ],
+ "cpac": [
+  {
+   "code": "1a",
+   "group": "Follows written procedures",
+   "text": "Correctly follows written instructions to carry out experimental techniques or procedures."
+  },
+  {
+   "code": "2a",
+   "group": "Applies investigative approaches and methods when using instruments and equipment",
+   "text": "Correctly uses appropriate instrumentation, apparatus and materials (including ICT) to carry out investigative activities, experimental techniques and procedures with minimal assistance or prompting."
+  },
+  {
+   "code": "2b",
+   "group": "Applies investigative approaches and methods when using instruments and equipment",
+   "text": "Carefully and methodically measures using appropriate units, equipment and techniques."
+  },
+  {
+   "code": "2c",
+   "group": "Applies investigative approaches and methods when using instruments and equipment",
+   "text": "Identifies and controls significant quantitative variables where applicable, and plans approaches to take account of variables that cannot readily be controlled."
+  },
+  {
+   "code": "2d",
+   "group": "Applies investigative approaches and methods when using instruments and equipment",
+   "text": "Selects appropriate equipment and measurement strategies in order to ensure suitably accurate results."
+  },
+  {
+   "code": "3a",
+   "group": "Safely uses a range of practical equipment and materials",
+   "text": "Identifies hazards and assesses risks associated with those hazards, making safety adjustments as necessary, when carrying out experimental techniques and procedures in the lab or field."
+  },
+  {
+   "code": "3b",
+   "group": "Safely uses a range of practical equipment and materials",
+   "text": "Uses appropriate safety equipment and approaches to minimise risks with minimal prompting."
+  },
+  {
+   "code": "4a",
+   "group": "Makes and records observations",
+   "text": "Makes accurate observations relevant to the experimental or investigative procedure."
+  },
+  {
+   "code": "4b",
+   "group": "Makes and records observations",
+   "text": "Obtains accurate, precise and sufficient data for experimental and investigative procedures and records this methodically using appropriate units and conventions."
+  },
+  {
+   "code": "5a",
+   "group": "Researches, references and reports",
+   "text": "Uses appropriate software and/or tools to process data, carry out research and report findings."
+  },
+  {
+   "code": "5b",
+   "group": "Researches, references and reports",
+   "text": "Cites sources of information demonstrating that research has taken place, supporting planning and conclusions."
+  }
+ ],
+ "apparatus_techniques": [
+  {
+   "code": "a",
+   "text": "Use appropriate apparatus to record a range of measurements (mass, time, volume of liquids and gases, temperature)"
+  },
+  {
+   "code": "b",
+   "text": "Use water bath, electric heater or sand bath for heating"
+  },
+  {
+   "code": "c",
+   "text": "Measure pH using pH charts, a pH meter or a pH probe on a data logger"
+  },
+  {
+   "code": "d",
+   "text": "Use laboratory apparatus for titration, distillation, heating under reflux, qualitative tests, and filtration (including under reduced pressure)"
+  },
+  {
+   "code": "e",
+   "text": "Use a volumetric flask, including accurate technique for making up a standard solution"
+  },
+  {
+   "code": "f",
+   "text": "Use acid-base indicators in titrations of weak/strong acids with weak/strong bases"
+  },
+  {
+   "code": "g",
+   "text": "Purify a solid product by recrystallisation; purify a liquid product, including use of a separating funnel"
+  },
+  {
+   "code": "h",
+   "text": "Use melting point apparatus"
+  },
+  {
+   "code": "i",
+   "text": "Use thin-layer or paper chromatography"
+  },
+  {
+   "code": "j",
+   "text": "Set up electrochemical cells and measure voltages"
+  },
+  {
+   "code": "k",
+   "text": "Safely and carefully handle solids and liquids, including corrosive, irritant, flammable and toxic substances"
+  },
+  {
+   "code": "l",
+   "text": "Measure rates of reaction by at least two different methods (initial rate, continuous monitoring)"
+  }
+ ],
+ "maths_skills": [
+  {
+   "code": "MS 0.0",
+   "group": "Arithmetic and numerical computation",
+   "text": "Recognise and make use of appropriate units in calculation"
+  },
+  {
+   "code": "MS 0.1",
+   "group": "Arithmetic and numerical computation",
+   "text": "Recognise and use expressions in decimal and ordinary form"
+  },
+  {
+   "code": "MS 0.2",
+   "group": "Arithmetic and numerical computation",
+   "text": "Use ratios, fractions and percentages"
+  },
+  {
+   "code": "MS 0.3",
+   "group": "Arithmetic and numerical computation",
+   "text": "Estimate results"
+  },
+  {
+   "code": "MS 0.4",
+   "group": "Arithmetic and numerical computation",
+   "text": "Use calculators to find and use power, exponential and logarithmic functions"
+  },
+  {
+   "code": "MS 1.1",
+   "group": "Handling data",
+   "text": "Use an appropriate number of significant figures"
+  },
+  {
+   "code": "MS 1.2",
+   "group": "Handling data",
+   "text": "Find arithmetic means"
+  },
+  {
+   "code": "MS 1.3",
+   "group": "Handling data",
+   "text": "Identify uncertainties in measurements and use simple techniques to determine uncertainty when data are combined"
+  },
+  {
+   "code": "MS 2.1",
+   "group": "Algebra",
+   "text": "Understand and use the symbols =, <, <<, >>, >, ∝, ~, ⇌"
+  },
+  {
+   "code": "MS 2.2",
+   "group": "Algebra",
+   "text": "Change the subject of an equation"
+  },
+  {
+   "code": "MS 2.3",
+   "group": "Algebra",
+   "text": "Substitute numerical values into algebraic equations using appropriate units for physical quantities"
+  },
+  {
+   "code": "MS 2.4",
+   "group": "Algebra",
+   "text": "Solve algebraic equations"
+  },
+  {
+   "code": "MS 2.5",
+   "group": "Algebra",
+   "text": "Use logarithms in relation to quantities that range over several orders of magnitude"
+  },
+  {
+   "code": "MS 3.1",
+   "group": "Graphs",
+   "text": "Translate information between graphical, numerical and algebraic forms"
+  },
+  {
+   "code": "MS 3.2",
+   "group": "Graphs",
+   "text": "Plot two variables from experimental or other data"
+  },
+  {
+   "code": "MS 3.3",
+   "group": "Graphs",
+   "text": "Determine the slope and intercept of a linear graph"
+  },
+  {
+   "code": "MS 3.4",
+   "group": "Graphs",
+   "text": "Calculate rate of change from a graph showing a linear relationship"
+  },
+  {
+   "code": "MS 3.5",
+   "group": "Graphs",
+   "text": "Draw and use the slope of a tangent to a curve as a measure of rate of change"
+  },
+  {
+   "code": "MS 4.1",
+   "group": "Geometry and trigonometry",
+   "text": "Use angles and shapes in regular 2D and 3D structures"
+  },
+  {
+   "code": "MS 4.2",
+   "group": "Geometry and trigonometry",
+   "text": "Visualise and represent 2D and 3D forms including two-dimensional representations of 3D objects"
+  },
+  {
+   "code": "MS 4.3",
+   "group": "Geometry and trigonometry",
+   "text": "Understand the symmetry of 2D and 3D shapes"
+  }
+ ],
+ "maths_strands": [
+  {
+   "id": "moles",
+   "title": "Moles, concentrations, gas volumes and titrations",
+   "spec": [
+    "3.1.2"
+   ],
+   "ms": [
+    "MS 0.0",
+    "MS 0.2",
+    "MS 1.1",
+    "MS 2.2",
+    "MS 2.3"
+   ]
+  },
+  {
+   "id": "kc-kp",
+   "title": "Kc and Kp",
+   "spec": [
+    "3.1.6",
+    "3.1.10"
+   ],
+   "ms": [
+    "MS 0.0",
+    "MS 2.2",
+    "MS 2.3",
+    "MS 2.4"
+   ]
+  },
+  {
+   "id": "ph-buffers",
+   "title": "pH, Ka, Kw and buffers",
+   "spec": [
+    "3.1.12"
+   ],
+   "ms": [
+    "MS 0.4",
+    "MS 2.3",
+    "MS 2.5"
+   ]
+  },
+  {
+   "id": "rate-eq",
+   "title": "Rate equations and units of k",
+   "spec": [
+    "3.1.9"
+   ],
+   "ms": [
+    "MS 0.0",
+    "MS 2.2",
+    "MS 2.4",
+    "MS 3.5"
+   ]
+  },
+  {
+   "id": "arrhenius",
+   "title": "Arrhenius equation and ln k against 1/T",
+   "spec": [
+    "3.1.9"
+   ],
+   "ms": [
+    "MS 0.4",
+    "MS 2.5",
+    "MS 3.3"
+   ]
+  },
+  {
+   "id": "thermo",
+   "title": "Born-Haber, ΔS and ΔG",
+   "spec": [
+    "3.1.4",
+    "3.1.8"
+   ],
+   "ms": [
+    "MS 0.0",
+    "MS 2.2",
+    "MS 2.3",
+    "MS 3.3"
+   ]
+  },
+  {
+   "id": "electrode",
+   "title": "Electrode potentials and EMF",
+   "spec": [
+    "3.1.11"
+   ],
+   "ms": [
+    "MS 2.3",
+    "MS 2.4"
+   ]
+  },
+  {
+   "id": "uncertainty",
+   "title": "Percentage uncertainty and significant figures",
+   "spec": [
+    "3.1.2",
+    "3.1.4"
+   ],
+   "ms": [
+    "MS 1.1",
+    "MS 1.3"
+   ]
+  }
+ ],
+ "teaching_status": {
+  "note": "A section enters the revision cycle only once it has been taught. From John, 8 Dec 2026: Paper 2 content essentially finished; acids and bases and A2 inorganic not yet taught; they are taught in parallel by two teachers, both finishing by the Easter holidays. Each subtopic joins the cycle 7 days after a teacher marks it taught on the dashboard; any subtopic not marked by Easter joins on the first day back.",
+  "untaught": [
+   {
+    "code": "3.1.12",
+    "title": "Acids and bases",
+    "teach_window": [
+     "2027-01-05",
+     "2027-03-26"
+    ],
+    "enters_cycle": "rolling",
+    "confirmed": false,
+    "latest_entry": "2027-04-12"
+   },
+   {
+    "code": "3.2.4",
+    "title": "Properties of Period 3 elements and their oxides",
+    "teach_window": [
+     "2027-01-05",
+     "2027-03-26"
+    ],
+    "enters_cycle": "rolling",
+    "confirmed": false,
+    "latest_entry": "2027-04-12"
+   },
+   {
+    "code": "3.2.5",
+    "title": "Transition metals",
+    "teach_window": [
+     "2027-01-05",
+     "2027-03-26"
+    ],
+    "enters_cycle": "rolling",
+    "confirmed": false,
+    "latest_entry": "2027-04-12"
+   },
+   {
+    "code": "3.2.6",
+    "title": "Reactions of ions in aqueous solution",
+    "teach_window": [
+     "2027-01-05",
+     "2027-03-26"
+    ],
+    "enters_cycle": "rolling",
+    "confirmed": false,
+    "latest_entry": "2027-04-12"
+   }
+  ],
+  "assumption": "AS inorganic (3.2.1 to 3.2.3) was taught in Year 12 and is revisable now. Every other section is treated as taught as of 8 Dec 2026.",
+  "rule": {
+   "delay_days_after_taught": 7,
+   "fallback_entry": "2027-04-12"
+  }
+ }
+}
