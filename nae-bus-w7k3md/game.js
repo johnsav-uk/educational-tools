@@ -261,6 +261,7 @@ function player(p) {
       if (p.chT > 26) p.chain = 0;
       start(p, p.hero.chain[p.chain]); return;
     }
+    if (p.pl === 0 && touch.run && dx) p.run = p.stickRun = 1; else if (p.stickRun) p.run = p.stickRun = 0;
     if ((k._l || k._r) && dx) { if (p.tapT < 14 && p.tapD === dx) p.run = 1; p.tapT = 0; p.tapD = dx; }
     if (!dx) p.run = 0;
     if (dx || dz) {
@@ -419,12 +420,24 @@ function busScene(any) {
 }
 function saveHi() { const m = Math.max(...G.ps.map(p => p.score)); if (m > hi) { hi = m; try { localStorage.setItem('lbh-hi', hi); } catch (e) { } } }
 
+// tapping or clicking the picture itself: menus pick what was tapped, every other screen carries on
+let tap = null;
+const isTouch = () => document.body.classList.contains('touch');
+const havePad = () => { try { return [...navigator.getGamepads()].some(Boolean); } catch (e) { return false; } };
+function titleRows() { return isTouch() && !havePad() ? [0, 2] : [0, 1, 2]; } // two can't share one phone without a gamepad
+const ROW = () => isTouch() ? 24 : 13;
+function onTap() {
+  if (!tap) return; const { x, y } = tap; tap = null;
+  if (G.mode === 'title') { const m = titleRows(), i = Math.floor((y - 100) / ROW()); if (y > 92 && i < m.length + .5) { G.menu = m[clamp(i, 0, m.length - 1)]; inp.start = true; } }
+  else if (G.mode === 'select') { const i = clamp(Math.floor((x - 12) / 121), 0, 2), p = G.ok[0] && G.players > 1 ? 1 : 0; if (!G.ok[p] && G.mt > 12) { G.pick[p] = i; G.ok[p] = true; G.okT = G.t; Snd.fx('ok'); } }
+  else if (G.mode !== 'play' || G.paused) inp.start = true;
+}
 function update() {
-  G.t++; readInput(); G.mt++;
+  G.t++; readInput(); G.mt++; onTap();
   const a = inp[0], ok = a._a || a._j || inp.start, any = ok || inp[1]._a;
   if (G.mode === 'title') {
     Snd.music('title');
-    const n = 3; if (a._u) { G.menu = (G.menu + n - 1) % n; Snd.fx('move'); } if (a._d) { G.menu = (G.menu + 1) % n; Snd.fx('move'); }
+    const m = titleRows(), n = m.length, at = Math.max(0, m.indexOf(G.menu)); G.menu = m[at]; if (a._u) { G.menu = m[(at + n - 1) % n]; Snd.fx('move'); } if (a._d) { G.menu = m[(at + 1) % n]; Snd.fx('move'); }
     if (G.menu === 2 && (a._l || a._r || ok)) { G.level = (G.level + (a._l ? 2 : 1)) % 3; Snd.fx('move'); }
     else if (ok && G.mt > 15) { G.players = G.menu + 1; G.ok = [false, false]; Snd.fx('ok'); setMode('select'); }
   } else if (G.mode === 'select') {
@@ -534,13 +547,13 @@ function logo(y) {
   for (const [s, k, dy] of [["There's nae bus", 4, 0], ['yam marra', 6, 36]]) { text(g, s, W / 2 + 2, y + dy + 3, '#3c1468', { k, al: 'c', out: '#150a26' }); text(g, s, W / 2, y + dy, c, { k, al: 'c' }); }
 }
 function draw() {
-  const blink = G.t % 50 < 34, touchy = document.body.classList.contains('touch'), press = touchy ? 'Tap hit' : 'Press Enter or J';
+  const blink = G.t % 50 < 34, press = isTouch() ? 'Tap' : 'Press Enter or J';
   if (G.mode === 'title') {
     drawPlace(g, 'high', 1720, 200 + (G.t * .35) % 1000, G.t); dim(.28);
     const bx = (G.t * 1.6) % 900 - 170; drawBus(g, bx, 212, true, 'SORRY MARRA'); // the one that got away
     if (bx > 60) HK.forEach((h, i) => putFigure(g, h, 'run' + (Math.floor(G.t / 2.5) + i * 4) % STEPS, bx - 54 - i * 46, 210, 1));
     logo(13);
-    ['1 player', '2 players', 'Level: ' + LEVELS[G.level][0]].forEach((s, i) => { const on = G.menu === i; if (on) R(g, W / 2 - 58, 102 + i * 13, 116, 12, '#7038a0'); text(g, s, W / 2, 105 + i * 13, on ? '#ffe878' : '#fff', { al: 'c' }); });
+    const rh = ROW(), big = rh > 13; titleRows().forEach((q, i) => { const on = G.menu === q, s = q === 2 ? 'Level: ' + LEVELS[G.level][0] : q ? '2 players' : big ? 'Start' : '1 player'; if (on || big) R(g, W / 2 - (big ? 76 : 58), 102 + i * rh, big ? 152 : 116, rh - (big ? 3 : 1), on ? '#7038a0' : '#2a1248'); text(g, s, W / 2, 105 + i * rh, on ? '#ffe878' : '#fff', { al: 'c', k: big ? 2 : 1 }); });
     if (hi) text(g, 'Best ' + money(hi), W - 8, 146, '#c8f0f0', { al: 'r' });
   } else if (G.mode === 'select') {
     drawPlace(g, 'depot', 2000, 120, G.t); dim(.35); text(g, "Who's missed t'bus?", W / 2, 9, ['#fff4a0', '#f8a030'], { k: 2, al: 'c' });
@@ -579,7 +592,7 @@ function drawEnd(t) {
 
 /* ---------- running it ---------- */
 let prev = 0, acc = 0;
-function frame(now) { acc += Math.min(100, now - prev); prev = now; let n = 0; while (acc >= 1000 / 60 && n++ < 6) { update(); acc -= 1000 / 60; } draw(); requestAnimationFrame(frame); }
+function frame(now) { acc += Math.min(100, now - prev); prev = now; let n = 0; while (acc >= 1000 / 60 && n++ < 6) { update(); acc -= 1000 / 60; } draw(); { const m = G.mode === 'play' && G.paused ? 'paused' : G.mode; if (document.body.dataset.m !== m) { document.body.dataset.m = m; letGoAll(); } } requestAnimationFrame(frame); }
 
 // buttons on the page
 const $ = id => document.getElementById(id);
@@ -587,16 +600,46 @@ function setMute() { const m = Snd.mute(); $('mute').textContent = m ? 'Sound of
 $('mute').textContent = Snd.muted ? 'Sound off' : 'Sound on';
 $('mute').onclick = e => { Snd.wake(); setMute(); e.currentTarget.blur(); };
 $('pause').onclick = e => { pause(); e.currentTarget.blur(); };
-$('full').onclick = e => { e.currentTarget.blur(); const el = $('cab'); if (document.fullscreenElement) document.exitFullscreen(); else if (el.requestFullscreen) el.requestFullscreen().catch(() => { }); };
+$('full').onclick = e => { e.currentTarget.blur(); const el = $('cab'); if (document.fullscreenElement) document.exitFullscreen(); else if (el.requestFullscreen) el.requestFullscreen().then(() => isTouch() && screen.orientation && screen.orientation.lock && screen.orientation.lock('landscape')).catch(() => { }); };
 if (!document.documentElement.requestFullscreen) $('full').hidden = true;
 cv.addEventListener('pointerdown', () => { Snd.wake(); window.focus(); });
-if (matchMedia('(pointer:coarse)').matches) document.body.classList.add('touch');
-addEventListener('touchstart', () => document.body.classList.add('touch'), { passive: true, once: true });
-const stick = $('stick'), nub = $('nub');
-function steer(e) { const b = stick.getBoundingClientRect(), x = (e.clientX - b.left) / b.width * 2 - 1, y = (e.clientY - b.top) / b.height * 2 - 1, m = Math.hypot(x, y), c = Math.min(1, m) / (m || 1); nub.style.transform = `translate(${x * c * 32}px,${y * c * 32}px)`; touch.l = x < -.3; touch.r = x > .3; touch.u = y < -.38; touch.d = y > .38; }
-function centre() { nub.style.transform = ''; touch.l = touch.r = touch.u = touch.d = 0; }
-stick.addEventListener('pointerdown', e => { Snd.wake(); stick.setPointerCapture(e.pointerId); steer(e); }); stick.addEventListener('pointermove', e => { if (stick.hasPointerCapture(e.pointerId)) steer(e); });
-for (const n of ['pointerup', 'pointercancel']) stick.addEventListener(n, centre);
-for (const b of document.querySelectorAll('[data-b]')) { const k = b.dataset.b; b.addEventListener('pointerdown', e => { e.preventDefault(); Snd.wake(); b.setPointerCapture(e.pointerId); touch[k] = tapped[k] = 1; }); for (const n of ['pointerup', 'pointercancel']) b.addEventListener(n, () => { touch[k] = 0; }); }
+$('cab').addEventListener('click', e => { if (e.target.closest('button')) return; const b = cv.getBoundingClientRect(); tap = { x: (e.clientX - b.left) / b.width * W, y: (e.clientY - b.top) / b.height * H }; if (tap.y < 0 || tap.y > H) tap = null; });
+for (const n of ['touchend', 'click']) document.addEventListener(n, () => Snd.wake(), { passive: true }); // iPhones only let sound start as a finger lifts
+
+/* ---------- phones and tablets ---------- */
+const btns = document.querySelector('.btns'), btnsHome = btns.nextElementSibling;
+function setTouch(on) { if (isTouch() === on) return; document.body.classList.toggle('touch', on); on ? $('cab').insertBefore(btns, $('turn')) : $('info').insertBefore(btns, btnsHome); }
+if (matchMedia('(pointer:coarse)').matches) setTouch(true);
+addEventListener('touchstart', () => setTouch(true), { passive: true });
+addEventListener('keydown', e => { if (gameKeys.has(e.code)) setTouch(false); });
+// the stick comes to wherever the left thumb lands
+const left = $('left'), right = $('right'), stick = $('stick'), nub = $('nub'); let thumb = null, ox = 0, oy = 0;
+function steer(e) {
+  const R0 = stick.offsetWidth / 2, x = (e.clientX - ox) / R0, y = (e.clientY - oy) / R0, m = Math.hypot(x, y), c = Math.min(1, m) / (m || 1);
+  nub.style.transform = `translate(${x * c * R0 * .55}px,${y * c * R0 * .55}px)`; touch.l = x < -.28; touch.r = x > .28; touch.u = y < -.36; touch.d = y > .36;
+  touch.run = Math.abs(x) > 1.25; stick.classList.toggle('run', touch.run);
+}
+function centre() { thumb = null; stick.style.transform = nub.style.transform = ''; stick.classList.remove('run'); touch.l = touch.r = touch.u = touch.d = touch.run = 0; }
+left.addEventListener('pointerdown', e => {
+  if (thumb !== null) return; e.preventDefault(); Snd.wake(); thumb = e.pointerId; try { left.setPointerCapture(thumb); } catch (q) { }
+  stick.style.transform = ''; const b = stick.getBoundingClientRect(), z = left.getBoundingClientRect(), h = b.width / 2; ox = clamp(e.clientX, z.left + h, Math.max(z.left + h, z.right - h)); oy = clamp(e.clientY, z.top + h, Math.max(z.top + h, z.bottom - h));
+  stick.style.transform = `translate(${ox - b.left - h}px,${oy - b.top - h}px)`; steer(e);
+});
+left.addEventListener('pointermove', e => { if (e.pointerId === thumb) steer(e); });
+for (const n of ['pointerup', 'pointercancel', 'lostpointercapture']) left.addEventListener(n, e => { if (e.pointerId === thumb) centre(); });
+// the right thumb gets the nearest button, and can roll from one to the next
+const acts = [...document.querySelectorAll('[data-b]')], held = new Map();
+function nearest3(e) { let best = null, d = 44; for (const b of acts) { const r = b.getBoundingClientRect(), q = Math.hypot(Math.max(0, Math.abs(e.clientX - r.left - r.width / 2) - (r.width - r.height) / 2), e.clientY - r.top - r.height / 2) - r.height / 2; if (q < d) { d = q; best = b; } } return best; }
+function press(id, b) {
+  if (held.get(id) === b) return; b ? held.set(id, b) : held.delete(id); if (b) tapped[b.dataset.b] = 1;
+  for (const q of acts) { const on = [...held.values()].includes(q); touch[q.dataset.b] = on ? 1 : 0; q.classList.toggle('on', on); }
+}
+right.addEventListener('pointerdown', e => { e.preventDefault(); Snd.wake(); try { right.setPointerCapture(e.pointerId); } catch (q) { } press(e.pointerId, nearest3(e)); });
+right.addEventListener('pointermove', e => { if (held.has(e.pointerId)) { const b = nearest3(e); if (b) press(e.pointerId, b); } });
+for (const n of ['pointerup', 'pointercancel', 'lostpointercapture']) right.addEventListener(n, e => press(e.pointerId, null));
+for (const n of ['touchstart', 'touchmove']) $('pad').addEventListener(n, e => e.preventDefault(), { passive: false }); // no zooming or scrolling under the thumbs
+document.addEventListener('gesturestart', e => e.preventDefault());
+function letGoAll() { centre(); for (const id of [...held.keys()]) press(id, null); }
+matchMedia('(orientation:portrait)').addEventListener('change', () => { letGoAll(); if (G.mode === 'play') G.paused = true; });
 document.addEventListener('contextmenu', e => { if (e.target.closest('#cab')) e.preventDefault(); });
 requestAnimationFrame(t => { prev = t; frame(t); });

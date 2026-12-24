@@ -15,7 +15,7 @@ const Snd = (() => {
       setInterval(tick, 30);
       if (wanted) music(wanted);
     }
-    if (ac.state === 'suspended') ac.resume().catch(() => { });
+    if (ac.state !== 'running' && !document.hidden) ac.resume().catch(() => { });
   }
   const hz = m => 440 * 2 ** ((m - 69) / 12);
   function osc(type, f0, f1, t, len, vol, dest, cut) {

@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <title>There's Nae Bus Yam Marra</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#150a26">
 <style>@font-face{font-family:Overpass;src:url(overpass-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}</style>
 <style>
 :root{color-scheme:dark}
@@ -24,20 +25,49 @@ kbd{font:800 14px Overpass,sans-serif;background:#f4e8c8;color:#2a1248;border-ra
 .btns button:hover{background:#150a26}button:focus-visible{outline:3px solid #ffd040;outline-offset:2px}
 @media(max-width:600px){#info{margin:0 auto;align-content:start}}
 .tip{flex-basis:100%;margin:0;max-width:76ch}
-#pad{display:none;width:100%;padding:18px 20px 22px;justify-content:space-between;align-items:center;touch-action:none}
-.touch #pad{display:flex}.touch .keys{display:none}
-#stick{width:132px;height:132px;border-radius:50%;background:#2f1650;display:grid;place-items:center;touch-action:none;flex:none}
-#nub{width:58px;height:58px;border-radius:50%;background:#f4e8c8;pointer-events:none}
-#acts{display:grid;grid-template-columns:76px 76px;gap:10px;justify-items:center;align-items:center;flex:none}
-#acts button{width:74px;height:74px;border-radius:50%;border:0;font:800 16px Overpass,sans-serif;color:#2a1248;touch-action:none}
-#acts [data-b=a]{background:#ffd040}#acts [data-b=j]{background:#50e0d8}#acts [data-b=s]{background:#f07090;grid-column:1/3;width:130px;height:46px;border-radius:23px}
-@media(orientation:landscape) and (max-height:520px){.touch #game{width:min(100vw,calc(100vh*16/9))}.touch #pad{position:absolute;inset:auto 0 0;padding:0 10px 10px;opacity:.72}}
+#pad,.tch{display:none}
+/* phones and tablets: body.touch, with data-m saying which screen is showing */
+.touch{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+.touch .keys{display:none}.touch .tch{display:inline}
+.touch #cab{min-height:calc(100vh - 54px);min-height:calc(100dvh - 54px);justify-content:flex-start;padding-top:env(safe-area-inset-top)}
+.touch #cab:fullscreen{min-height:0;height:100%}
+.touch #game{width:min(100%,calc(55dvh*16/9));min-width:0;flex:none}
+.touch .btns{padding:10px 12px 0;justify-content:center;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.touch #turn{display:block;margin:12px 16px 0;text-align:center;color:#c8b0e8}
+.touch #pad{display:flex;flex:1;width:100%;max-width:760px;min-height:190px;touch-action:none}
+#left,#right{flex:1;display:flex;align-items:flex-end;touch-action:none;padding:12px 18px max(26px,env(safe-area-inset-bottom))}
+#right{justify-content:flex-end}
+#stick{width:132px;height:132px;border-radius:50%;background:#2f1650;box-shadow:inset 0 0 0 3px #7038a0;display:grid;place-items:center;flex:none;pointer-events:none}
+#nub{width:58px;height:58px;border-radius:50%;background:#f4e8c8}
+#stick.run #nub{background:#ffd040}
+#acts{display:grid;grid-template-columns:80px 80px;gap:10px;justify-items:center;align-items:center;flex:none}
+#acts button{width:80px;height:80px;border-radius:50%;border:0;padding:0;font:800 16px Overpass,sans-serif;color:#2a1248;pointer-events:none;user-select:none;-webkit-user-select:none}
+#acts [data-b=a]{background:#ffd040}#acts [data-b=j]{background:#50e0d8}#acts [data-b=s]{background:#f07090;grid-column:1/3;width:140px;height:50px;border-radius:25px}
+#acts .on{transform:scale(.92);filter:brightness(1.2)}
+@media(min-width:600px),(orientation:landscape){.touch #turn{display:none}}
+@media(max-width:400px){.touch h1{font-size:22px}}
+@media(orientation:landscape) and (max-height:600px){
+.touch{overflow:hidden}.touch #info,.touch #turn{display:none}
+.touch #cab,.touch #cab:fullscreen{height:100vh;height:100dvh;min-height:0;padding:0;justify-content:center;touch-action:none}
+.touch #game{width:min(100vw,calc(100vh*16/9));width:min(100vw,calc(100dvh*16/9))}
+.touch #pad{position:absolute;inset:0;max-width:none;min-height:0}
+.touch:not([data-m=play]) #pad{display:none}
+.touch #left{padding:0 0 max(12px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left))}
+.touch #right{padding:0 max(10px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) 0}
+.touch #stick,.touch #acts{opacity:.62}.touch #stick{width:116px;height:116px}
+.touch #acts{grid-template-columns:72px 72px;gap:8px}.touch #acts button{width:72px;height:72px}.touch #acts [data-b=s]{width:122px;height:44px}
+.touch .btns{display:none;position:absolute;z-index:2;left:50%;transform:translateX(-50%);padding:0;flex-wrap:nowrap;white-space:nowrap}
+.touch[data-m=title] .btns,.touch[data-m=paused] .btns{display:flex;bottom:max(10px,env(safe-area-inset-bottom))}
+.touch[data-m=title] #pause{display:none}
+.touch[data-m=play] .btns{display:flex;top:4px;opacity:.7}.touch[data-m=play] .btns :not(#pause){display:none}
+}
 </style>
 </head>
 <body>
 <div id="cab">
 <canvas id="game" width="1152" height="648" tabindex="0" aria-label="There's Nae Bus Yam Marra, a side-scrolling street brawler. Play with the keyboard, a gamepad or the touch buttons."></canvas>
-<div id="pad"><div id="stick"><div id="nub"></div></div><div id="acts"><button data-b="s">Special</button><button data-b="a">Hit</button><button data-b="j">Jump</button></div></div>
+<p id="turn" class="tch">Turn your phone sideways for a bigger picture.</p>
+<div id="pad"><div id="left"><div id="stick"><div id="nub"></div></div></div><div id="right"><div id="acts"><button data-b="s" tabindex="-1">Special</button><button data-b="a" tabindex="-1">Hit</button><button data-b="j" tabindex="-1">Jump</button></div></div></div>
 </div>
 <div id="info">
 <h1>There's Nae Bus Yam Marra</h1>
@@ -46,10 +76,10 @@ kbd{font:800 14px Overpass,sans-serif;background:#f4e8c8;color:#2a1248;border-ra
 <div><dt>Two players</dt><dd><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> + <kbd>F</kbd> <kbd>G</kbd> <kbd>H</kbd>, and arrows + <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd></dd></div>
 </dl>
 <div class="btns"><button id="pause">Pause</button><button id="mute">Sound on</button><button id="full">Full screen</button></div>
-<p class="tip">Leave The Standard, leg it to the bus stop, then fight your way yam up Lowther Street and through Mirehouse, Woodhouse, Greenbank and Cleator Moor. Walk into someone to grab them, then hit to knee or jump to throw. Double-tap left or right to run. Specials are free when the blue bar is full; otherwise they cost health. Smash bins and rum barrels for scran, lowie and weapons: tatie pot fills your health, rum butter fills your special. On the harbour, dodge the gulls up or down the street or clout them as they swoop, and don't leave food lying about.</p>
+<p class="tip">Leave The Standard, leg it to the bus stop, then fight your way yam up Lowther Street and through Mirehouse, Woodhouse, Greenbank and Cleator Moor. Walk into someone to grab them, then hit to knee or jump to throw. <span class="keys">Double-tap left or right to run.</span><span class="tch">Push the stick right out to run.</span> Specials are free when the blue bar is full; otherwise they cost health. Smash bins and rum barrels for scran, lowie and weapons: tatie pot fills your health, rum butter fills your special. On the harbour, dodge the gulls up or down the street or clout them as they swoop, and don't leave food lying about.</p>
 </div>
-<script src="art.js"></script>
-<script src="sound.js"></script>
-<script src="game.js"></script>
+<script src="art.js?v=2"></script>
+<script src="sound.js?v=2"></script>
+<script src="game.js?v=2"></script>
 </body>
 </html>
