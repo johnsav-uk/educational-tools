@@ -2,7 +2,7 @@
 // booklet for any run of sessions. Ported from revision/js/print.js.
 // The answer booklet only prints from the Print button with its box ticked:
 // a plain Ctrl+P never prints a mark scheme (see css/print.css).
-import { loadData, esc, rich, para, fmtDate, stimulusHtml, clozeParts, answerText, minutesFor } from './core.js';
+import { loadData, esc, rich, para, fmtDate, stimulusHtml, clozeParts, answerText, minutesFor, leadHtml } from './core.js';
 import { warmup } from './plan.js';
 import { SCHOOL } from '../config.js';
 
@@ -13,8 +13,8 @@ const out = $('#packs');
 
 function lines(n) { return n ? `<div class="lines" style="--n:${n}" aria-hidden="true"></div>` : ''; }
 
-function taskPaper(t, num) {
-  const head = `<div class="q-head"><span class="q-num">${num}</span><div class="q-prompt">${para(t.prompt)}</div><span class="marks">[${t.marks}]</span></div>${stimulusHtml(t.stimulus)}`;
+function taskPaper(t, num, prev) {
+  const head = `${leadHtml(t, prev)}<div class="q-head"><span class="q-num">${esc(t.paperRef || String(num))}</span><div class="q-prompt">${para(t.prompt)}</div><span class="marks">[${t.marks}]</span></div>${stimulusHtml(t.stimulus)}`;
   const hint = t.hint ? `<p class="hint"><strong>Hint:</strong> ${rich(t.hint)}</p>` : '';
   let body = '';
   if (t.type === 'mcq') {
@@ -53,15 +53,18 @@ function sessionPack(D, day, s) {
     </header>
     ${s.intro ? `<p class="intro">${rich(s.intro)}</p>` : ''}
     ${blocks.map((b) => `<div class="block"><h2>${rich(b.title)} <span class="mins">${b.minutes} min</span></h2>
-      ${b.tasks.map((t) => taskPaper(t, ++n)).join('')}</div>`).join('')}
+      ${b.tasks.map((t, i) => taskPaper(t, ++n, b.tasks[i - 1])).join('')}</div>`).join('')}
   </section>`;
 }
 
 function sessionAnswers(D, day, s) {
-  const blocks = paperBlocks(D, s, day.date);
+  return answersHtml(`Session ${s.n}: ${rich(s.title)}`, paperBlocks(D, s, day.date));
+}
+
+function answersHtml(heading, blocks) {
   let n = 0;
   return `<section class="day answers">
-    <header class="day-head"><div><p class="eyebrow">Answers and mark scheme</p><h1>Session ${s.n}: ${rich(s.title)}</h1><p class="meta">Total ${blocksMarks(blocks)} marks.</p></div></header>
+    <header class="day-head"><div><p class="eyebrow">Answers and mark scheme</p><h1>${heading}</h1><p class="meta">Total ${blocksMarks(blocks)} marks.</p></div></header>
     ${blocks.map((b) => `<div class="block"><h2>${rich(b.title)}</h2>${b.tasks.map((t) => {
       n++;
       let a = '';
@@ -79,13 +82,54 @@ function sessionAnswers(D, day, s) {
         if (t.type === 'numeric' && t.tolerance?.value) a += `<p class="help">Accept answers within ${t.tolerance.mode === 'percent' ? t.tolerance.value + '%' : '±' + t.tolerance.value}.</p>`;
       }
       if (t.explanation) a += `<p class="why">${rich(t.explanation)}</p>`;
-      return `<div class="task"><div class="q-head"><span class="q-num">${n}</span><div class="q-prompt">${para(t.prompt.split('\n')[0])}</div><span class="marks">[${t.marks}]</span></div>${a}</div>`;
+      return `<div class="task"><div class="q-head"><span class="q-num">${esc(t.paperRef || String(n))}</span><div class="q-prompt">${para(t.prompt.split('\n')[0])}</div><span class="marks">[${t.marks}]</span></div>${a}</div>`;
     }).join('')}</div>`).join('')}
   </section>`;
 }
 
+// A whole practice paper: its parts in order, with no warm-up, behind a
+// cover page, so it can be sat in one go in the exam time.
+function paperParts(D, P) {
+  return P.sessions.map((n) => D.byNumber[n]).filter(Boolean).flatMap((s) => s.blocks.filter((b) => b.kind === 'paper'));
+}
+function paperPack(D, P) {
+  const blocks = paperParts(D, P);
+  const tasks = blocks.flatMap((b) => b.tasks);
+  return `<section class="day paper">
+    <div class="paper-cover">
+      <p class="eyebrow">${esc(SCHOOL.name)} · A-level Chemistry · ${esc(P.code)} style</p>
+      <h1>${esc(P.title)}</h1>
+      <p class="meta">${esc(P.description)} · Time allowed: ${P.minutes / 60} hours · ${blocksMarks(blocks)} marks</p>
+      <ul class="rules">
+        <li>Answer all questions in the spaces provided. Show all your working.</li>
+        <li>You may use a calculator and the AQA data booklet (periodic table and data sheet).</li>
+        <li>The marks for each part are shown in brackets.</li>
+        <li>All questions are original and written for this course. None are AQA or Exampro past paper questions.</li>
+      </ul>
+    </div>
+    <div class="block">${tasks.map((t, i) => taskPaper(t, i + 1, tasks[i - 1])).join('')}</div>
+  </section>`;
+}
+function paperAnswers(D, P) {
+  return answersHtml(esc(P.title), paperParts(D, P));
+}
+
 async function render() {
   const D = await loadData();
+  const papers = D.sessions.papers || [];
+  if (form.paper.options.length === 1) for (const P of papers) form.paper.add(new Option(`${P.title} (${P.marks} marks)`, P.id));
+  if (q.get('paper') && !render.done) form.paper.value = q.get('paper');
+  render.done = true;
+  const P = papers.find((x) => x.id === form.paper.value);
+  form.from.disabled = form.to.disabled = Boolean(P);
+  if (P) {
+    const ready = P.sessions.filter((n) => D.byNumber[n]).length === P.sessions.length;
+    $('#summary').textContent = ready ? `${P.title}: ${P.marks} marks, ${P.minutes / 60} hours.` : `${P.title} is not fully written yet.`;
+    out.innerHTML = (form.pack.checked ? paperPack(D, P) : '') + (form.answers.checked ? `<div class="answers-booklet">${paperAnswers(D, P)}</div>` : '');
+    document.title = P.title;
+    history.replaceState(null, '', `?paper=${encodeURIComponent(P.id)}`);
+    return;
+  }
   const days = D.calendar.days.filter((d) => d.n != null);
   const last = days.at(-1).n;
   const from = Math.max(1, Number(form.from.value) || 1);

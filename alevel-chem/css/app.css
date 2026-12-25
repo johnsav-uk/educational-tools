@@ -275,3 +275,7 @@ body::after { content: ""; display: block; height: 8px; background: var(--bar); 
 .stimulus-svg svg { max-width: 100%; height: auto; color: var(--ink); }
 .st-part a { border-color: var(--part); }
 .st-part .dl-st { color: var(--part); font-weight: 600; }
+
+/* Practice papers: the question stem shown once before its parts. */
+.q-lead { margin: 0.5rem 0; }
+.q-lead-num { font-weight: 700; margin: 0 0 0.25rem; }

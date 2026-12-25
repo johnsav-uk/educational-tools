@@ -109,3 +109,11 @@ h2 { break-after: avoid; font-size: 12pt; margin: 0 0 2pt; border-bottom: 1.5pt 
   .answers-booklet > .day:first-child { break-before: page; }
 }
 .stimulus-svg svg { max-width: 100%; height: auto; }
+
+/* Practice papers: the question stem shown once before its parts. */
+.q-lead { margin: 6mm 0 2mm; break-inside: avoid; break-after: avoid; }
+.q-lead-num { font-weight: 700; margin: 0 0 1mm; }
+.paper-cover { break-after: page; }
+.paper-cover h1 { font-size: 22pt; margin: 30mm 0 4mm; }
+.paper-cover .rules { border: 1px solid #000; padding: 4mm 6mm; margin-top: 10mm; }
+.paper-cover .rules li { margin: 1.5mm 0; }

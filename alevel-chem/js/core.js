@@ -209,3 +209,10 @@ export function answerText(task) {
     default: return '';
   }
 }
+
+// A practice-paper part shares its question's stem (lead) with the parts
+// around it: show the stem once, before the first part, and number parts
+// as on the paper (01.2).
+export function leadHtml(t, prev) {
+  return t.lead && t.lead !== prev?.lead ? `<div class="q-lead"><p class="q-lead-num">Question ${Number(t.paperRef.split('.')[0])}</p>${para(t.lead)}</div>` : '';
+}

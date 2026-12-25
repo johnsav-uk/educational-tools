@@ -3,7 +3,7 @@
 // the same; the calendar, the spaced warm-up and the taught gating are new.
 import {
   loadData, esc, rich, para, fmtDate, todayIso, BLOCK_LABEL, stimulusHtml, clozeParts,
-  mark, isAutoMarked, minutesFor, topCode,
+  mark, isAutoMarked, minutesFor, topCode, leadHtml,
 } from './core.js';
 import { dayInfo, nextSession, dateOfSession, dueSessions, warmup, streak, available } from './plan.js';
 import * as store from './store.js';
@@ -184,6 +184,7 @@ function renderSession(n) {
       <p class="eyebrow">Session ${n} · ${fmtDate(day.date)} · about ${total} minutes${day.kind !== 'study' ? ' · optional' : ''}</p>
       <h1>${esc(s.title)}</h1>
       ${s.intro ? para(s.intro) : ''}
+      ${s.paper ? `<p><a href="print.html?paper=${encodeURIComponent(s.paper.id)}">Print the whole of ${esc(s.paper.title)}</a> to sit it in one go.</p>` : ''}
       <p class="meta">${s.specCodes.map((c) => `<span class="spec-chip">${esc(c)} ${esc(D.sections[c]?.title || '')}</span>`).join(' ')}</p>
       ${done?.completed ? `<p class="status ok">You finished this session: ${done.totalScore} out of ${done.maxScore}.</p>` : ''}
     </header>
@@ -203,14 +204,14 @@ function blockHtml(b, start = 0) {
     <p class="eyebrow">${BLOCK_LABEL[b.kind] || ''} · ${b.minutes} min</p>
     <h2 id="${b.blockId}-h">${esc(b.title)}</h2>
     ${b.instructions ? para(b.instructions) : ''}
-    ${b.tasks.map((t, i) => taskHtml(t, start + i + 1)).join('')}
+    ${b.tasks.map((t, i) => taskHtml(t, start + i + 1, b.tasks[i - 1])).join('')}
   </section>`;
 }
-function taskHtml(t, num) {
+function taskHtml(t, num, prev) {
   const id = t.taskId;
   const marks = `<span class="marks">[${t.marks} mark${t.marks > 1 ? 's' : ''}]</span>`;
   const hint = t.hint ? `<details class="hint"><summary>Show a hint</summary>${para(t.hint)}</details>` : '';
-  const head = `<div class="q-head"><span class="q-num">${num}</span><div class="q-prompt" id="${id}-p">${para(t.prompt)}</div>${marks}</div>${stimulusHtml(t.stimulus)}${hint}`;
+  const head = `${leadHtml(t, prev)}<div class="q-head"><span class="q-num">${esc(t.paperRef || String(num))}</span><div class="q-prompt" id="${id}-p">${para(t.prompt)}</div>${marks}</div>${stimulusHtml(t.stimulus)}${hint}`;
   let body = '';
   if (t.type === 'mcq') {
     const multi = t.answer.length > 1;
