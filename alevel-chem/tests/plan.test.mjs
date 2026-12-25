@@ -20,8 +20,10 @@ test('calendar day kinds', () => {
 });
 test('rest and mock days point to the next session, and holiday sessions are not due', () => {
   const sat = nextSession('2027-01-16', cal);
-  assert.equal(sat, dayInfo('2027-01-25', cal).n);
-  const due = dueSessions('2027-01-08', cal);
+  assert.equal(sat, dayInfo('2027-01-24', cal).n); // Sunday is a study day
+  assert.equal(dayInfo('2027-01-08', cal).kind, 'rest'); // Friday
+  assert.equal(dayInfo('2027-01-10', cal).kind, 'study');
+  const due = dueSessions('2027-01-10', cal);
   assert.equal(due.length, 4);
   assert.ok(!due.includes(dayInfo('2026-12-21', cal).n));
 });
@@ -53,10 +55,10 @@ test('warm-up: overdue first, never untaught, interleaves branches', () => {
   assert.equal(new Set(ids.slice(2).map((i) => i[0])).size, 3, 'unseen items rotate through the three branches');
   assert.deepEqual(ids, warmup({ history, bank, sections: D.sections, taught: {}, map, iso: '2027-01-27', n: 5 }), 'stable on reload');
 });
-test('streaks skip weekends and mocks, and today only counts once done', () => {
+test('streaks skip rest days (Fri, Sat) and mocks, and today only counts once done', () => {
   const n = (d) => dayInfo(d, cal).n;
-  const done = [n('2027-01-07'), n('2027-01-08'), n('2027-01-25')];
-  assert.equal(streak(done, '2027-01-25', cal), 3);
-  assert.equal(streak(done.slice(0, 2), '2027-01-25', cal), 2);
-  assert.equal(streak(done.slice(0, 2), '2027-01-26', cal), 0);
+  const done = [n('2027-01-07'), n('2027-01-10'), n('2027-01-24')];
+  assert.equal(streak(done, '2027-01-24', cal), 3);
+  assert.equal(streak(done.slice(0, 2), '2027-01-24', cal), 2);
+  assert.equal(streak(done.slice(0, 2), '2027-01-25', cal), 0);
 });

@@ -23,7 +23,7 @@ engine in `revision/`, with no tiers and one course.
 ## How it decides what students see
 
 - **Calendar** (`data/calendar-7405-2027.json`, built by `tools/build-calendar.mjs`):
-  five sessions a week, weekends off, mocks and holidays never count against
+  five sessions a week (Sunday to Thursday, Friday and Saturday off), mocks and holidays never count against
   anyone. AQA exam dates are confirmed; school dates are assumptions until
   confirmed. Change the lists at the top of the script and re-run it, then
   re-run `tools/build-seed.mjs` and the SQL so the dashboard matches.

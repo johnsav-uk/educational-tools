@@ -132,7 +132,7 @@ function renderAll() {
   sessionDays().forEach((d) => (byStage[d.stage] ||= []).push(d));
   main.innerHTML = `
   <section class="card"><h1>All sessions</h1>
-  <p class="help">Five sessions a week, Monday to Friday. Weekends are rest days. Holiday sessions are optional and never count against you.</p>
+  <p class="help">Five sessions a week, Sunday to Thursday. Friday and Saturday are rest days. Holiday sessions are optional and never count against you.</p>
   ${Object.entries(byStage).map(([st, ds]) => `
     <h2 class="wk-h">${esc(stageTitle(st))} <span class="meta">from ${fmtDate(ds[0].date)}</span></h2>
     <ol class="daylist">${ds.map((d) => `<li class="st-${status(d)}"><a href="#/s/${d.n}"><span class="dl-num">Session ${d.n}</span><span class="dl-title">${esc(D.byNumber[d.n]?.title || 'Not ready yet')}</span><span class="dl-date">${fmtDate(d.date)}</span><span class="dl-st">${STATUS_LABEL[status(d)]}</span></a></li>`).join('')}</ol>`).join('')}

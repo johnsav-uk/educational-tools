@@ -2,9 +2,11 @@
 // holiday to Paper 3, with the session number for each day that has one.
 // Run: node alevel-chem/tools/build-calendar.mjs
 //
-// AQA exam dates are confirmed (AQA May/June 2027 timetable v1.2). Every
-// school date below is an assumption until John confirms term dates: change
-// the HOLIDAYS / MOCKS lists and re-run.
+// AQA exam dates are confirmed (AQA May/June 2027 timetable v1.2). John
+// confirmed the mock weeks and the return after Easter (25 Dec 2026); the
+// other holiday dates are still assumed: change HOLIDAYS / MOCKS and re-run.
+// Rest days are Friday and Saturday (John, 25 Dec 2026): sessions run
+// Sunday to Thursday.
 
 import { writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -19,6 +21,8 @@ export const HOLIDAYS = [
   ['2027-05-03', '2027-05-03', 'Early May bank holiday'],
   ['2027-05-29', '2027-06-06', 'May half term'],
 ];
+export const REST_DAYS = [5, 6]; // getUTCDay: 5 = Friday, 6 = Saturday
+export const CONFIRMED = [['2027-01-11', '2027-01-22'], ['2027-03-27', '2027-04-11']];
 export const MOCKS = [['2027-01-11', '2027-01-22', 'Year 13 mocks']];
 // Optional sessions offered on holiday dates (never count against anyone).
 export const HOLIDAY_SESSIONS = ['2026-12-21', '2026-12-22', '2026-12-23', '2027-03-30', '2027-05-31'];
@@ -42,17 +46,18 @@ export function buildCalendar() {
     const stage = STAGES.filter(([s]) => s <= d).at(-1)[1];
     let kind = 'study'; let note = ''; let confirmed = false;
     const hol = inRange(d, HOLIDAYS); const mock = inRange(d, MOCKS);
+    if (inRange(d, CONFIRMED)) confirmed = true;
     if (EXAMS[d]) { kind = 'exam'; note = EXAMS[d]; confirmed = true; }
     else if (hol) { kind = 'holiday'; note = hol[2]; }
-    else if (dow(d) === 0 || dow(d) === 6) kind = 'rest';
+    else if (REST_DAYS.includes(dow(d))) kind = 'rest';
     else if (mock) { kind = 'mock'; note = mock[2]; }
     const hasSession = kind === 'study' || (kind === 'holiday' && HOLIDAY_SESSIONS.includes(d));
     days.push({ date: d, kind, n: hasSession ? ++n : null, stage, confirmed, ...(note ? { note } : {}) });
   }
   return {
     kind: 'calendar', course: '7405', cohort: 'Y13 2026-27', built: 'tools/build-calendar.mjs',
-    restDays: ['Saturday', 'Sunday'],
-    note: 'Exam days are confirmed by AQA. Every other date is assumed until the school confirms its term dates.',
+    restDays: ['Friday', 'Saturday'],
+    note: 'Exam days are confirmed by AQA. The mock weeks and Easter holiday are confirmed by the school; other holiday dates are assumed.',
     stages: STAGES.map(([from, id, title]) => ({ id, title, from })),
     days,
   };
