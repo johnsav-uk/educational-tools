@@ -70,6 +70,19 @@
    ]
   },
   {
+   "id": "P2C",
+   "code": "7405/2",
+   "title": "Practice Paper 2 (Set C)",
+   "description": "Physical and organic chemistry",
+   "minutes": 120,
+   "marks": 99,
+   "sessions": [
+    82,
+    83,
+    84
+   ]
+  },
+  {
    "id": "P3A",
    "code": "7405/3",
    "title": "Practice Paper 3 (Set A)",
@@ -28106,6 +28119,1356 @@
         "answerLines": 11
        },
        "stretch": "mechanism"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 82,
+   "id": "S082",
+   "title": "Practice Paper 2 (Set C): part 1 of 3",
+   "intro": "Exam conditions: no notes, calculator and data sheet only. In the real paper you have 2 hours for 105 marks, a little over a minute a mark; this part is about 35 minutes. You can also print the whole paper and sit it in one go.",
+   "specCodes": [
+    "3.1.2",
+    "3.1.3",
+    "3.1.4",
+    "3.1.6",
+    "3.1.9",
+    "3.3.9"
+   ],
+   "practicalIds": [
+    2,
+    10
+   ],
+   "mathsStrands": [
+    "arrhenius",
+    "moles"
+   ],
+   "paper": {
+    "id": "P2C",
+    "code": "7405/2",
+    "title": "Practice Paper 2 (Set C)",
+    "part": 1,
+    "parts": 3
+   },
+   "blocks": [
+    {
+     "blockId": "S082-paper",
+     "kind": "paper",
+     "title": "Questions 1 to 4",
+     "minutes": 35,
+     "instructions": "Answer all questions in exam conditions: no notes, a calculator and the data sheet only. Show your working.",
+     "tasks": [
+      {
+       "taskId": "S082-Q01-1",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.9.1"
+       ],
+       "marks": 2,
+       "prompt": "The rate constant for a first-order reaction is 1.1 × 10^−3^ s^−1^ at 298 K and 4.2 × 10^−3^ s^−1^ at 318 K. Show how ln k = ln A − E~a~/RT leads to a method for finding E~a~ from these values.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "ln k~2~ − ln k~1~ = (E~a~/R)(1/T~1~ − 1/T~2~)",
+          "marks": 1
+         },
+         {
+          "text": "so E~a~ = R ln(k~2~/k~1~) ÷ (1/T~1~ − 1/T~2~)",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "mathsStrand": "arrhenius",
+       "paperRef": "01.1",
+       "lead": "This question is about rates of reaction. R = 8.31 J K^−1^ mol^−1^"
+      },
+      {
+       "taskId": "S082-Q01-2",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.9.1"
+       ],
+       "marks": 3,
+       "prompt": "Calculate E~a~ in kJ mol^−1^.",
+       "answer": 52.8,
+       "unit": "kJ mol⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 2
+       },
+       "method": [
+        {
+         "step": "ln(4.2/1.1) = 1.34",
+         "marks": 1
+        },
+        {
+         "step": "1/298 − 1/318 = 2.11 × 10^−4^ K^−1^",
+         "marks": 1
+        },
+        {
+         "step": "E~a~ = 8.31 × 1.34 ÷ 2.11 × 10^−4^ = 52 800 J mol^−1^ = 52.8 kJ mol^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "arrhenius",
+       "stretch": "multi-step",
+       "paperRef": "01.2",
+       "lead": "This question is about rates of reaction. R = 8.31 J K^−1^ mol^−1^"
+      },
+      {
+       "taskId": "S082-Q01-3",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.9.2"
+       ],
+       "marks": 2,
+       "prompt": "Describe the shape of a concentration–time graph for a reactant that is zero order, and of a rate–concentration graph for a first-order reactant.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Zero order: a straight line with a negative gradient (constant rate)",
+          "marks": 1
+         },
+         {
+          "text": "First order: a straight line through the origin",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "01.3",
+       "lead": "This question is about rates of reaction. R = 8.31 J K^−1^ mol^−1^"
+      },
+      {
+       "taskId": "S082-Q01-4",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.9.2"
+       ],
+       "marks": 2,
+       "prompt": "Describe how the initial rate can be found from a concentration–time graph.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Draw a tangent to the curve at t = 0",
+          "marks": 1
+         },
+         {
+          "text": "The initial rate is the magnitude of the gradient of the tangent",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "01.4",
+       "lead": "This question is about rates of reaction. R = 8.31 J K^−1^ mol^−1^"
+      },
+      {
+       "taskId": "S082-Q02-1",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.4.2"
+       ],
+       "marks": 3,
+       "prompt": "25.0 cm^3^ of 1.00 mol dm^−3^ HCl is mixed with 25.0 cm^3^ of 1.00 mol dm^−3^ NaOH. The temperature rises by 6.6 K. Calculate the enthalpy of neutralisation. c = 4.18 J g^−1^ K^−1^",
+       "answer": -55.2,
+       "unit": "kJ mol⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "q = 50.0 × 4.18 × 6.6 = 1379 J",
+         "marks": 1
+        },
+        {
+         "step": "moles of water = 0.0250",
+         "marks": 1
+        },
+        {
+         "step": "ΔH = −1.379 ÷ 0.0250 = −55.2 kJ mol^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "practicalId": 2,
+       "paperRef": "02.1",
+       "lead": "This question is about energetics and equilibria."
+      },
+      {
+       "taskId": "S082-Q02-2",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.4.2"
+       ],
+       "marks": 2,
+       "prompt": "State two assumptions made in this calculation.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "The density of the solution is 1.00 g cm^−3^ (mass 50.0 g)",
+          "marks": 1
+         },
+         {
+          "text": "The specific heat capacity of the solution equals that of water / no heat lost",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "02.2",
+       "lead": "This question is about energetics and equilibria."
+      },
+      {
+       "taskId": "S082-Q02-3",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.6.2"
+       ],
+       "marks": 2,
+       "prompt": "CO(g) + H~2~O(g) ⇌ CO~2~(g) + H~2~(g). At equilibrium there are 0.10 mol CO, 0.30 mol H~2~O, 0.40 mol CO~2~ and 0.40 mol H~2~. Calculate K~c~.",
+       "answer": 5.33,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "K~c~ = (0.40 × 0.40) ÷ (0.10 × 0.30)",
+         "marks": 1
+        },
+        {
+         "step": "= 5.33",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "paperRef": "02.3",
+       "lead": "This question is about energetics and equilibria."
+      },
+      {
+       "taskId": "S082-Q02-4",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.6.1"
+       ],
+       "marks": 2,
+       "prompt": "ΔH for this reaction is −41 kJ mol^−1^. State and explain the effect of raising the temperature on the yield of hydrogen.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Yield falls",
+          "marks": 1
+         },
+         {
+          "text": "The forward reaction is exothermic, so the equilibrium shifts left (endothermic direction) to absorb heat",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "02.4",
+       "lead": "This question is about energetics and equilibria."
+      },
+      {
+       "taskId": "S082-Q03-1",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.2.5"
+       ],
+       "marks": 2,
+       "prompt": "2.76 g of 2-hydroxybenzoic acid gives 3.15 g of aspirin (M~r~ 180). Calculate the percentage yield.",
+       "answer": 87.5,
+       "unit": "%",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "theoretical mass = 2.76 ÷ 138 × 180 = 3.60 g",
+         "marks": 1
+        },
+        {
+         "step": "yield = 3.15 ÷ 3.60 × 100 = 87.5%",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "moles",
+       "paperRef": "03.1",
+       "lead": "Aspirin is made from 2-hydroxybenzoic acid (M~r~ 138) and ethanoic anhydride (M~r~ 102). C~7~H~6~O~3~ + (CH~3~CO)~2~O → C~9~H~8~O~4~ + CH~3~COOH"
+      },
+      {
+       "taskId": "S082-Q03-2",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.2.5"
+       ],
+       "marks": 1,
+       "prompt": "Calculate the percentage atom economy for making aspirin by this reaction.",
+       "answer": 75.0,
+       "unit": "%",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "180 ÷ (138 + 102) × 100 = 75.0%",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "moles",
+       "paperRef": "03.2",
+       "lead": "Aspirin is made from 2-hydroxybenzoic acid (M~r~ 138) and ethanoic anhydride (M~r~ 102). C~7~H~6~O~3~ + (CH~3~CO)~2~O → C~9~H~8~O~4~ + CH~3~COOH"
+      },
+      {
+       "taskId": "S082-Q03-3",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.9.2"
+       ],
+       "marks": 1,
+       "prompt": "Give one reason why ethanoic anhydride is used in industry rather than ethanoyl chloride.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Cheaper / less corrosive / reacts less violently / does not produce HCl fumes",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 3
+       },
+       "paperRef": "03.3",
+       "lead": "Aspirin is made from 2-hydroxybenzoic acid (M~r~ 138) and ethanoic anhydride (M~r~ 102). C~7~H~6~O~3~ + (CH~3~CO)~2~O → C~9~H~8~O~4~ + CH~3~COOH"
+      },
+      {
+       "taskId": "S082-Q03-4",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.9.1"
+       ],
+       "marks": 2,
+       "prompt": "Describe how the student could use melting point to check that the aspirin is pure.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Measure the melting point (e.g. melting point apparatus) and compare with the data book value",
+          "marks": 1
+         },
+         {
+          "text": "A pure sample melts sharply at the correct value; impurities lower it and widen the range",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "practicalId": 10,
+       "paperRef": "03.4",
+       "lead": "Aspirin is made from 2-hydroxybenzoic acid (M~r~ 138) and ethanoic anhydride (M~r~ 102). C~7~H~6~O~3~ + (CH~3~CO)~2~O → C~9~H~8~O~4~ + CH~3~COOH"
+      },
+      {
+       "taskId": "S082-Q04-1",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.3.7"
+       ],
+       "marks": 3,
+       "prompt": "Explain why ethanol (M~r~ 46) has a much higher boiling point than propane (M~r~ 44).",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Ethanol has hydrogen bonds between molecules",
+          "marks": 1
+         },
+         {
+          "text": "Propane has only van der Waals forces",
+          "marks": 1
+         },
+         {
+          "text": "Hydrogen bonds are stronger, so more energy is needed to separate the molecules",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "paperRef": "04.1",
+       "lead": "This question is about intermolecular forces in organic compounds."
+      },
+      {
+       "taskId": "S082-Q04-2",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.3.7"
+       ],
+       "marks": 2,
+       "prompt": "Explain why the boiling points of the straight-chain alkanes increase with chain length, and why branched isomers boil lower.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Longer chains have more electrons / larger surface area, so stronger van der Waals forces",
+          "marks": 1
+         },
+         {
+          "text": "Branched molecules cannot pack as closely, so the forces between them are weaker",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "04.2",
+       "lead": "This question is about intermolecular forces in organic compounds."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 83,
+   "id": "S083",
+   "title": "Practice Paper 2 (Set C): part 2 of 3",
+   "intro": "Exam conditions: no notes, calculator and data sheet only. In the real paper you have 2 hours for 105 marks, a little over a minute a mark; this part is about 35 minutes. You can also print the whole paper and sit it in one go.",
+   "specCodes": [
+    "3.3.1",
+    "3.3.2",
+    "3.3.7",
+    "3.3.8",
+    "3.3.10",
+    "3.3.12",
+    "3.3.13"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "paper": {
+    "id": "P2C",
+    "code": "7405/2",
+    "title": "Practice Paper 2 (Set C)",
+    "part": 2,
+    "parts": 3
+   },
+   "blocks": [
+    {
+     "blockId": "S083-paper",
+     "kind": "paper",
+     "title": "Questions 5 to 8",
+     "minutes": 35,
+     "instructions": "Answer all questions in exam conditions: no notes, a calculator and the data sheet only. Show your working.",
+     "tasks": [
+      {
+       "taskId": "S083-Q05-1",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.2.3"
+       ],
+       "marks": 4,
+       "prompt": "Methane reacts with chlorine in UV light. Write equations for the initiation step, the two propagation steps, and one termination step.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Cl~2~ → 2Cl•",
+          "marks": 1
+         },
+         {
+          "text": "Cl• + CH~4~ → HCl + •CH~3~",
+          "marks": 1
+         },
+         {
+          "text": "•CH~3~ + Cl~2~ → CH~3~Cl + Cl•",
+          "marks": 1
+         },
+         {
+          "text": "•CH~3~ + Cl• → CH~3~Cl (or 2•CH~3~ → C~2~H~6~)",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "mechanism",
+       "paperRef": "05.1",
+       "lead": "This question is about alkanes."
+      },
+      {
+       "taskId": "S083-Q05-2",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.2.2"
+       ],
+       "marks": 2,
+       "prompt": "Give the conditions for thermal cracking and the main type of product.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "High temperature (about 1000 K) and high pressure (about 7000 kPa)",
+          "marks": 1
+         },
+         {
+          "text": "Mainly alkenes",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "05.2",
+       "lead": "This question is about alkanes."
+      },
+      {
+       "taskId": "S083-Q05-3",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.2.3"
+       ],
+       "marks": 2,
+       "prompt": "Explain how catalytic converters remove carbon monoxide and nitrogen monoxide. Give an equation.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "CO and NO react on the surface of a Pt / Rh catalyst",
+          "marks": 1
+         },
+         {
+          "text": "2CO + 2NO → 2CO~2~ + N~2~",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "05.3",
+       "lead": "This question is about alkanes."
+      },
+      {
+       "taskId": "S083-Q06-1",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.1.3"
+       ],
+       "marks": 3,
+       "prompt": "1-bromo-1-chloroprop-1-ene is CH~3~CH=CBrCl. Explain why it shows E/Z isomerism and describe the Z isomer.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "There is restricted rotation about C=C",
+          "marks": 1
+         },
+         {
+          "text": "and each carbon of the C=C has two different groups",
+          "marks": 1
+         },
+         {
+          "text": "Z: the higher priority groups (CH~3~ on one carbon, Br on the other) are on the same side",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "stretch": "structure",
+       "paperRef": "06.1",
+       "lead": "This question is about isomerism."
+      },
+      {
+       "taskId": "S083-Q06-2",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.7"
+       ],
+       "marks": 3,
+       "prompt": "Butan-2-ol has a chiral centre. Explain what is meant by this and describe how the two enantiomers could be distinguished.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "A carbon atom with four different groups attached",
+          "marks": 1
+         },
+         {
+          "text": "Enantiomers are non-superimposable mirror images",
+          "marks": 1
+         },
+         {
+          "text": "They rotate plane-polarised light by equal amounts in opposite directions",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "paperRef": "06.2",
+       "lead": "This question is about isomerism."
+      },
+      {
+       "taskId": "S083-Q06-3",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.8",
+        "3.3.7"
+       ],
+       "marks": 5,
+       "prompt": "Name and outline the mechanism for the reduction of butanone by NaBH~4~. Explain why the product is a racemic mixture.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Nucleophilic addition",
+          "marks": 1
+         },
+         {
+          "text": "Arrow from H^−^ to the δ+ carbon of C=O; C=O arrow to O",
+          "marks": 1
+         },
+         {
+          "text": "Arrow from the O^−^ lone pair to H of H~2~O (or H^+^), giving butan-2-ol",
+          "marks": 1
+         },
+         {
+          "text": "The C=O group is planar",
+          "marks": 1
+         },
+         {
+          "text": "so H^−^ attacks from either side equally, giving equal amounts of the enantiomers",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 11
+       },
+       "stretch": "mechanism",
+       "paperRef": "06.3",
+       "lead": "This question is about isomerism."
+      },
+      {
+       "taskId": "S083-Q07-1",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.12.1"
+       ],
+       "marks": 3,
+       "prompt": "Give the repeating unit of the polyamide made from hexane-1,6-diamine and hexanedioyl dichloride, and the other product.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "–NH(CH~2~)~6~NHCO(CH~2~)~4~CO–",
+          "marks": 1
+         },
+         {
+          "text": "amide link shown with open bonds at both ends",
+          "marks": 1
+         },
+         {
+          "text": "HCl",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "paperRef": "07.1",
+       "lead": "This question is about polymers and biological molecules."
+      },
+      {
+       "taskId": "S083-Q07-2",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.12.1"
+       ],
+       "marks": 2,
+       "prompt": "Explain why polyamides such as Kevlar are very strong.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Hydrogen bonds form between the chains",
+          "marks": 1
+         },
+         {
+          "text": "between the C=O and N–H groups of neighbouring chains",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "07.2",
+       "lead": "This question is about polymers and biological molecules."
+      },
+      {
+       "taskId": "S083-Q07-3",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.13.4"
+       ],
+       "marks": 3,
+       "prompt": "Explain how the two strands of DNA are held together and why the base pairing is specific.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Hydrogen bonds between bases on opposite strands",
+          "marks": 1
+         },
+         {
+          "text": "A pairs with T (two hydrogen bonds), G with C (three)",
+          "marks": 1
+         },
+         {
+          "text": "Only these pairs have the right shape and arrangement of hydrogen bonding groups to line up",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "paperRef": "07.3",
+       "lead": "This question is about polymers and biological molecules."
+      },
+      {
+       "taskId": "S083-Q07-4",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.13.3"
+       ],
+       "marks": 2,
+       "prompt": "Explain why an enzyme may act on only one enantiomer of a substrate.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "The active site is stereospecific (a 3D shape)",
+          "marks": 1
+         },
+         {
+          "text": "Only one enantiomer fits / binds in the right orientation",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "07.4",
+       "lead": "This question is about polymers and biological molecules."
+      },
+      {
+       "taskId": "S083-Q08-1",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.10.2"
+       ],
+       "marks": 1,
+       "prompt": "Write an equation for the formation of the electrophile from ethanoyl chloride and aluminium chloride.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "CH~3~COCl + AlCl~3~ → CH~3~CO^+^ + AlCl~4~^−^",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 3
+       },
+       "paperRef": "08.1",
+       "lead": "This question is about acylation of benzene."
+      },
+      {
+       "taskId": "S083-Q08-2",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.10.2"
+       ],
+       "marks": 3,
+       "prompt": "Outline the mechanism for the reaction of this electrophile with benzene.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Arrow from the delocalised ring to the C of CH~3~CO^+^",
+          "marks": 1
+         },
+         {
+          "text": "Intermediate with a horseshoe and + charge, H and COCH~3~ on the same carbon",
+          "marks": 1
+         },
+         {
+          "text": "Arrow from the C–H bond into the ring, giving phenylethanone",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "stretch": "mechanism",
+       "paperRef": "08.2",
+       "lead": "This question is about acylation of benzene."
+      },
+      {
+       "taskId": "S083-Q08-3",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.10.2"
+       ],
+       "marks": 1,
+       "prompt": "Write an equation to show that aluminium chloride is a catalyst.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "H^+^ + AlCl~4~^−^ → AlCl~3~ + HCl",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 3
+       },
+       "paperRef": "08.3",
+       "lead": "This question is about acylation of benzene."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 84,
+   "id": "S084",
+   "title": "Practice Paper 2 (Set C): part 3 of 3",
+   "intro": "Exam conditions: no notes, calculator and data sheet only. In the real paper you have 2 hours for 105 marks, a little over a minute a mark; this part is about 35 minutes. You can also print the whole paper and sit it in one go.",
+   "specCodes": [
+    "3.1.2",
+    "3.3.5",
+    "3.3.6",
+    "3.3.8",
+    "3.3.9",
+    "3.3.11",
+    "3.3.12",
+    "3.3.14",
+    "3.3.15",
+    "3.3.16"
+   ],
+   "practicalIds": [
+    6
+   ],
+   "mathsStrands": [
+    "moles"
+   ],
+   "paper": {
+    "id": "P2C",
+    "code": "7405/2",
+    "title": "Practice Paper 2 (Set C)",
+    "part": 3,
+    "parts": 3
+   },
+   "blocks": [
+    {
+     "blockId": "S084-paper",
+     "kind": "paper",
+     "title": "Questions 9 to 13",
+     "minutes": 35,
+     "instructions": "Answer all questions in exam conditions: no notes, a calculator and the data sheet only. Show your working.",
+     "tasks": [
+      {
+       "taskId": "S084-Q09-1",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.6.2"
+       ],
+       "marks": 2,
+       "prompt": "A compound has a molecular ion with precise m/z 28.0313. Identify it from CO, N~2~ and C~2~H~4~. Show your working.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "CO = 27.9949; N~2~ = 28.0062; C~2~H~4~ = 28.0312",
+          "marks": 1
+         },
+         {
+          "text": "So it is C~2~H~4~",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "stimulus": {
+        "table": {
+         "caption": "Precise relative atomic masses",
+         "columns": [
+          "Atom",
+          "Precise A~r~"
+         ],
+         "rows": [
+          [
+           "^1^H",
+           "1.0078"
+          ],
+          [
+           "^12^C",
+           "12.0000"
+          ],
+          [
+           "^14^N",
+           "14.0031"
+          ],
+          [
+           "^16^O",
+           "15.9949"
+          ]
+         ]
+        }
+       },
+       "paperRef": "09.1",
+       "lead": "This question is about analysis. Use the precise relative atomic masses in the table."
+      },
+      {
+       "taskId": "S084-Q09-2",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 3,
+       "prompt": "Give the number of peaks in the ^13^C NMR spectrum of propan-1-ol, propan-2-ol and propanone.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Propan-1-ol: 3",
+          "marks": 1
+         },
+         {
+          "text": "Propan-2-ol: 2",
+          "marks": 1
+         },
+         {
+          "text": "Propanone: 2",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "stretch": "spectra",
+       "paperRef": "09.2",
+       "lead": "This question is about analysis. Use the precise relative atomic masses in the table."
+      },
+      {
+       "taskId": "S084-Q09-3",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 1,
+       "prompt": "Explain why CDCl~3~ is used as a solvent for ^1^H NMR.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "It has no ^1^H atoms, so it gives no peak in the spectrum",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 3
+       },
+       "paperRef": "09.3",
+       "lead": "This question is about analysis. Use the precise relative atomic masses in the table."
+      },
+      {
+       "taskId": "S084-Q09-4",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.16"
+       ],
+       "marks": 3,
+       "prompt": "In gas chromatography, explain how the components of a mixture are separated and how the amount of each can be found.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Components have different retention times because they have different solubilities in the liquid stationary phase / different interactions",
+          "marks": 1
+         },
+         {
+          "text": "The gas (mobile phase) carries them through the column",
+          "marks": 1
+         },
+         {
+          "text": "The area under each peak is proportional to the amount of that component",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "paperRef": "09.4",
+       "lead": "This question is about analysis. Use the precise relative atomic masses in the table."
+      },
+      {
+       "taskId": "S084-Q10-1",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.14",
+        "3.3.11.1"
+       ],
+       "marks": 4,
+       "prompt": "Give the reagents and conditions for converting benzene into phenylamine in two steps. Name each intermediate.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Step 1: concentrated HNO~3~ and concentrated H~2~SO~4~, below 55 °C",
+          "marks": 1
+         },
+         {
+          "text": "Nitrobenzene",
+          "marks": 1
+         },
+         {
+          "text": "Step 2: Sn and concentrated HCl, reflux",
+          "marks": 1
+         },
+         {
+          "text": "then NaOH(aq) to give phenylamine",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "synthesis",
+       "paperRef": "10.1",
+       "lead": "This question is about synthesis."
+      },
+      {
+       "taskId": "S084-Q10-2",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.14",
+        "3.3.8"
+       ],
+       "marks": 3,
+       "prompt": "Give a two-step synthesis of 2-hydroxypropanoic acid from ethanal. Give reagents for each step.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Step 1: KCN then dilute acid (or HCN with KCN)",
+          "marks": 1
+         },
+         {
+          "text": "forms 2-hydroxypropanenitrile",
+          "marks": 1
+         },
+         {
+          "text": "Step 2: hydrolyse with dilute acid (reflux) to the carboxylic acid",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "stretch": "synthesis",
+       "paperRef": "10.2",
+       "lead": "This question is about synthesis."
+      },
+      {
+       "taskId": "S084-Q10-3",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.12.1"
+       ],
+       "marks": 2,
+       "prompt": "Explain why 2-hydroxypropanoic acid can form a polymer on its own, and name the type of polymer.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "It has both a COOH and an OH group in the same molecule",
+          "marks": 1
+         },
+         {
+          "text": "Polyester (poly(lactic acid)), by condensation polymerisation",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "10.3",
+       "lead": "This question is about synthesis."
+      },
+      {
+       "taskId": "S084-Q11-1",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.11.1"
+       ],
+       "marks": 2,
+       "prompt": "Ethylamine is made by heating bromoethane with excess ammonia. Explain why excess ammonia is used.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Ethylamine is a nucleophile and can react with more bromoethane",
+          "marks": 1
+         },
+         {
+          "text": "Excess ammonia makes it more likely bromoethane reacts with NH~3~, so less secondary/tertiary amine forms",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "11.1",
+       "lead": "This question is about amines."
+      },
+      {
+       "taskId": "S084-Q11-2",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.11.3"
+       ],
+       "marks": 2,
+       "prompt": "Give the structure of the quaternary ammonium salt formed from ethylamine and excess bromoethane, and one use of such salts.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "(C~2~H~5~)~4~N^+^ Br^−^",
+          "marks": 1
+         },
+         {
+          "text": "Cationic surfactants (fabric softeners, hair conditioners)",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "11.2",
+       "lead": "This question is about amines."
+      },
+      {
+       "taskId": "S084-Q12-1",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.9.1"
+       ],
+       "marks": 3,
+       "prompt": "A vegetable oil is a triester of propane-1,2,3-triol. Describe how it is converted into biodiesel and give the other product.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "React with methanol",
+          "marks": 1
+         },
+         {
+          "text": "using a KOH (or NaOH) catalyst",
+          "marks": 1
+         },
+         {
+          "text": "Glycerol (propane-1,2,3-triol) is the other product; biodiesel is a mixture of methyl esters",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "paperRef": "12.1",
+       "lead": "This question is about esters, fats and acids."
+      },
+      {
+       "taskId": "S084-Q12-2",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.9.1"
+       ],
+       "marks": 2,
+       "prompt": "Give the products when the oil is heated with sodium hydroxide solution and one use of the sodium salts formed.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Sodium salts of the fatty acids and propane-1,2,3-triol",
+          "marks": 1
+         },
+         {
+          "text": "Soap",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 5
+       },
+       "paperRef": "12.2",
+       "lead": "This question is about esters, fats and acids."
+      },
+      {
+       "taskId": "S084-Q12-3",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.2.5",
+        "3.3.9.1"
+       ],
+       "marks": 3,
+       "prompt": "0.370 g of a monoprotic carboxylic acid needs 25.00 cm^3^ of 0.200 mol dm^−3^ NaOH. Calculate the M~r~ of the acid and identify it.",
+       "answer": 74.0,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "moles NaOH = 5.00 × 10^−3^ = moles acid",
+         "marks": 1
+        },
+        {
+         "step": "M~r~ = 0.370 ÷ 5.00 × 10^−3^ = 74.0",
+         "marks": 1
+        },
+        {
+         "step": "propanoic acid, CH~3~CH~2~COOH",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "moles",
+       "paperRef": "12.3",
+       "lead": "This question is about esters, fats and acids."
+      },
+      {
+       "taskId": "S084-Q13",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.5.2",
+        "3.3.8",
+        "3.3.9.1",
+        "3.3.6.1"
+       ],
+       "marks": 6,
+       "prompt": "Four unlabelled bottles contain propan-1-ol, propanal, propanone and propanoic acid.\n\nDescribe how you would identify each compound using simple chemical tests. For each test give the reagent, the observations and which compound gives a positive result.",
+       "markScheme": {
+        "style": "levels",
+        "levels": [
+         {
+          "level": 3,
+          "minMarks": 5,
+          "maxMarks": 6,
+          "descriptor": "All stages covered and each explained in detail. The answer is coherent, uses the right technical terms and reaches a clear conclusion."
+         },
+         {
+          "level": 2,
+          "minMarks": 3,
+          "maxMarks": 4,
+          "descriptor": "All stages covered but one is not explained fully, or two stages covered in detail. Mostly coherent."
+         },
+         {
+          "level": 1,
+          "minMarks": 1,
+          "maxMarks": 2,
+          "descriptor": "Two stages covered with little detail, or one stage in detail. Some relevant chemistry, poorly linked."
+         }
+        ],
+        "indicative": [
+         "Sodium carbonate (or NaHCO~3~): only propanoic acid effervesces; gas turns limewater milky",
+         "Tollens' reagent, warm: only propanal gives a silver mirror",
+         "(or Fehling's: only propanal gives a brick-red precipitate)",
+         "Acidified potassium dichromate(VI), warm: propan-1-ol and propanal turn orange to green",
+         "Propanone gives no change with any of these tests",
+         "Logical order: carbonate first, then Tollens', then dichromate"
+        ],
+        "modelAnswer": "Indicative content: Sodium carbonate (or NaHCO~3~): only propanoic acid effervesces; gas turns limewater milky; Tollens' reagent, warm: only propanal gives a silver mirror; (or Fehling's: only propanal gives a brick-red precipitate); Acidified potassium dichromate(VI), warm: propan-1-ol and propanal turn orange to green; Propanone gives no change with any of these tests; Logical order: carbonate first, then Tollens', then dichromate."
+       },
+       "print": {
+        "answerLines": 18
+       },
+       "stretch": "extended",
+       "practicalId": 6,
+       "paperRef": "13"
       }
      ]
     }
