@@ -19,7 +19,7 @@ function taskPaper(t, num, prev) {
   let body = '';
   if (t.type === 'mcq') {
     const multi = t.answer.length > 1;
-    body = `${multi ? `<p class="help">Tick <strong>${t.answer.length}</strong> boxes.</p>` : '<p class="help">Tick <strong>one</strong> box.</p>'}<ul class="mcq">${t.options.map((o) => `<li><span class="box"></span><span class="opt-id">${o.id}</span> ${rich(o.text)}</li>`).join('')}</ul>`;
+    body = `${multi ? `<p class="help">Tick <strong>${t.answer.length}</strong> boxes.</p>` : '<p class="help">Tick <strong>one</strong> box.</p>'}<ul class="mcq">${t.options.map((o) => `<li><span class="box"></span><span class="opt-id">${o.id}</span><span>${rich(o.text)}</span></li>`).join('')}</ul>`;
   } else if (t.type === 'cloze') {
     body = `${t.wordBank ? `<p class="wordbank">${t.wordBank.map((w) => `<span>${esc(w)}</span>`).join('')}</p>` : ''}<p class="cloze">${clozeParts(t.text).map((p) => (typeof p === 'number' ? `<span class="blank">(${p})</span>` : rich(p))).join('')}</p>`;
   } else if (t.type === 'match') {
