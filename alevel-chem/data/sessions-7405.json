@@ -12897,6 +12897,4314 @@
      ]
     }
    ]
+  },
+  {
+   "n": 47,
+   "id": "S047",
+   "title": "Exam technique: command words and six-mark answers",
+   "intro": "An optional Easter session. How the examiners read your answers: command words, working, and how six-mark answers are marked.",
+   "specCodes": [
+    "3.1.1",
+    "3.1.8",
+    "3.1.6",
+    "3.1.4"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "thermo"
+   ],
+   "blocks": [
+    {
+     "blockId": "S047-main",
+     "kind": "main",
+     "title": "How marks are given",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S047-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.1.3"
+       ],
+       "marks": 1,
+       "prompt": "A question says \"State the trend in first ionisation energy down Group 2.\" What does \"State\" ask for?",
+       "options": [
+        {
+         "id": "A",
+         "text": "A short answer with no explanation needed: \"it decreases\""
+        },
+        {
+         "id": "B",
+         "text": "A full explanation with reasons",
+         "misconception": "That is \"Explain\"."
+        },
+        {
+         "id": "C",
+         "text": "A labelled diagram",
+         "misconception": "That is \"Draw\"."
+        },
+        {
+         "id": "D",
+         "text": "A calculation",
+         "misconception": "That is \"Calculate\"."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S047-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.6.1"
+       ],
+       "marks": 1,
+       "prompt": "What does the command word \"Deduce\" mean?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Recall a fact from memory",
+         "misconception": "That is \"State\" or \"Give\"."
+        },
+        {
+         "id": "B",
+         "text": "Draw a conclusion from the information given in the question"
+        },
+        {
+         "id": "C",
+         "text": "Give the advantages and disadvantages",
+         "misconception": "That is \"Evaluate\" or \"Discuss\"."
+        },
+        {
+         "id": "D",
+         "text": "Write an equation",
+         "misconception": "Not what it asks."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S047-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.4.4"
+       ],
+       "marks": 1,
+       "prompt": "How are six-mark extended answers marked?",
+       "options": [
+        {
+         "id": "A",
+         "text": "One mark for each correct sentence",
+         "misconception": "Levels are used, not a point count."
+        },
+        {
+         "id": "B",
+         "text": "Only on spelling and grammar",
+         "misconception": "Chemistry content decides the level."
+        },
+        {
+         "id": "C",
+         "text": "Full marks for any answer longer than a page",
+         "misconception": "Length does not earn marks."
+        },
+        {
+         "id": "D",
+         "text": "By levels: the examiner judges how complete, detailed and well linked the chemistry is"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S047-04",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.8.2"
+       ],
+       "marks": 2,
+       "prompt": "A reaction has ΔH = −46 kJ mol^−1^ and ΔS = −99 J K^−1^ mol^−1^. Calculate ΔG at 600 K and state whether the reaction is feasible.",
+       "answer": 13.4,
+       "unit": "kJ mol⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "ΔG = −46 − 600 × (−0.099) = +13.4 kJ mol^−1^",
+         "marks": 1
+        },
+        {
+         "step": "positive, so not feasible at 600 K",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "explanation": "Converting ΔS to kJ is the step examiners look for first.",
+       "mathsStrand": "thermo"
+      },
+      {
+       "taskId": "S047-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.4.3"
+       ],
+       "marks": 1,
+       "prompt": "You get part (a) of a calculation wrong and use your wrong answer correctly in part (b). What usually happens?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Part (b) is not marked",
+         "misconception": "It is marked."
+        },
+        {
+         "id": "B",
+         "text": "You can still get the marks for part (b): error carried forward"
+        },
+        {
+         "id": "C",
+         "text": "You lose all the marks for part (b)",
+         "misconception": "Examiners usually allow error carried forward."
+        },
+        {
+         "id": "D",
+         "text": "You lose marks for both parts twice",
+         "misconception": "You are only penalised once."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "explanation": "This is why you should always show your working."
+      },
+      {
+       "taskId": "S047-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.6.1"
+       ],
+       "marks": 1,
+       "prompt": "Which sentence would score the mark for explaining the effect of raising pressure on 2SO~2~ + O~2~ ⇌ 2SO~3~?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The equilibrium shifts to the right to increase the pressure",
+         "misconception": "It shifts to oppose the change, reducing the pressure."
+        },
+        {
+         "id": "B",
+         "text": "More SO~3~ forms because the reaction goes faster",
+         "misconception": "Rate does not explain the position."
+        },
+        {
+         "id": "C",
+         "text": "The equilibrium shifts to the right because there are fewer moles of gas on the right"
+        },
+        {
+         "id": "D",
+         "text": "The equilibrium shifts because K~c~ increases",
+         "misconception": "K~c~ does not change with pressure."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S047-exam",
+     "kind": "exam",
+     "title": "Six-mark answer",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S047-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.1.3"
+       ],
+       "marks": 6,
+       "prompt": "Describe and explain how ionisation energies give evidence for the arrangement of electrons in shells and sub-shells. Use examples from Period 3 and Group 2.",
+       "markScheme": {
+        "style": "levels",
+        "levels": [
+         {
+          "level": 3,
+          "minMarks": 5,
+          "maxMarks": 6,
+          "descriptor": "All stages covered and each explained in detail. The answer is coherent, uses the right technical terms and reaches a clear conclusion."
+         },
+         {
+          "level": 2,
+          "minMarks": 3,
+          "maxMarks": 4,
+          "descriptor": "All stages covered but one is not explained fully, or two stages covered in detail. Mostly coherent."
+         },
+         {
+          "level": 1,
+          "minMarks": 1,
+          "maxMarks": 2,
+          "descriptor": "Two stages covered with little detail, or one stage in detail. Some relevant chemistry, poorly linked."
+         }
+        ],
+        "indicative": [
+         "Successive ionisation energies of one element increase; big jumps show a new shell closer to the nucleus",
+         "e.g. Mg: big jump between the 2nd and 3rd ionisation energies, so two outer electrons",
+         "First ionisation energy generally increases across Period 3: more protons, similar shielding",
+         "Drop from Mg to Al: the electron is removed from 3p, which is higher in energy than 3s",
+         "Drop from P to S: the electron is removed from a 3p orbital holding a pair, which repel",
+         "First ionisation energy decreases down Group 2: outer electron further away and more shielded"
+        ],
+        "modelAnswer": "Indicative content: Successive ionisation energies of one element increase; big jumps show a new shell closer to the nucleus; e.g. Mg: big jump between the 2nd and 3rd ionisation energies, so two outer electrons; First ionisation energy generally increases across Period 3: more protons, similar shielding; Drop from Mg to Al: the electron is removed from 3p, which is higher in energy than 3s; Drop from P to S: the electron is removed from a 3p orbital holding a pair, which repel; First ionisation energy decreases down Group 2: outer electron further away and more shielded."
+       },
+       "print": {
+        "answerLines": 18
+       },
+       "stretch": "extended"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "id": "S048",
+   "title": "Acids and bases I: pH of strong acids and bases",
+   "intro": "Acids and bases joins revision today. Learn the definitions, then practise pH calculations until they are automatic.",
+   "specCodes": [
+    "3.1.12"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "ph-buffers"
+   ],
+   "blocks": [
+    {
+     "blockId": "S048-main",
+     "kind": "main",
+     "title": "pH and K~w~",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S048-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.1"
+       ],
+       "marks": 1,
+       "prompt": "What is the conjugate base of water?",
+       "options": [
+        {
+         "id": "A",
+         "text": "H~3~O^+^",
+         "misconception": "That is the conjugate acid of water."
+        },
+        {
+         "id": "B",
+         "text": "O^2−^",
+         "misconception": "That is the conjugate base of OH^−^."
+        },
+        {
+         "id": "C",
+         "text": "OH^−^"
+        },
+        {
+         "id": "D",
+         "text": "H^+^",
+         "misconception": "Not a conjugate base."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S048-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.1"
+       ],
+       "marks": 1,
+       "prompt": "NH~3~ + H~2~O ⇌ NH~4~^+^ + OH^−^\n\nWhat is the role of water in this reaction?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Neither",
+         "misconception": "It donates a proton."
+        },
+        {
+         "id": "B",
+         "text": "Catalyst",
+         "misconception": "It is used up."
+        },
+        {
+         "id": "C",
+         "text": "Base, because it accepts a proton",
+         "misconception": "Ammonia accepts the proton."
+        },
+        {
+         "id": "D",
+         "text": "Acid, because it donates a proton to ammonia"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S048-03",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.2"
+       ],
+       "marks": 1,
+       "prompt": "Calculate the pH of 0.150 mol dm^−3^ nitric acid.",
+       "answer": 0.82,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1.5
+       },
+       "method": [
+        {
+         "step": "pH = −log 0.150 = 0.82",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S048-04",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.2"
+       ],
+       "marks": 2,
+       "prompt": "10.0 cm^3^ of 0.100 mol dm^−3^ HCl is diluted to 250 cm^3^ with water. Calculate the pH of the diluted solution.",
+       "answer": 2.4,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.5
+       },
+       "method": [
+        {
+         "step": "new [H^+^] = 0.100 × 10.0/250 = 4.00 × 10^−3^ mol dm^−3^",
+         "marks": 1
+        },
+        {
+         "step": "pH = 2.40",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S048-05",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.3"
+       ],
+       "marks": 2,
+       "prompt": "Calculate the pH of 0.200 mol dm^−3^ potassium hydroxide at 298 K. K~w~ = 1.00 × 10^−14^ mol^2^ dm^−6^",
+       "answer": 13.3,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.3
+       },
+       "method": [
+        {
+         "step": "[H^+^] = 1.00 × 10^−14^ ÷ 0.200 = 5.00 × 10^−14^",
+         "marks": 1
+        },
+        {
+         "step": "pH = 13.30",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S048-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.3"
+       ],
+       "marks": 1,
+       "prompt": "Which is the expression for the ionic product of water, K~w~?",
+       "options": [
+        {
+         "id": "A",
+         "text": "[H^+^][OH^−^]"
+        },
+        {
+         "id": "B",
+         "text": "[H^+^][OH^−^] ÷ [H~2~O]",
+         "misconception": "That is K~c~; K~w~ includes the constant [H~2~O]."
+        },
+        {
+         "id": "C",
+         "text": "[H^+^]^2^",
+         "misconception": "Only true for pure water."
+        },
+        {
+         "id": "D",
+         "text": "[H~2~O] ÷ ([H^+^][OH^−^])",
+         "misconception": "Inverted."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S048-07",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.3"
+       ],
+       "marks": 2,
+       "prompt": "At 40 °C, K~w~ = 2.92 × 10^−14^ mol^2^ dm^−6^. Calculate the pH of pure water at 40 °C.",
+       "answer": 6.77,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.5
+       },
+       "method": [
+        {
+         "step": "[H^+^] = √(2.92 × 10^−14^) = 1.71 × 10^−7^",
+         "marks": 1
+        },
+        {
+         "step": "pH = 6.77",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      }
+     ]
+    },
+    {
+     "blockId": "S048-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S048-08",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.12.3"
+       ],
+       "marks": 3,
+       "prompt": "Explain why the pH of pure water falls as the temperature rises, even though the water stays neutral.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "The ionisation of water is endothermic",
+          "marks": 1
+         },
+         {
+          "text": "So K~w~ increases with temperature, [H^+^] increases and the pH falls",
+          "marks": 1
+         },
+         {
+          "text": "But [H^+^] = [OH^−^] at every temperature, so the water is still neutral",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "id": "S049",
+   "title": "Period 3 elements and their oxides",
+   "intro": "Reactions with oxygen and water, and why the oxides change from basic to acidic across the period.",
+   "specCodes": [
+    "3.2.4"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S049-main",
+     "kind": "main",
+     "title": "Period 3",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S049-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.4"
+       ],
+       "marks": 1,
+       "prompt": "Sodium burns in oxygen. What is seen and what forms?",
+       "options": [
+        {
+         "id": "A",
+         "text": "A bright white flame and MgO",
+         "misconception": "That is magnesium."
+        },
+        {
+         "id": "B",
+         "text": "A blue flame and a colourless gas",
+         "misconception": "That is sulfur."
+        },
+        {
+         "id": "C",
+         "text": "No reaction without heat",
+         "misconception": "Sodium burns readily once lit."
+        },
+        {
+         "id": "D",
+         "text": "A yellow-orange flame and a white solid, Na~2~O"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S049-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.4"
+       ],
+       "marks": 1,
+       "prompt": "Which equation shows sulfur trioxide reacting with water?",
+       "options": [
+        {
+         "id": "A",
+         "text": "SO~3~ + H~2~O → no reaction",
+         "misconception": "It reacts vigorously."
+        },
+        {
+         "id": "B",
+         "text": "SO~3~ + 2H~2~O → H~2~S + 2O~2~",
+         "misconception": "Not the reaction."
+        },
+        {
+         "id": "C",
+         "text": "SO~3~ + H~2~O → H~2~SO~4~"
+        },
+        {
+         "id": "D",
+         "text": "SO~3~ + H~2~O → H~2~SO~3~ + ½O~2~",
+         "misconception": "Not the reaction."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S049-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.4"
+       ],
+       "marks": 1,
+       "prompt": "Silicon dioxide is insoluble in water but reacts with hot concentrated sodium hydroxide. Which equation is correct?",
+       "options": [
+        {
+         "id": "A",
+         "text": "SiO~2~ + 2NaOH → Na~2~SiO~3~ + H~2~O"
+        },
+        {
+         "id": "B",
+         "text": "SiO~2~ + NaOH → NaSiO~2~ + OH^−^",
+         "misconception": "Not balanced or correct."
+        },
+        {
+         "id": "C",
+         "text": "SiO~2~ + 2HCl → SiCl~2~ + H~2~O",
+         "misconception": "SiO~2~ is acidic, so it does not react with HCl."
+        },
+        {
+         "id": "D",
+         "text": "SiO~2~ + H~2~O → H~2~SiO~3~",
+         "misconception": "It does not react with water."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S049-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.4"
+       ],
+       "marks": 1,
+       "prompt": "Which equation shows aluminium oxide acting as an acid?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Al~2~O~3~ + 2NaOH + 3H~2~O → 2NaAl(OH)~4~"
+        },
+        {
+         "id": "B",
+         "text": "Al~2~O~3~ → 2Al + 1½O~2~",
+         "misconception": "That is electrolysis."
+        },
+        {
+         "id": "C",
+         "text": "Al~2~O~3~ + 3H~2~O → 2Al(OH)~3~",
+         "misconception": "It does not dissolve in water."
+        },
+        {
+         "id": "D",
+         "text": "Al~2~O~3~ + 6HCl → 2AlCl~3~ + 3H~2~O",
+         "misconception": "There it acts as a base."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S049-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.4"
+       ],
+       "marks": 1,
+       "prompt": "How does the bonding in the Period 3 oxides link to their acid–base character?",
+       "options": [
+        {
+         "id": "A",
+         "text": "All oxides are basic",
+         "misconception": "Non-metal oxides are acidic."
+        },
+        {
+         "id": "B",
+         "text": "Bonding has no link to acid–base character",
+         "misconception": "It does."
+        },
+        {
+         "id": "C",
+         "text": "Ionic oxides are acidic",
+         "misconception": "Ionic oxides contain O^2−^, which is a base."
+        },
+        {
+         "id": "D",
+         "text": "Ionic oxides (Na, Mg) are basic; covalent oxides (Si, P, S) are acidic"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S049-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.4"
+       ],
+       "marks": 1,
+       "prompt": "Magnesium reacts with steam. Which equation is correct?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Mg + H~2~O → MgH~2~ + ½O~2~",
+         "misconception": "Not correct."
+        },
+        {
+         "id": "B",
+         "text": "No reaction",
+         "misconception": "It reacts when heated in steam."
+        },
+        {
+         "id": "C",
+         "text": "Mg + 2H~2~O → Mg(OH)~2~ + H~2~",
+         "misconception": "That is the slow reaction with cold water."
+        },
+        {
+         "id": "D",
+         "text": "Mg + H~2~O → MgO + H~2~"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S049-07",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.4"
+       ],
+       "marks": 1,
+       "prompt": "Sulfur dioxide dissolves in water. What is the approximate pH of the solution?",
+       "options": [
+        {
+         "id": "A",
+         "text": "7",
+         "misconception": "SO~2~ is an acidic oxide."
+        },
+        {
+         "id": "B",
+         "text": "About 2–3 (H~2~SO~3~ is a weak acid)"
+        },
+        {
+         "id": "C",
+         "text": "About 0",
+         "misconception": "H~2~SO~3~ is weaker than H~2~SO~4~."
+        },
+        {
+         "id": "D",
+         "text": "About 12",
+         "misconception": "It is acidic."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S049-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S049-08",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.2.4",
+        "3.1.3.4"
+       ],
+       "marks": 5,
+       "prompt": "The melting points of some Period 3 oxides are: MgO 2852 °C, SiO~2~ 1710 °C, Na~2~O 1132 °C, P~4~O~10~ 340 °C, SO~2~ −72 °C.\n\nExplain these values in terms of structure and bonding.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "MgO and Na~2~O are giant ionic lattices with strong electrostatic attractions",
+          "marks": 1
+         },
+         {
+          "text": "MgO is higher than Na~2~O because Mg^2+^ has a higher charge (and is smaller) than Na^+^",
+          "marks": 1
+         },
+         {
+          "text": "SiO~2~ is macromolecular: many strong covalent bonds must be broken",
+          "marks": 1
+         },
+         {
+          "text": "P~4~O~10~ and SO~2~ are simple molecular: only weak forces between molecules are overcome",
+          "marks": 1
+         },
+         {
+          "text": "P~4~O~10~ has larger molecules with more electrons, so stronger van der Waals forces than SO~2~",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 11
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "id": "S050",
+   "title": "Acids and bases II: weak acids, K~a~ and pK~a~",
+   "intro": "Weak acid calculations use two assumptions. Know what they are and when they fail.",
+   "specCodes": [
+    "3.1.12"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "ph-buffers"
+   ],
+   "blocks": [
+    {
+     "blockId": "S050-main",
+     "kind": "main",
+     "title": "K~a~ calculations",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S050-01",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.4"
+       ],
+       "marks": 2,
+       "prompt": "Calculate the pH of 0.0200 mol dm^−3^ methanoic acid. K~a~ = 1.78 × 10^−4^ mol dm^−3^",
+       "answer": 2.72,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.5
+       },
+       "method": [
+        {
+         "step": "[H^+^] = √(1.78 × 10^−4^ × 0.0200) = 1.89 × 10^−3^",
+         "marks": 1
+        },
+        {
+         "step": "pH = 2.72",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S050-02",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.4"
+       ],
+       "marks": 1,
+       "prompt": "Calculate pK~a~ for an acid with K~a~ = 6.3 × 10^−5^ mol dm^−3^.",
+       "answer": 4.2,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.5
+       },
+       "method": [
+        {
+         "step": "pK~a~ = −log 6.3 × 10^−5^ = 4.20",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S050-03",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.4"
+       ],
+       "marks": 2,
+       "prompt": "A solution of propanoic acid has pH 3.50. K~a~ = 1.35 × 10^−5^ mol dm^−3^. Calculate the concentration of the acid.",
+       "answer": 0.00741,
+       "unit": "mol dm⁻³",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "[H^+^] = 10^−3.50^ = 3.16 × 10^−4^",
+         "marks": 1
+        },
+        {
+         "step": "[HA] = [H^+^]^2^ ÷ K~a~ = 1.00 × 10^−7^ ÷ 1.35 × 10^−5^ = 7.41 × 10^−3^ mol dm^−3^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S050-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.4"
+       ],
+       "marks": 1,
+       "prompt": "Which two assumptions are made when calculating the pH of a weak acid from K~a~?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The acid is fully dissociated",
+         "misconception": "A weak acid is only slightly dissociated."
+        },
+        {
+         "id": "B",
+         "text": "[H^+^] = [A^−^] (H^+^ from water is ignored), and [HA] at equilibrium equals the starting concentration"
+        },
+        {
+         "id": "C",
+         "text": "[H^+^] = [OH^−^]",
+         "misconception": "Only in neutral solutions."
+        },
+        {
+         "id": "D",
+         "text": "K~a~ is the same at every temperature",
+         "misconception": "Not one of the assumptions."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S050-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.4"
+       ],
+       "marks": 1,
+       "prompt": "Which acid is the strongest?",
+       "options": [
+        {
+         "id": "A",
+         "text": "pK~a~ = 4.8",
+         "misconception": "A larger pK~a~ means a weaker acid."
+        },
+        {
+         "id": "B",
+         "text": "pK~a~ = 6.4",
+         "misconception": "Weaker than pK~a~ 3.2."
+        },
+        {
+         "id": "C",
+         "text": "pK~a~ = 3.2"
+        },
+        {
+         "id": "D",
+         "text": "pK~a~ = 9.2",
+         "misconception": "Very weak."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S050-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.4"
+       ],
+       "marks": 1,
+       "prompt": "What is the expression for K~a~ for the weak acid HA?",
+       "options": [
+        {
+         "id": "A",
+         "text": "[H^+^]^2^",
+         "misconception": "That is only the top line after the assumption."
+        },
+        {
+         "id": "B",
+         "text": "[HA] ÷ ([H^+^][A^−^])",
+         "misconception": "Inverted."
+        },
+        {
+         "id": "C",
+         "text": "[H^+^][A^−^] ÷ [HA]"
+        },
+        {
+         "id": "D",
+         "text": "[H^+^][OH^−^]",
+         "misconception": "That is K~w~."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S050-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S050-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.12.4",
+        "3.1.12.5"
+       ],
+       "marks": 4,
+       "prompt": "0.10 mol dm^−3^ ethanoic acid has a higher pH than 0.10 mol dm^−3^ hydrochloric acid, but 25 cm^3^ of each needs the same volume of 0.10 mol dm^−3^ NaOH to neutralise it.\n\nExplain both observations.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "HCl is a strong acid and dissociates completely; ethanoic acid is weak and dissociates only slightly",
+          "marks": 1
+         },
+         {
+          "text": "So [H^+^] is lower in ethanoic acid and its pH is higher",
+          "marks": 1
+         },
+         {
+          "text": "Both are monoprotic and contain the same number of moles of acid",
+          "marks": 1
+         },
+         {
+          "text": "As OH^−^ removes H^+^, the ethanoic acid equilibrium shifts right until all of it has reacted",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "id": "S051",
+   "title": "Transition metals I: complexes, ligands and shapes",
+   "intro": "Co-ordinate bonds, ligands and the shapes of complex ions. Learn the colours with the formulae.",
+   "specCodes": [
+    "3.2.5"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S051-main",
+     "kind": "main",
+     "title": "Complexes",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S051-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.1"
+       ],
+       "marks": 1,
+       "prompt": "Which is not a characteristic property of transition metals?",
+       "options": [
+        {
+         "id": "A",
+         "text": "They form only colourless compounds"
+        },
+        {
+         "id": "B",
+         "text": "They act as catalysts",
+         "misconception": "This is characteristic."
+        },
+        {
+         "id": "C",
+         "text": "They form complexes",
+         "misconception": "This is characteristic."
+        },
+        {
+         "id": "D",
+         "text": "They have variable oxidation states",
+         "misconception": "This is characteristic."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S051-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.2"
+       ],
+       "marks": 1,
+       "prompt": "What is a ligand?",
+       "options": [
+        {
+         "id": "A",
+         "text": "A molecule or ion that donates a lone pair to a metal ion to form a co-ordinate bond"
+        },
+        {
+         "id": "B",
+         "text": "A positive ion",
+         "misconception": "Ligands donate electron pairs, so they have lone pairs."
+        },
+        {
+         "id": "C",
+         "text": "A metal ion at the centre of a complex",
+         "misconception": "That is the central ion."
+        },
+        {
+         "id": "D",
+         "text": "An electron pair acceptor",
+         "misconception": "The metal ion accepts."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S051-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.2"
+       ],
+       "marks": 1,
+       "prompt": "What is the co-ordination number of cobalt in [Co(H~2~O)~6~]^2+^?",
+       "options": [
+        {
+         "id": "A",
+         "text": "8",
+         "misconception": "Too many."
+        },
+        {
+         "id": "B",
+         "text": "6"
+        },
+        {
+         "id": "C",
+         "text": "2",
+         "misconception": "That is the charge."
+        },
+        {
+         "id": "D",
+         "text": "4",
+         "misconception": "Count the ligands."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S051-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.2"
+       ],
+       "marks": 1,
+       "prompt": "Concentrated HCl is added to [Co(H~2~O)~6~]^2+^. Which describes the change?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Blue solution turns pink",
+         "misconception": "The other way round."
+        },
+        {
+         "id": "B",
+         "text": "A precipitate forms",
+         "misconception": "No precipitate."
+        },
+        {
+         "id": "C",
+         "text": "Pink solution turns blue as tetrahedral [CoCl~4~]^2−^ forms"
+        },
+        {
+         "id": "D",
+         "text": "The co-ordination number stays 6",
+         "misconception": "Chloride is larger, so only four fit."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S051-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.2"
+       ],
+       "marks": 1,
+       "prompt": "Which is a bidentate ligand?",
+       "options": [
+        {
+         "id": "A",
+         "text": "EDTA^4−^",
+         "misconception": "Hexadentate."
+        },
+        {
+         "id": "B",
+         "text": "Chloride",
+         "misconception": "Monodentate."
+        },
+        {
+         "id": "C",
+         "text": "Ammonia",
+         "misconception": "Monodentate."
+        },
+        {
+         "id": "D",
+         "text": "Ethane-1,2-diamine, H~2~NCH~2~CH~2~NH~2~"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S051-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.3"
+       ],
+       "marks": 1,
+       "prompt": "Which complex shows optical isomerism?",
+       "options": [
+        {
+         "id": "A",
+         "text": "[Ag(NH~3~)~2~]^+^",
+         "misconception": "Linear."
+        },
+        {
+         "id": "B",
+         "text": "[Ni(NH~3~)~6~]^2+^",
+         "misconception": "Six identical monodentate ligands."
+        },
+        {
+         "id": "C",
+         "text": "[CuCl~4~]^2−^",
+         "misconception": "Tetrahedral with identical ligands."
+        },
+        {
+         "id": "D",
+         "text": "[Ni(H~2~NCH~2~CH~2~NH~2~)~3~]^2+^"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S051-07",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.2"
+       ],
+       "marks": 1,
+       "prompt": "Why is carbon monoxide toxic?",
+       "options": [
+        {
+         "id": "A",
+         "text": "CO replaces O~2~ as a ligand on Fe^2+^ in haemoglobin and binds more strongly"
+        },
+        {
+         "id": "B",
+         "text": "CO oxidises Fe^2+^ to Fe^3+^",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "C",
+         "text": "CO destroys red blood cells",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "D",
+         "text": "CO is a bidentate ligand",
+         "misconception": "It is monodentate."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S051-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S051-08",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.2.5.2"
+       ],
+       "marks": 4,
+       "prompt": "[Cu(H~2~O)~6~]^2+^ + 3H~2~NCH~2~CH~2~NH~2~ → [Cu(H~2~NCH~2~CH~2~NH~2~)~3~]^2+^ + 6H~2~O\n\nExplain why this reaction is favourable.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "This is the chelate effect",
+          "marks": 1
+         },
+         {
+          "text": "The number of particles increases from 4 to 7",
+          "marks": 1
+         },
+         {
+          "text": "So the entropy increases (ΔS positive)",
+          "marks": 1
+         },
+         {
+          "text": "ΔH is close to zero because similar Cu–O and Cu–N bonds are broken and made, so ΔG is negative",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "ΔH is very negative"
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "id": "S052",
+   "title": "pH curves and indicators",
+   "intro": "The four titration curves and choosing an indicator. Then required practical 9.",
+   "specCodes": [
+    "3.1.12"
+   ],
+   "practicalIds": [
+    9
+   ],
+   "mathsStrands": [
+    "ph-buffers"
+   ],
+   "blocks": [
+    {
+     "blockId": "S052-main",
+     "kind": "main",
+     "title": "Titration curves",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S052-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.5"
+       ],
+       "marks": 1,
+       "prompt": "What is the pH at the equivalence point when ethanoic acid is titrated with sodium hydroxide?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Equal to pK~a~",
+         "misconception": "That is at half-neutralisation."
+        },
+        {
+         "id": "B",
+         "text": "Above 7"
+        },
+        {
+         "id": "C",
+         "text": "Exactly 7",
+         "misconception": "That is for strong acid with strong base."
+        },
+        {
+         "id": "D",
+         "text": "Below 7",
+         "misconception": "That is for strong acid with weak base."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "practicalId": 9
+      },
+      {
+       "taskId": "S052-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.5"
+       ],
+       "marks": 1,
+       "prompt": "Which indicator should be used to titrate ammonia solution with hydrochloric acid?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Phenolphthalein (range 8.2–10)",
+         "misconception": "The vertical section is below pH 7."
+        },
+        {
+         "id": "B",
+         "text": "Methyl orange (range 3.1–4.4)"
+        },
+        {
+         "id": "C",
+         "text": "Neither",
+         "misconception": "Methyl orange works."
+        },
+        {
+         "id": "D",
+         "text": "Either",
+         "misconception": "Only methyl orange changes on the vertical section."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "practicalId": 9
+      },
+      {
+       "taskId": "S052-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.5"
+       ],
+       "marks": 1,
+       "prompt": "Why is no indicator suitable for titrating a weak acid with a weak base?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Indicators are weak acids",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "B",
+         "text": "The equivalence pH is exactly 7",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "C",
+         "text": "Weak acids do not react with weak bases",
+         "misconception": "They react."
+        },
+        {
+         "id": "D",
+         "text": "The curve has no vertical section, so the colour change is gradual"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S052-04",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.5"
+       ],
+       "marks": 2,
+       "prompt": "25.0 cm^3^ of a weak acid needs 20.0 cm^3^ of NaOH to reach the equivalence point. The pH after adding 10.0 cm^3^ of NaOH is 4.76.\n\nCalculate K~a~.",
+       "answer": 1.74e-05,
+       "unit": "mol dm⁻³",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "at half-neutralisation [HA] = [A^−^], so pH = pK~a~ = 4.76",
+         "marks": 1
+        },
+        {
+         "step": "K~a~ = 10^−4.76^ = 1.74 × 10^−5^ mol dm^−3^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "practicalId": 9,
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S052-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.5"
+       ],
+       "marks": 1,
+       "prompt": "On the same axes, how does the start of the curve for 0.1 mol dm^−3^ ethanoic acid compare with 0.1 mol dm^−3^ HCl?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It starts at a lower pH",
+         "misconception": "Ethanoic acid has lower [H^+^]."
+        },
+        {
+         "id": "B",
+         "text": "Both start at pH 7",
+         "misconception": "Acids start below 7."
+        },
+        {
+         "id": "C",
+         "text": "Both start at pH 1",
+         "misconception": "The weak acid is only partly dissociated."
+        },
+        {
+         "id": "D",
+         "text": "It starts at a higher pH (about 3 rather than 1)"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S052-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.5"
+       ],
+       "marks": 1,
+       "prompt": "Why is a pH meter calibrated before use?",
+       "options": [
+        {
+         "id": "A",
+         "text": "To clean the electrode",
+         "misconception": "Rinsing does that."
+        },
+        {
+         "id": "B",
+         "text": "Readings drift, so it is checked against buffer solutions of known pH"
+        },
+        {
+         "id": "C",
+         "text": "To make the readings more precise",
+         "misconception": "Calibration improves accuracy."
+        },
+        {
+         "id": "D",
+         "text": "To set the temperature",
+         "misconception": "Not the purpose."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "practicalId": 9
+      }
+     ]
+    },
+    {
+     "blockId": "S052-exam",
+     "kind": "exam",
+     "title": "Required practical 9",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S052-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.12.5"
+       ],
+       "marks": 5,
+       "prompt": "Describe how a student should obtain the data for a pH curve when sodium hydroxide is added to 25.0 cm^3^ of ethanoic acid.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Calibrate the pH meter with buffers of known pH",
+          "marks": 1
+         },
+         {
+          "text": "Pipette 25.0 cm^3^ of the acid into a beaker or conical flask",
+          "marks": 1
+         },
+         {
+          "text": "Add NaOH from a burette a little at a time (e.g. 1 cm^3^), in smaller portions near the end point",
+          "marks": 1
+         },
+         {
+          "text": "Stir (or swirl) and record the pH after each addition",
+          "marks": 1
+         },
+         {
+          "text": "Continue past the end point and plot pH against volume of NaOH",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 11
+       },
+       "practicalId": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "id": "S053",
+   "title": "Metal aqua ions: acidity and precipitates",
+   "intro": "Reactions with NaOH, ammonia and carbonate ions. Learn the colours as a table, then the equations.",
+   "specCodes": [
+    "3.2.6"
+   ],
+   "practicalIds": [
+    11
+   ],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S053-main",
+     "kind": "main",
+     "title": "Aqua ions",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S053-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.6"
+       ],
+       "marks": 1,
+       "prompt": "Which equation shows why solutions of Fe^3+^ salts are acidic?",
+       "options": [
+        {
+         "id": "A",
+         "text": "[Fe(H~2~O)~6~]^3+^ → Fe^3+^ + 6H~2~O",
+         "misconception": "Not a reaction that releases H^+^."
+        },
+        {
+         "id": "B",
+         "text": "[Fe(H~2~O)~6~]^3+^ + e^−^ → [Fe(H~2~O)~6~]^2+^",
+         "misconception": "That is reduction."
+        },
+        {
+         "id": "C",
+         "text": "[Fe(H~2~O)~6~]^3+^ + H~2~O ⇌ [Fe(H~2~O)~5~(OH)]^2+^ + H~3~O^+^"
+        },
+        {
+         "id": "D",
+         "text": "Fe^3+^ + 3OH^−^ → Fe(OH)~3~",
+         "misconception": "This needs added alkali."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S053-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.6"
+       ],
+       "marks": 1,
+       "prompt": "Sodium hydroxide is added to [Cu(H~2~O)~6~]^2+^. What forms?",
+       "options": [
+        {
+         "id": "A",
+         "text": "A deep blue solution",
+         "misconception": "That forms with excess ammonia."
+        },
+        {
+         "id": "B",
+         "text": "A blue precipitate of [Cu(H~2~O)~4~(OH)~2~]"
+        },
+        {
+         "id": "C",
+         "text": "A green precipitate",
+         "misconception": "That is Fe^2+^."
+        },
+        {
+         "id": "D",
+         "text": "No change",
+         "misconception": "A precipitate forms."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "practicalId": 11
+      },
+      {
+       "taskId": "S053-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.6"
+       ],
+       "marks": 1,
+       "prompt": "Excess ammonia solution is added to a solution of Fe^3+^ ions. What is seen?",
+       "options": [
+        {
+         "id": "A",
+         "text": "A colourless solution",
+         "misconception": "A precipitate forms."
+        },
+        {
+         "id": "B",
+         "text": "A green precipitate",
+         "misconception": "That is Fe^2+^."
+        },
+        {
+         "id": "C",
+         "text": "A brown precipitate that dissolves to a deep blue solution",
+         "misconception": "That would be copper."
+        },
+        {
+         "id": "D",
+         "text": "A brown precipitate that does not dissolve in excess"
+        }
+       ],
+       "answer": [
+        "D"
+       ],
+       "practicalId": 11
+      },
+      {
+       "taskId": "S053-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.6"
+       ],
+       "marks": 1,
+       "prompt": "What forms when excess NaOH is added to aluminium hydroxide?",
+       "options": [
+        {
+         "id": "A",
+         "text": "[Al(OH)~4~]^−^, a colourless solution"
+        },
+        {
+         "id": "B",
+         "text": "A white precipitate that stays",
+         "misconception": "Al(OH)~3~ is amphoteric and dissolves."
+        },
+        {
+         "id": "C",
+         "text": "[Al(H~2~O)~6~]^3+^",
+         "misconception": "That forms with acid."
+        },
+        {
+         "id": "D",
+         "text": "Al~2~O~3~",
+         "misconception": "Not formed."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "practicalId": 11
+      },
+      {
+       "taskId": "S053-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.6"
+       ],
+       "marks": 1,
+       "prompt": "Sodium carbonate solution is added to [Cu(H~2~O)~6~]^2+^. What forms?",
+       "options": [
+        {
+         "id": "A",
+         "text": "A green-blue precipitate of CuCO~3~"
+        },
+        {
+         "id": "B",
+         "text": "A deep blue solution",
+         "misconception": "That forms with excess ammonia."
+        },
+        {
+         "id": "C",
+         "text": "Bubbles of CO~2~ and a blue precipitate of Cu(OH)~2~",
+         "misconception": "That happens with 3+ ions."
+        },
+        {
+         "id": "D",
+         "text": "No change",
+         "misconception": "A precipitate forms."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "practicalId": 11
+      },
+      {
+       "taskId": "S053-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.6"
+       ],
+       "marks": 1,
+       "prompt": "Why do M^3+^ aqua ions give hydroxides and CO~2~ with carbonate, but M^2+^ ions give carbonates?",
+       "options": [
+        {
+         "id": "A",
+         "text": "M^3+^ carbonates are coloured",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "B",
+         "text": "M^2+^ ions are more acidic",
+         "misconception": "M^3+^ ions are more acidic."
+        },
+        {
+         "id": "C",
+         "text": "M^2+^ ions do not react with carbonate",
+         "misconception": "They form carbonate precipitates."
+        },
+        {
+         "id": "D",
+         "text": "M^3+^ solutions are acidic enough to react with carbonate ions, releasing CO~2~"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S053-exam",
+     "kind": "exam",
+     "title": "Six-mark answer",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S053-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.2.6"
+       ],
+       "marks": 6,
+       "prompt": "Four solutions contain Fe^2+^, Fe^3+^, Cu^2+^ and Al^3+^ ions.\n\nDescribe how you would use sodium hydroxide solution and ammonia solution to identify each ion. Give the observations, with excess reagent where it matters, and the formula of each precipitate.",
+       "markScheme": {
+        "style": "levels",
+        "levels": [
+         {
+          "level": 3,
+          "minMarks": 5,
+          "maxMarks": 6,
+          "descriptor": "All stages covered and each explained in detail. The answer is coherent, uses the right technical terms and reaches a clear conclusion."
+         },
+         {
+          "level": 2,
+          "minMarks": 3,
+          "maxMarks": 4,
+          "descriptor": "All stages covered but one is not explained fully, or two stages covered in detail. Mostly coherent."
+         },
+         {
+          "level": 1,
+          "minMarks": 1,
+          "maxMarks": 2,
+          "descriptor": "Two stages covered with little detail, or one stage in detail. Some relevant chemistry, poorly linked."
+         }
+        ],
+        "indicative": [
+         "Fe^2+^: green precipitate, [Fe(H~2~O)~4~(OH)~2~], with both reagents; no change in excess; turns brown in air",
+         "Fe^3+^: brown precipitate, [Fe(H~2~O)~3~(OH)~3~], with both; no change in excess",
+         "Cu^2+^: blue precipitate, [Cu(H~2~O)~4~(OH)~2~], with both",
+         "Cu^2+^: dissolves in excess ammonia to a deep blue solution, [Cu(NH~3~)~4~(H~2~O)~2~]^2+^",
+         "Al^3+^: white precipitate, [Al(H~2~O)~3~(OH)~3~], with both",
+         "Al^3+^: dissolves in excess NaOH to a colourless solution, [Al(OH)~4~]^−^"
+        ],
+        "modelAnswer": "Indicative content: Fe^2+^: green precipitate, [Fe(H~2~O)~4~(OH)~2~], with both reagents; no change in excess; turns brown in air; Fe^3+^: brown precipitate, [Fe(H~2~O)~3~(OH)~3~], with both; no change in excess; Cu^2+^: blue precipitate, [Cu(H~2~O)~4~(OH)~2~], with both; Cu^2+^: dissolves in excess ammonia to a deep blue solution, [Cu(NH~3~)~4~(H~2~O)~2~]^2+^; Al^3+^: white precipitate, [Al(H~2~O)~3~(OH)~3~], with both; Al^3+^: dissolves in excess NaOH to a colourless solution, [Al(OH)~4~]^−^."
+       },
+       "print": {
+        "answerLines": 18
+       },
+       "stretch": "extended",
+       "practicalId": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "id": "S054",
+   "title": "Buffers",
+   "intro": "How buffers work and how to calculate their pH, including after a little acid is added.",
+   "specCodes": [
+    "3.1.12"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "ph-buffers"
+   ],
+   "blocks": [
+    {
+     "blockId": "S054-main",
+     "kind": "main",
+     "title": "Buffer calculations",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S054-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.6"
+       ],
+       "marks": 1,
+       "prompt": "What is a buffer solution?",
+       "options": [
+        {
+         "id": "A",
+         "text": "A solution whose pH never changes",
+         "misconception": "It changes a little."
+        },
+        {
+         "id": "B",
+         "text": "A strong acid with its salt",
+         "misconception": "Buffers use a weak acid or weak base."
+        },
+        {
+         "id": "C",
+         "text": "A solution that resists changes in pH when small amounts of acid or alkali are added"
+        },
+        {
+         "id": "D",
+         "text": "A solution with pH 7",
+         "misconception": "Buffers can have any pH."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S054-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.6"
+       ],
+       "marks": 1,
+       "prompt": "Which mixture makes a basic buffer?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Sodium hydroxide and sodium chloride",
+         "misconception": "NaOH is a strong base."
+        },
+        {
+         "id": "B",
+         "text": "Ethanoic acid and sodium ethanoate",
+         "misconception": "That is an acidic buffer."
+        },
+        {
+         "id": "C",
+         "text": "Ammonia and ammonium chloride"
+        },
+        {
+         "id": "D",
+         "text": "Hydrochloric acid and ammonia in equal moles",
+         "misconception": "That gives only ammonium chloride."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S054-03",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.6"
+       ],
+       "marks": 2,
+       "prompt": "A buffer contains 0.250 mol dm^−3^ propanoic acid and 0.150 mol dm^−3^ sodium propanoate. K~a~ = 1.35 × 10^−5^ mol dm^−3^. Calculate its pH.",
+       "answer": 4.65,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.5
+       },
+       "method": [
+        {
+         "step": "[H^+^] = 1.35 × 10^−5^ × 0.250/0.150 = 2.25 × 10^−5^",
+         "marks": 1
+        },
+        {
+         "step": "pH = 4.65",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S054-04",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.6"
+       ],
+       "marks": 3,
+       "prompt": "50.0 cm^3^ of 0.200 mol dm^−3^ ethanoic acid is mixed with 20.0 cm^3^ of 0.200 mol dm^−3^ NaOH. K~a~ = 1.74 × 10^−5^ mol dm^−3^.\n\nCalculate the pH of the buffer formed.",
+       "answer": 4.58,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.5
+       },
+       "method": [
+        {
+         "step": "moles: acid 0.0100, OH^−^ 0.00400",
+         "marks": 1
+        },
+        {
+         "step": "after reaction: HA 0.00600 mol, A^−^ 0.00400 mol",
+         "marks": 1
+        },
+        {
+         "step": "[H^+^] = 1.74 × 10^−5^ × 0.00600/0.00400 = 2.61 × 10^−5^; pH = 4.58",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers",
+       "stretch": "multi-step"
+      },
+      {
+       "taskId": "S054-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.6"
+       ],
+       "marks": 1,
+       "prompt": "Which pair buffers blood plasma?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Ammonia and ammonium",
+         "misconception": "Not the main blood buffer."
+        },
+        {
+         "id": "B",
+         "text": "Carbonic acid and hydrogencarbonate ions"
+        },
+        {
+         "id": "C",
+         "text": "Hydrochloric acid and chloride ions",
+         "misconception": "Strong acid: no buffering."
+        },
+        {
+         "id": "D",
+         "text": "Ethanoic acid and ethanoate",
+         "misconception": "Not in blood."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S054-06",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.6"
+       ],
+       "marks": 3,
+       "prompt": "A buffer contains 0.0100 mol ethanoic acid and 0.0100 mol sodium ethanoate. 0.00100 mol HCl is added. K~a~ = 1.74 × 10^−5^ mol dm^−3^.\n\nCalculate the new pH.",
+       "answer": 4.67,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.5
+       },
+       "method": [
+        {
+         "step": "H^+^ reacts with A^−^: A^−^ = 0.00900 mol, HA = 0.0110 mol",
+         "marks": 1
+        },
+        {
+         "step": "[H^+^] = 1.74 × 10^−5^ × 0.0110/0.00900 = 2.13 × 10^−5^",
+         "marks": 1
+        },
+        {
+         "step": "pH = 4.67 (it was 4.76)",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers",
+       "stretch": "multi-step"
+      }
+     ]
+    },
+    {
+     "blockId": "S054-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S054-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.12.6"
+       ],
+       "marks": 3,
+       "prompt": "Explain how an ethanoic acid / sodium ethanoate buffer resists an increase in pH when a small amount of NaOH is added.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "The added OH^−^ reacts with ethanoic acid: CH~3~COOH + OH^−^ → CH~3~COO^−^ + H~2~O",
+          "marks": 1
+         },
+         {
+          "text": "There is a large reservoir of ethanoic acid to react",
+          "marks": 1
+         },
+         {
+          "text": "The ratio [HA]/[A^−^] changes only slightly, so [H^+^] and the pH stay almost the same",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "OH^−^ reacts with ethanoate ions"
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "id": "S055",
+   "title": "Transition metals II: colour and oxidation states",
+   "intro": "Why complexes are coloured, how colorimetry works, and the redox chemistry of chromium, cobalt and vanadium.",
+   "specCodes": [
+    "3.2.5"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S055-main",
+     "kind": "main",
+     "title": "Colour and redox",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S055-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.4"
+       ],
+       "marks": 1,
+       "prompt": "Which change does not alter the colour of a transition metal complex?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Changing the ligand",
+         "misconception": "This changes ΔE."
+        },
+        {
+         "id": "B",
+         "text": "Changing the co-ordination number",
+         "misconception": "This changes ΔE."
+        },
+        {
+         "id": "C",
+         "text": "Changing the concentration of the counter ion only"
+        },
+        {
+         "id": "D",
+         "text": "Changing the oxidation state of the metal",
+         "misconception": "This changes ΔE."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S055-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.4"
+       ],
+       "marks": 1,
+       "prompt": "How is a colorimeter used to find the concentration of a coloured solution?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Measure the pH",
+         "misconception": "Not related."
+        },
+        {
+         "id": "B",
+         "text": "Titrate with a coloured reagent",
+         "misconception": "That is a titration."
+        },
+        {
+         "id": "C",
+         "text": "Measure the absorbance of standard solutions to draw a calibration curve, then read off the unknown"
+        },
+        {
+         "id": "D",
+         "text": "Compare the colour by eye with a chart",
+         "misconception": "Not colorimetry."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S055-03",
+       "type": "numeric",
+       "specCodes": [
+        "3.2.5.4"
+       ],
+       "marks": 1,
+       "prompt": "A complex absorbs light of frequency 5.0 × 10^14^ Hz. Calculate the energy gap ΔE between the d orbitals. h = 6.63 × 10^−34^ J s",
+       "answer": 3.3e-19,
+       "unit": "J",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "ΔE = hν = 6.63 × 10^−34^ × 5.0 × 10^14^ = 3.3 × 10^−19^ J",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       }
+      },
+      {
+       "taskId": "S055-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.4"
+       ],
+       "marks": 1,
+       "prompt": "Why are Sc^3+^ and Zn^2+^ compounds colourless?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Sc^3+^ has no d electrons and Zn^2+^ has a full d subshell, so no d–d transitions can happen"
+        },
+        {
+         "id": "B",
+         "text": "They do not form complexes",
+         "misconception": "They do."
+        },
+        {
+         "id": "C",
+         "text": "Both have half-full d subshells",
+         "misconception": "Not correct."
+        },
+        {
+         "id": "D",
+         "text": "They absorb all visible light",
+         "misconception": "Then they would be black."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S055-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.5"
+       ],
+       "marks": 1,
+       "prompt": "Zinc and acid are added to orange dichromate(VI) ions. What colour sequence is seen?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Green, then orange",
+         "misconception": "Reduction goes the other way."
+        },
+        {
+         "id": "B",
+         "text": "Orange, then yellow",
+         "misconception": "Yellow is chromate(VI) in alkali."
+        },
+        {
+         "id": "C",
+         "text": "Orange, then purple",
+         "misconception": "Not a chromium colour here."
+        },
+        {
+         "id": "D",
+         "text": "Orange, then green (Cr^3+^), then blue (Cr^2+^)"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S055-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.5"
+       ],
+       "marks": 1,
+       "prompt": "[Co(H~2~O)~6~]^2+^ is treated with excess ammonia and left in air. What happens?",
+       "options": [
+        {
+         "id": "A",
+         "text": "[Co(NH~3~)~6~]^2+^ forms, then air oxidises it to cobalt(III), which is darker brown"
+        },
+        {
+         "id": "B",
+         "text": "Cobalt metal is formed",
+         "misconception": "No reduction happens."
+        },
+        {
+         "id": "C",
+         "text": "Nothing: cobalt(II) is stable in ammonia",
+         "misconception": "In ammonia, cobalt(III) is the more stable state."
+        },
+        {
+         "id": "D",
+         "text": "A blue precipitate stays",
+         "misconception": "It dissolves in excess ammonia."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S055-07",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.5"
+       ],
+       "marks": 1,
+       "prompt": "Cr^3+^ is warmed with hydrogen peroxide in alkaline solution. What forms?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Blue Cr^2+^",
+         "misconception": "That needs a reducing agent."
+        },
+        {
+         "id": "B",
+         "text": "Orange dichromate(VI) ions",
+         "misconception": "Dichromate forms in acid."
+        },
+        {
+         "id": "C",
+         "text": "A green precipitate",
+         "misconception": "That is Cr(OH)~3~ before oxidation."
+        },
+        {
+         "id": "D",
+         "text": "Yellow chromate(VI) ions, CrO~4~^2−^"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S055-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S055-08",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.2.5.4"
+       ],
+       "marks": 4,
+       "prompt": "Explain why a solution of [Cu(H~2~O)~6~]^2+^ ions is blue.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "The water ligands split the d orbitals into two energy levels",
+          "marks": 1
+         },
+         {
+          "text": "d electrons absorb energy from visible light to move to the higher level",
+          "marks": 1
+         },
+         {
+          "text": "The energy absorbed is ΔE = hν, matching light in the red/orange part of the spectrum",
+          "marks": 1
+         },
+         {
+          "text": "The remaining (transmitted) light is blue, which is the colour seen",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "id": "S056",
+   "title": "Redox titrations",
+   "intro": "Manganate(VII) and dichromate(VI) titrations. Get the mole ratio from the equation, every time.",
+   "specCodes": [
+    "3.2.5",
+    "3.1.7"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "moles"
+   ],
+   "blocks": [
+    {
+     "blockId": "S056-main",
+     "kind": "main",
+     "title": "Titration calculations",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S056-01",
+       "type": "numeric",
+       "specCodes": [
+        "3.2.5.5"
+       ],
+       "marks": 3,
+       "prompt": "25.0 cm^3^ of 0.0500 mol dm^−3^ sodium ethanedioate needs 24.80 cm^3^ of potassium manganate(VII) solution.\n\n2MnO~4~^−^ + 16H^+^ + 5C~2~O~4~^2−^ → 2Mn^2+^ + 8H~2~O + 10CO~2~\n\nCalculate the concentration of the manganate(VII).",
+       "answer": 0.0202,
+       "unit": "mol dm⁻³",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "moles C~2~O~4~^2−^ = 0.0500 × 0.0250 = 1.25 × 10^−3^",
+         "marks": 1
+        },
+        {
+         "step": "moles MnO~4~^−^ = 1.25 × 10^−3^ × 2/5 = 5.00 × 10^−4^",
+         "marks": 1
+        },
+        {
+         "step": "[MnO~4~^−^] = 5.00 × 10^−4^ ÷ 0.02480 = 0.0202 mol dm^−3^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "moles"
+      },
+      {
+       "taskId": "S056-02",
+       "type": "numeric",
+       "specCodes": [
+        "3.2.5.5"
+       ],
+       "marks": 3,
+       "prompt": "An iron tablet is dissolved in dilute sulfuric acid. The Fe^2+^ ions need 12.40 cm^3^ of 0.0100 mol dm^−3^ KMnO~4~.\n\nMnO~4~^−^ + 8H^+^ + 5Fe^2+^ → Mn^2+^ + 4H~2~O + 5Fe^3+^\n\nCalculate the mass of iron in the tablet in mg. A~r~ Fe = 55.8",
+       "answer": 34.6,
+       "unit": "mg",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "moles MnO~4~^−^ = 0.0100 × 0.01240 = 1.24 × 10^−4^",
+         "marks": 1
+        },
+        {
+         "step": "moles Fe^2+^ = 5 × 1.24 × 10^−4^ = 6.20 × 10^−4^",
+         "marks": 1
+        },
+        {
+         "step": "mass = 6.20 × 10^−4^ × 55.8 = 0.0346 g = 34.6 mg",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "acceptUnits": [
+        {
+         "unit": "g",
+         "factor": 1000
+        }
+       ],
+       "mathsStrand": "moles"
+      },
+      {
+       "taskId": "S056-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.5"
+       ],
+       "marks": 1,
+       "prompt": "Why is no indicator needed in a manganate(VII) titration?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The solution turns green at the end point",
+         "misconception": "That is dichromate."
+        },
+        {
+         "id": "B",
+         "text": "The end point is found with a pH meter",
+         "misconception": "It is a redox titration."
+        },
+        {
+         "id": "C",
+         "text": "An indicator is always needed",
+         "misconception": "Not here."
+        },
+        {
+         "id": "D",
+         "text": "MnO~4~^−^ is purple and Mn^2+^ is almost colourless, so the first permanent pink shows the end point"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S056-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.5"
+       ],
+       "marks": 1,
+       "prompt": "Why is hydrochloric acid not used to acidify manganate(VII) titrations?",
+       "options": [
+        {
+         "id": "A",
+         "text": "MnO~4~^−^ would oxidise Cl^−^ to chlorine, so more manganate would be used"
+        },
+        {
+         "id": "B",
+         "text": "HCl reacts with Fe^2+^",
+         "misconception": "It does not oxidise Fe^2+^."
+        },
+        {
+         "id": "C",
+         "text": "HCl is too weak",
+         "misconception": "It is a strong acid."
+        },
+        {
+         "id": "D",
+         "text": "HCl makes the solution purple",
+         "misconception": "Not the reason."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S056-05",
+       "type": "numeric",
+       "specCodes": [
+        "3.2.5.5"
+       ],
+       "marks": 3,
+       "prompt": "25.0 cm^3^ of an Fe^2+^ solution reacts with 20.0 cm^3^ of 0.0150 mol dm^−3^ K~2~Cr~2~O~7~.\n\nCr~2~O~7~^2−^ + 14H^+^ + 6Fe^2+^ → 2Cr^3+^ + 7H~2~O + 6Fe^3+^\n\nCalculate [Fe^2+^].",
+       "answer": 0.072,
+       "unit": "mol dm⁻³",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "moles Cr~2~O~7~^2−^ = 0.0150 × 0.0200 = 3.00 × 10^−4^",
+         "marks": 1
+        },
+        {
+         "step": "moles Fe^2+^ = 6 × 3.00 × 10^−4^ = 1.80 × 10^−3^",
+         "marks": 1
+        },
+        {
+         "step": "[Fe^2+^] = 1.80 × 10^−3^ ÷ 0.0250 = 0.0720 mol dm^−3^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "moles"
+      },
+      {
+       "taskId": "S056-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.5",
+        "3.1.7"
+       ],
+       "marks": 1,
+       "prompt": "What is the oxidation state of manganese in MnO~4~^−^?",
+       "options": [
+        {
+         "id": "A",
+         "text": "+4",
+         "misconception": "That is MnO~2~."
+        },
+        {
+         "id": "B",
+         "text": "+7"
+        },
+        {
+         "id": "C",
+         "text": "+2",
+         "misconception": "That is Mn^2+^."
+        },
+        {
+         "id": "D",
+         "text": "+6",
+         "misconception": "Four oxygens at −2 make −8; the ion is −1."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S056-exam",
+     "kind": "exam",
+     "title": "Redox equations",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S056-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.2.5.5",
+        "3.1.7"
+       ],
+       "marks": 3,
+       "prompt": "Use these half-equations to write the overall equation for the reaction of manganate(VII) ions with hydrogen peroxide.\n\nMnO~4~^−^ + 8H^+^ + 5e^−^ → Mn^2+^ + 4H~2~O\nH~2~O~2~ → O~2~ + 2H^+^ + 2e^−^",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Multiply so that 10 electrons are transferred (×2 and ×5)",
+          "marks": 1
+         },
+         {
+          "text": "Cancel H^+^ from both sides",
+          "marks": 1
+         },
+         {
+          "text": "2MnO~4~^−^ + 6H^+^ + 5H~2~O~2~ → 2Mn^2+^ + 8H~2~O + 5O~2~",
+          "marks": 1
+         }
+        ],
+        "modelAnswer": "2MnO~4~^−^ + 16H^+^ + 10e^−^ → 2Mn^2+^ + 8H~2~O and 5H~2~O~2~ → 5O~2~ + 10H^+^ + 10e^−^. Adding and cancelling 10H^+^: 2MnO~4~^−^ + 6H^+^ + 5H~2~O~2~ → 2Mn^2+^ + 8H~2~O + 5O~2~."
+       },
+       "print": {
+        "answerLines": 7
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "id": "S057",
+   "title": "Transition metal catalysts",
+   "intro": "Heterogeneous and homogeneous catalysis, and why variable oxidation states make transition metals good catalysts.",
+   "specCodes": [
+    "3.2.5",
+    "3.1.5"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S057-main",
+     "kind": "main",
+     "title": "Catalysis",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S057-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.6"
+       ],
+       "marks": 1,
+       "prompt": "How does a heterogeneous catalyst work?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Reactants are adsorbed onto active sites on its surface, where bonds weaken and react, then products desorb"
+        },
+        {
+         "id": "B",
+         "text": "It raises the temperature",
+         "misconception": "Not how catalysts work."
+        },
+        {
+         "id": "C",
+         "text": "It is in the same phase as the reactants",
+         "misconception": "That is homogeneous."
+        },
+        {
+         "id": "D",
+         "text": "It is used up and remade later",
+         "misconception": "It is not used up overall."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S057-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.6"
+       ],
+       "marks": 1,
+       "prompt": "Which pair of equations shows how V~2~O~5~ catalyses the Contact process?",
+       "options": [
+        {
+         "id": "A",
+         "text": "V~2~O~5~ + SO~3~ → V~2~O~4~ + SO~2~ + O~2~",
+         "misconception": "Not balanced or correct."
+        },
+        {
+         "id": "B",
+         "text": "V~2~O~5~ → 2V + 2½O~2~",
+         "misconception": "Not the mechanism."
+        },
+        {
+         "id": "C",
+         "text": "V~2~O~5~ + SO~2~ → V~2~O~4~ + SO~3~, then V~2~O~4~ + ½O~2~ → V~2~O~5~"
+        },
+        {
+         "id": "D",
+         "text": "V~2~O~5~ + H~2~O → 2HVO~3~",
+         "misconception": "Not part of the process."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S057-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.6"
+       ],
+       "marks": 1,
+       "prompt": "Why must leaded petrol not be used in cars with catalytic converters?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Lead speeds up the reaction too much",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "B",
+         "text": "Lead is adsorbed onto the catalyst and blocks the active sites (poisoning)"
+        },
+        {
+         "id": "C",
+         "text": "Lead makes the catalyst melt",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "D",
+         "text": "Lead reacts with nitrogen",
+         "misconception": "Not the reason."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S057-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.6"
+       ],
+       "marks": 1,
+       "prompt": "Why are catalysts in catalytic converters spread thinly on a ceramic honeycomb?",
+       "options": [
+        {
+         "id": "A",
+         "text": "To make the catalyst homogeneous",
+         "misconception": "It is still heterogeneous."
+        },
+        {
+         "id": "B",
+         "text": "To stop the catalyst getting hot",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "C",
+         "text": "To give a large surface area and use as little expensive metal as possible"
+        },
+        {
+         "id": "D",
+         "text": "To slow the gases down",
+         "misconception": "Not the reason."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S057-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.6"
+       ],
+       "marks": 1,
+       "prompt": "Which pair of steps shows Fe^2+^ catalysing the reaction between S~2~O~8~^2−^ and I^−^?",
+       "options": [
+        {
+         "id": "A",
+         "text": "2Fe^2+^ + I~2~ → 2Fe^3+^ + 2I^−^",
+         "misconception": "That is the reverse of the second step."
+        },
+        {
+         "id": "B",
+         "text": "Fe^2+^ + 2I^−^ → FeI~2~",
+         "misconception": "Not the mechanism."
+        },
+        {
+         "id": "C",
+         "text": "S~2~O~8~^2−^ + 2Fe^2+^ → 2SO~4~^2−^ + 2Fe^3+^, then 2Fe^3+^ + 2I^−^ → 2Fe^2+^ + I~2~"
+        },
+        {
+         "id": "D",
+         "text": "Fe^2+^ → Fe^3+^ + e^−^ only",
+         "misconception": "The catalyst must be regenerated."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S057-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.6"
+       ],
+       "marks": 1,
+       "prompt": "In an autocatalysed reaction, how does the rate change after the reaction starts?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It speeds up as the catalyst (a product) builds up, then slows as reactants run out"
+        },
+        {
+         "id": "B",
+         "text": "It falls steadily from the start",
+         "misconception": "That is usual for an uncatalysed reaction."
+        },
+        {
+         "id": "C",
+         "text": "It stays constant",
+         "misconception": "Not for autocatalysis."
+        },
+        {
+         "id": "D",
+         "text": "It is zero until heated",
+         "misconception": "Not correct."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S057-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S057-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.2.5.6"
+       ],
+       "marks": 4,
+       "prompt": "Explain how Fe^2+^ ions catalyse the reaction between peroxodisulfate ions and iodide ions.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "The uncatalysed reaction is slow because both reactants are negative ions, which repel",
+          "marks": 1
+         },
+         {
+          "text": "Fe^2+^ is oxidised to Fe^3+^ by S~2~O~8~^2−^ (attraction between oppositely charged ions)",
+          "marks": 1
+         },
+         {
+          "text": "Fe^3+^ is then reduced back to Fe^2+^ by I^−^, forming iodine",
+          "marks": 1
+         },
+         {
+          "text": "The route has a lower activation energy and the catalyst is regenerated",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "id": "S058",
+   "title": "Acids and bases: mixed calculations",
+   "intro": "Mixing acids and alkalis, and the effect of dilution. Find what is left in excess first.",
+   "specCodes": [
+    "3.1.12"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "ph-buffers"
+   ],
+   "blocks": [
+    {
+     "blockId": "S058-main",
+     "kind": "main",
+     "title": "Mixtures and dilution",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S058-01",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.2"
+       ],
+       "marks": 3,
+       "prompt": "25.0 cm^3^ of 0.100 mol dm^−3^ HCl is mixed with 20.0 cm^3^ of 0.100 mol dm^−3^ NaOH. Calculate the pH of the mixture.",
+       "answer": 1.95,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.5
+       },
+       "method": [
+        {
+         "step": "excess H^+^ = 2.50 × 10^−3^ − 2.00 × 10^−3^ = 5.0 × 10^−4^ mol",
+         "marks": 1
+        },
+        {
+         "step": "[H^+^] = 5.0 × 10^−4^ ÷ 0.0450 = 0.0111 mol dm^−3^",
+         "marks": 1
+        },
+        {
+         "step": "pH = 1.95",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers",
+       "stretch": "multi-step"
+      },
+      {
+       "taskId": "S058-02",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.3"
+       ],
+       "marks": 3,
+       "prompt": "20.0 cm^3^ of 0.100 mol dm^−3^ HCl is mixed with 30.0 cm^3^ of 0.100 mol dm^−3^ NaOH. Calculate the pH. K~w~ = 1.00 × 10^−14^ mol^2^ dm^−6^",
+       "answer": 12.3,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.3
+       },
+       "method": [
+        {
+         "step": "excess OH^−^ = 1.00 × 10^−3^ mol",
+         "marks": 1
+        },
+        {
+         "step": "[OH^−^] = 1.00 × 10^−3^ ÷ 0.0500 = 0.0200 mol dm^−3^",
+         "marks": 1
+        },
+        {
+         "step": "[H^+^] = 5.0 × 10^−13^; pH = 12.30",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers",
+       "stretch": "multi-step"
+      },
+      {
+       "taskId": "S058-03",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.3"
+       ],
+       "marks": 2,
+       "prompt": "Calculate the pH of 0.0100 mol dm^−3^ barium hydroxide, Ba(OH)~2~. K~w~ = 1.00 × 10^−14^ mol^2^ dm^−6^",
+       "answer": 12.3,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.3
+       },
+       "method": [
+        {
+         "step": "[OH^−^] = 2 × 0.0100 = 0.0200 mol dm^−3^",
+         "marks": 1
+        },
+        {
+         "step": "[H^+^] = 5.0 × 10^−13^; pH = 12.30",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S058-04",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.4"
+       ],
+       "marks": 1,
+       "prompt": "An acid has pK~a~ = 4.87. Calculate K~a~.",
+       "answer": 1.35e-05,
+       "unit": "mol dm⁻³",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "K~a~ = 10^−4.87^ = 1.35 × 10^−5^ mol dm^−3^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S058-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.2"
+       ],
+       "marks": 1,
+       "prompt": "A solution of a strong acid is diluted by a factor of 10. What happens to its pH?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It increases by 10",
+         "misconception": "pH is a log scale."
+        },
+        {
+         "id": "B",
+         "text": "It does not change",
+         "misconception": "It changes."
+        },
+        {
+         "id": "C",
+         "text": "It decreases by 1",
+         "misconception": "Dilution lowers [H^+^], so pH rises."
+        },
+        {
+         "id": "D",
+         "text": "It increases by 1"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S058-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.4"
+       ],
+       "marks": 1,
+       "prompt": "A solution of a weak acid is diluted by a factor of 10. What happens to its pH, approximately?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It does not change",
+         "misconception": "It changes."
+        },
+        {
+         "id": "B",
+         "text": "It decreases by 0.5",
+         "misconception": "pH rises on dilution."
+        },
+        {
+         "id": "C",
+         "text": "It increases by about 0.5"
+        },
+        {
+         "id": "D",
+         "text": "It increases by 1",
+         "misconception": "That is for a strong acid; [H^+^] = √(K~a~[HA])."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S058-exam",
+     "kind": "exam",
+     "title": "Evaluate",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S058-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.12.2",
+        "3.1.12.4"
+       ],
+       "marks": 4,
+       "prompt": "A student says: \"A strong acid always has a lower pH than a weak acid.\" Evaluate this statement.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Strength means the extent of dissociation, not the concentration",
+          "marks": 1
+         },
+         {
+          "text": "pH depends on [H^+^], which depends on the concentration as well as the strength",
+          "marks": 1
+         },
+         {
+          "text": "So a dilute strong acid can have a higher pH than a concentrated weak acid",
+          "marks": 1
+         },
+         {
+          "text": "Example: 1.0 × 10^−4^ mol dm^−3^ HCl has pH 4.0, while 1.0 mol dm^−3^ ethanoic acid has pH about 2.4",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "evaluate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 59,
+   "id": "S059",
+   "title": "Inorganic chemistry: putting it together",
+   "intro": "Ligand substitution, aqua ions and Period 3 in one session, with a six-mark question on copper complexes.",
+   "specCodes": [
+    "3.2.4",
+    "3.2.5",
+    "3.2.6"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S059-main",
+     "kind": "main",
+     "title": "Mixed inorganic",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S059-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.2"
+       ],
+       "marks": 1,
+       "prompt": "Excess ammonia is added to [Cu(H~2~O)~6~]^2+^. What is the formula of the final complex?",
+       "options": [
+        {
+         "id": "A",
+         "text": "[Cu(NH~3~)~6~]^2+^",
+         "misconception": "Substitution is incomplete for copper."
+        },
+        {
+         "id": "B",
+         "text": "[Cu(H~2~O)~4~(OH)~2~]",
+         "misconception": "That is the precipitate formed first."
+        },
+        {
+         "id": "C",
+         "text": "[Cu(NH~3~)~4~(H~2~O)~2~]^2+^"
+        },
+        {
+         "id": "D",
+         "text": "[CuCl~4~]^2−^",
+         "misconception": "That forms with chloride."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S059-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.3"
+       ],
+       "marks": 1,
+       "prompt": "What is the shape of [CuCl~4~]^2−^?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Linear",
+         "misconception": "There are four ligands."
+        },
+        {
+         "id": "B",
+         "text": "Octahedral",
+         "misconception": "Only four chloride ions fit."
+        },
+        {
+         "id": "C",
+         "text": "Tetrahedral"
+        },
+        {
+         "id": "D",
+         "text": "Square planar",
+         "misconception": "Not for this complex on this specification."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S059-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.6"
+       ],
+       "marks": 1,
+       "prompt": "What colour is iron(III) hydroxide, [Fe(H~2~O)~3~(OH)~3~]?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Brown (orange-brown)"
+        },
+        {
+         "id": "B",
+         "text": "Green",
+         "misconception": "That is iron(II)."
+        },
+        {
+         "id": "C",
+         "text": "Blue",
+         "misconception": "That is copper(II)."
+        },
+        {
+         "id": "D",
+         "text": "White",
+         "misconception": "That is aluminium."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S059-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.4"
+       ],
+       "marks": 1,
+       "prompt": "Which is the equation for sodium oxide reacting with water?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Na~2~O + H~2~O → 2NaOH"
+        },
+        {
+         "id": "B",
+         "text": "Na~2~O + 2H~2~O → 2NaOH + H~2~",
+         "misconception": "No hydrogen forms from the oxide."
+        },
+        {
+         "id": "C",
+         "text": "No reaction",
+         "misconception": "It reacts to give pH 14."
+        },
+        {
+         "id": "D",
+         "text": "Na~2~O + H~2~O → Na~2~O~2~ + H~2~",
+         "misconception": "Not correct."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S059-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.1",
+        "3.1.1.3"
+       ],
+       "marks": 1,
+       "prompt": "Why are copper(I) compounds usually colourless?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Cu^+^ has no d electrons",
+         "misconception": "It has ten."
+        },
+        {
+         "id": "B",
+         "text": "Cu^+^ is not a transition metal ion",
+         "misconception": "Copper is a transition metal; it is the ion that has a full subshell."
+        },
+        {
+         "id": "C",
+         "text": "Cu^+^ cannot form complexes",
+         "misconception": "It can."
+        },
+        {
+         "id": "D",
+         "text": "Cu^+^ has a full 3d^10^ subshell, so no d–d transitions are possible"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S059-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.2"
+       ],
+       "marks": 1,
+       "prompt": "Why does the reaction [Co(H~2~O)~6~]^2+^ + 6NH~3~ → [Co(NH~3~)~6~]^2+^ + 6H~2~O involve little change in co-ordination number or shape?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The reaction does not happen",
+         "misconception": "It does."
+        },
+        {
+         "id": "B",
+         "text": "NH~3~ is bidentate",
+         "misconception": "It is monodentate."
+        },
+        {
+         "id": "C",
+         "text": "NH~3~ is much larger than water",
+         "misconception": "They are similar in size."
+        },
+        {
+         "id": "D",
+         "text": "NH~3~ and H~2~O are similar in size and both uncharged"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S059-exam",
+     "kind": "exam",
+     "title": "Six-mark answer",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S059-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.2.5.2",
+        "3.2.5.3",
+        "3.2.5.4",
+        "3.2.6"
+       ],
+       "marks": 6,
+       "prompt": "Copper(II) sulfate solution contains [Cu(H~2~O)~6~]^2+^ ions.\n\nDescribe what is seen when (a) concentrated hydrochloric acid and (b) ammonia solution, added until in excess, are added to separate samples. Give equations, the shapes of the complexes formed, and explain why the colour changes.",
+       "markScheme": {
+        "style": "levels",
+        "levels": [
+         {
+          "level": 3,
+          "minMarks": 5,
+          "maxMarks": 6,
+          "descriptor": "All stages covered and each explained in detail. The answer is coherent, uses the right technical terms and reaches a clear conclusion."
+         },
+         {
+          "level": 2,
+          "minMarks": 3,
+          "maxMarks": 4,
+          "descriptor": "All stages covered but one is not explained fully, or two stages covered in detail. Mostly coherent."
+         },
+         {
+          "level": 1,
+          "minMarks": 1,
+          "maxMarks": 2,
+          "descriptor": "Two stages covered with little detail, or one stage in detail. Some relevant chemistry, poorly linked."
+         }
+        ],
+        "indicative": [
+         "(a) Blue solution turns yellow (green when mixed)",
+         "(a) [Cu(H~2~O)~6~]^2+^ + 4Cl^−^ → [CuCl~4~]^2−^ + 6H~2~O; tetrahedral because Cl^−^ is larger",
+         "(b) Blue precipitate first: [Cu(H~2~O)~6~]^2+^ + 2NH~3~ → [Cu(H~2~O)~4~(OH)~2~] + 2NH~4~^+^",
+         "(b) In excess: deep blue solution [Cu(NH~3~)~4~(H~2~O)~2~]^2+^, octahedral",
+         "Colour changes because the ligand (and co-ordination number) changes the d-orbital energy gap ΔE",
+         "So a different frequency of light is absorbed (ΔE = hν)"
+        ],
+        "modelAnswer": "Indicative content: (a) Blue solution turns yellow (green when mixed); (a) [Cu(H~2~O)~6~]^2+^ + 4Cl^−^ → [CuCl~4~]^2−^ + 6H~2~O; tetrahedral because Cl^−^ is larger; (b) Blue precipitate first: [Cu(H~2~O)~6~]^2+^ + 2NH~3~ → [Cu(H~2~O)~4~(OH)~2~] + 2NH~4~^+^; (b) In excess: deep blue solution [Cu(NH~3~)~4~(H~2~O)~2~]^2+^, octahedral; Colour changes because the ligand (and co-ordination number) changes the d-orbital energy gap ΔE; So a different frequency of light is absorbed (ΔE = hν)."
+       },
+       "print": {
+        "answerLines": 18
+       },
+       "stretch": "extended"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 60,
+   "id": "S060",
+   "title": "Paper 1: longer calculations",
+   "intro": "Five multi-step calculations from across Paper 1. Lay out every step so the examiner can follow your working.",
+   "specCodes": [
+    "3.1.12",
+    "3.1.10",
+    "3.1.8",
+    "3.1.11",
+    "3.2.5"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "ph-buffers",
+    "kc-kp"
+   ],
+   "blocks": [
+    {
+     "blockId": "S060-main",
+     "kind": "main",
+     "title": "Long calculations",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S060-01",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.4"
+       ],
+       "marks": 2,
+       "prompt": "Calculate the pH of 0.0800 mol dm^−3^ propanoic acid. K~a~ = 1.35 × 10^−5^ mol dm^−3^",
+       "answer": 2.98,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.5
+       },
+       "method": [
+        {
+         "step": "[H^+^] = √(1.35 × 10^−5^ × 0.0800) = 1.04 × 10^−3^",
+         "marks": 1
+        },
+        {
+         "step": "pH = 2.98",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S060-02",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.10"
+       ],
+       "marks": 4,
+       "prompt": "1.00 mol of N~2~O~4~ is heated in a sealed container. At equilibrium 40.0% has dissociated and the total pressure is 150 kPa.\n\nN~2~O~4~(g) ⇌ 2NO~2~(g)\n\nCalculate K~p~.",
+       "answer": 114,
+       "unit": "kPa",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "at equilibrium: N~2~O~4~ 0.600 mol, NO~2~ 0.800 mol, total 1.400 mol",
+         "marks": 1
+        },
+        {
+         "step": "mole fractions: N~2~O~4~ 0.429, NO~2~ 0.571",
+         "marks": 1
+        },
+        {
+         "step": "partial pressures: N~2~O~4~ 64.3 kPa, NO~2~ 85.7 kPa",
+         "marks": 1
+        },
+        {
+         "step": "K~p~ = 85.7^2^ ÷ 64.3 = 114 kPa",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "kc-kp",
+       "stretch": "multi-step"
+      },
+      {
+       "taskId": "S060-03",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.8.1"
+       ],
+       "marks": 2,
+       "prompt": "Calculate the enthalpy of solution of calcium chloride (kJ mol^−1^).\n\nEnthalpy of lattice dissociation of CaCl~2~ +2258; enthalpy of hydration of Ca^2+^ −1650; enthalpy of hydration of Cl^−^ −364",
+       "answer": -120,
+       "unit": "kJ mol⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "Δ~sol~H = 2258 + (−1650) + 2(−364)",
+         "marks": 1
+        },
+        {
+         "step": "= −120 kJ mol^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "thermo"
+      },
+      {
+       "taskId": "S060-04",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 1,
+       "prompt": "Calculate the EMF of a cell made from these half-cells.\n\nMnO~4~^−^ + 8H^+^ + 5e^−^ ⇌ Mn^2+^ + 4H~2~O  E° = +1.51 V\nFe^3+^ + e^−^ ⇌ Fe^2+^  E° = +0.77 V",
+       "answer": 0.74,
+       "unit": "V",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "1.51 − 0.77 = 0.74 V",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "electrode"
+      },
+      {
+       "taskId": "S060-05",
+       "type": "numeric",
+       "specCodes": [
+        "3.2.5.5"
+       ],
+       "marks": 3,
+       "prompt": "0.140 g of steel wire is dissolved in dilute sulfuric acid, converting the iron to Fe^2+^. This needs 24.50 cm^3^ of 0.0200 mol dm^−3^ KMnO~4~ (MnO~4~^−^ : Fe^2+^ = 1 : 5).\n\nCalculate the percentage by mass of iron in the wire. A~r~ Fe = 55.8",
+       "answer": 97.6,
+       "unit": "%",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "moles MnO~4~^−^ = 4.90 × 10^−4^; moles Fe = 2.45 × 10^−3^",
+         "marks": 1
+        },
+        {
+         "step": "mass Fe = 2.45 × 10^−3^ × 55.8 = 0.137 g",
+         "marks": 1
+        },
+        {
+         "step": "0.137 ÷ 0.140 × 100 = 97.6%",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "moles"
+      }
+     ]
+    },
+    {
+     "blockId": "S060-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S060-06",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.12.4"
+       ],
+       "marks": 3,
+       "prompt": "The usual method for calculating the pH of a weak acid assumes that [HA] at equilibrium equals its starting concentration and that [H^+^] = [A^−^].\n\nExplain when each assumption fails.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "The first fails for stronger weak acids (larger K~a~), where a significant fraction dissociates, so [HA] falls noticeably",
+          "marks": 1
+         },
+         {
+          "text": "The second fails for very dilute solutions, where H^+^ from water is no longer negligible",
+          "marks": 1
+         },
+         {
+          "text": "In both cases the calculated pH is less accurate",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "stretch": "evaluate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "id": "S061",
+   "title": "Paper 3: practical analysis",
+   "intro": "Questions built around the required practicals: interpret results, find errors and suggest improvements.",
+   "specCodes": [
+    "3.1.12",
+    "3.2.6",
+    "3.1.9",
+    "3.1.11",
+    "3.3.9",
+    "3.3.16"
+   ],
+   "practicalIds": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "mathsStrands": [
+    "uncertainty"
+   ],
+   "blocks": [
+    {
+     "blockId": "S061-main",
+     "kind": "main",
+     "title": "Practical data",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S061-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.12.5"
+       ],
+       "marks": 1,
+       "prompt": "During a pH titration, why should the mixture be stirred before each pH reading?",
+       "options": [
+        {
+         "id": "A",
+         "text": "To calibrate the meter",
+         "misconception": "Calibration uses buffers."
+        },
+        {
+         "id": "B",
+         "text": "So the solution is uniform and the reading is for the whole mixture"
+        },
+        {
+         "id": "C",
+         "text": "To cool the solution",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "D",
+         "text": "To speed up the reaction",
+         "misconception": "Acid–base reactions are fast already."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "practicalId": 9
+      },
+      {
+       "taskId": "S061-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.6"
+       ],
+       "marks": 1,
+       "prompt": "A pale green solution gives a green precipitate with NaOH that turns brown at the surface. Which ion is present?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Fe^3+^",
+         "misconception": "Fe^3+^ gives a brown precipitate at once."
+        },
+        {
+         "id": "B",
+         "text": "Fe^2+^"
+        },
+        {
+         "id": "C",
+         "text": "Cu^2+^",
+         "misconception": "Copper gives a blue precipitate."
+        },
+        {
+         "id": "D",
+         "text": "Al^3+^",
+         "misconception": "Aluminium gives a white precipitate."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "practicalId": 11
+      },
+      {
+       "taskId": "S061-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.9.2"
+       ],
+       "marks": 1,
+       "prompt": "In a clock reaction, a graph of 1/t against [X] is a straight line through the origin. What is the order with respect to X?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Zero",
+         "misconception": "Rate would not change with [X]."
+        },
+        {
+         "id": "B",
+         "text": "First"
+        },
+        {
+         "id": "C",
+         "text": "It cannot be told",
+         "misconception": "A straight line through the origin means rate ∝ [X]."
+        },
+        {
+         "id": "D",
+         "text": "Second",
+         "misconception": "A second-order graph of rate against [X] curves."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "practicalId": 7
+      },
+      {
+       "taskId": "S061-04",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 1,
+       "prompt": "A student measures the EMF of a zinc–copper cell as 1.05 V. The standard value is 1.10 V. Calculate the percentage error.",
+       "answer": 4.5,
+       "unit": "%",
+       "tolerance": {
+        "mode": "percent",
+        "value": 2
+       },
+       "method": [
+        {
+         "step": "(1.10 − 1.05) ÷ 1.10 × 100 = 4.5%",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "practicalId": 8,
+       "mathsStrand": "uncertainty"
+      },
+      {
+       "taskId": "S061-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.9.2"
+       ],
+       "marks": 1,
+       "prompt": "A sample of aspirin melts over the range 128–133 °C. The pure compound melts at 136 °C. What does this show?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The sample is impure: impurities lower the melting point and widen the range"
+        },
+        {
+         "id": "B",
+         "text": "The sample is pure",
+         "misconception": "Pure samples melt sharply at the data-book value."
+        },
+        {
+         "id": "C",
+         "text": "It is a different compound",
+         "misconception": "Impurity is the likely reason."
+        },
+        {
+         "id": "D",
+         "text": "The thermometer is broken",
+         "misconception": "Not the best conclusion."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "practicalId": 10
+      },
+      {
+       "taskId": "S061-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.16"
+       ],
+       "marks": 1,
+       "prompt": "An unknown and a known amino acid give spots with the same R~f~ value in one solvent. How could the student be more confident they are the same?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Use a bigger spot",
+         "misconception": "Not more conclusive."
+        },
+        {
+         "id": "B",
+         "text": "Use ink to mark the origin",
+         "misconception": "Ink would run."
+        },
+        {
+         "id": "C",
+         "text": "Repeat the TLC with a different solvent and check the R~f~ values still match"
+        },
+        {
+         "id": "D",
+         "text": "Let the solvent run for longer",
+         "misconception": "R~f~ is a ratio, so it does not help."
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "practicalId": 12
+      }
+     ]
+    },
+    {
+     "blockId": "S061-exam",
+     "kind": "exam",
+     "title": "Paper 3 style",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S061-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.12.5"
+       ],
+       "marks": 4,
+       "prompt": "A student plots a pH curve for ethanoic acid with sodium hydroxide. The equivalence point is at 22.0 cm^3^.\n\nExplain how to use the curve to find pK~a~, and why the pH meter must be calibrated first.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Find the half-equivalence volume, 11.0 cm^3^",
+          "marks": 1
+         },
+         {
+          "text": "Read the pH at 11.0 cm^3^ from the curve",
+          "marks": 1
+         },
+         {
+          "text": "At this point [HA] = [A^−^], so pH = pK~a~",
+          "marks": 1
+         },
+         {
+          "text": "pH meters drift, so calibrating with a buffer of known pH makes the readings accurate",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "practicalId": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "id": "S062",
+   "title": "Paper 1 mixed: new topics and old",
+   "intro": "The last topic session before the practice papers. A mix of the newer topics with Year 12 favourites.",
+   "specCodes": [
+    "3.1.12",
+    "3.2.4",
+    "3.2.5",
+    "3.1.11",
+    "3.2.6"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "ph-buffers"
+   ],
+   "blocks": [
+    {
+     "blockId": "S062-main",
+     "kind": "main",
+     "title": "Mixed Paper 1",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S062-01",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.12.2"
+       ],
+       "marks": 2,
+       "prompt": "Assume sulfuric acid is fully dissociated into 2H^+^ and SO~4~^2−^. Calculate the pH of 0.00500 mol dm^−3^ H~2~SO~4~.",
+       "answer": 2.0,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 0.5
+       },
+       "method": [
+        {
+         "step": "[H^+^] = 2 × 0.00500 = 0.0100 mol dm^−3^",
+         "marks": 1
+        },
+        {
+         "step": "pH = 2.00",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "ph-buffers"
+      },
+      {
+       "taskId": "S062-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.4"
+       ],
+       "marks": 1,
+       "prompt": "Which oxide gives the solution with the highest pH when added to water?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Na~2~O"
+        },
+        {
+         "id": "B",
+         "text": "Al~2~O~3~",
+         "misconception": "Insoluble in water."
+        },
+        {
+         "id": "C",
+         "text": "SO~2~",
+         "misconception": "Acidic."
+        },
+        {
+         "id": "D",
+         "text": "MgO",
+         "misconception": "Mg(OH)~2~ is only slightly soluble, pH about 9."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S062-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.5.3",
+        "3.3.13.5"
+       ],
+       "marks": 1,
+       "prompt": "Cisplatin and transplatin are isomers of Pt(NH~3~)~2~Cl~2~. Which statement is correct?",
+       "options": [
+        {
+         "id": "A",
+         "text": "They are optical isomers",
+         "misconception": "They are cis–trans isomers."
+        },
+        {
+         "id": "B",
+         "text": "Transplatin is the drug",
+         "misconception": "Cisplatin is."
+        },
+        {
+         "id": "C",
+         "text": "Only cisplatin is used as an anticancer drug: its two Cl ligands are on the same side and are replaced by bonds to DNA"
+        },
+        {
+         "id": "D",
+         "text": "Both are tetrahedral",
+         "misconception": "They are square planar."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S062-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.11.2"
+       ],
+       "marks": 1,
+       "prompt": "What happens at the positive electrode of a lithium-ion cell as it discharges?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Li → Li^+^ + e^−^",
+         "misconception": "That is at the negative electrode."
+        },
+        {
+         "id": "B",
+         "text": "2H^+^ + 2e^−^ → H~2~",
+         "misconception": "Not in this cell."
+        },
+        {
+         "id": "C",
+         "text": "Li^+^ + CoO~2~ + e^−^ → Li^+^[CoO~2~]^−^"
+        },
+        {
+         "id": "D",
+         "text": "O~2~ + 4e^−^ → 2O^2−^",
+         "misconception": "Not in this cell."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S062-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.6"
+       ],
+       "marks": 1,
+       "prompt": "Sodium carbonate is added to [Fe(H~2~O)~6~]^2+^. What forms?",
+       "options": [
+        {
+         "id": "A",
+         "text": "A white precipitate that dissolves in excess",
+         "misconception": "Not with iron."
+        },
+        {
+         "id": "B",
+         "text": "A colourless solution",
+         "misconception": "A precipitate forms."
+        },
+        {
+         "id": "C",
+         "text": "A green precipitate of FeCO~3~"
+        },
+        {
+         "id": "D",
+         "text": "A brown precipitate and CO~2~",
+         "misconception": "That is Fe^3+^."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S062-exam",
+     "kind": "exam",
+     "title": "Six-mark answer",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S062-06",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.2.4"
+       ],
+       "marks": 6,
+       "prompt": "Describe and explain the acid–base behaviour of the oxides of sodium, aluminium, phosphorus and sulfur(IV). Include equations.",
+       "markScheme": {
+        "style": "levels",
+        "levels": [
+         {
+          "level": 3,
+          "minMarks": 5,
+          "maxMarks": 6,
+          "descriptor": "All stages covered and each explained in detail. The answer is coherent, uses the right technical terms and reaches a clear conclusion."
+         },
+         {
+          "level": 2,
+          "minMarks": 3,
+          "maxMarks": 4,
+          "descriptor": "All stages covered but one is not explained fully, or two stages covered in detail. Mostly coherent."
+         },
+         {
+          "level": 1,
+          "minMarks": 1,
+          "maxMarks": 2,
+          "descriptor": "Two stages covered with little detail, or one stage in detail. Some relevant chemistry, poorly linked."
+         }
+        ],
+        "indicative": [
+         "Na~2~O is ionic and basic: Na~2~O + H~2~O → 2NaOH (pH about 14), or Na~2~O + 2HCl → 2NaCl + H~2~O",
+         "The O^2−^ ion acts as a base (accepts protons)",
+         "Al~2~O~3~ is amphoteric: Al~2~O~3~ + 6HCl → 2AlCl~3~ + 3H~2~O",
+         "and Al~2~O~3~ + 2NaOH + 3H~2~O → 2NaAl(OH)~4~",
+         "P~4~O~10~ is covalent and acidic: P~4~O~10~ + 6H~2~O → 4H~3~PO~4~ (or reacts with NaOH)",
+         "SO~2~ is covalent and acidic: SO~2~ + H~2~O → H~2~SO~3~ (pH about 2–3), or SO~2~ + 2NaOH → Na~2~SO~3~ + H~2~O"
+        ],
+        "modelAnswer": "Indicative content: Na~2~O is ionic and basic: Na~2~O + H~2~O → 2NaOH (pH about 14), or Na~2~O + 2HCl → 2NaCl + H~2~O; The O^2−^ ion acts as a base (accepts protons); Al~2~O~3~ is amphoteric: Al~2~O~3~ + 6HCl → 2AlCl~3~ + 3H~2~O; and Al~2~O~3~ + 2NaOH + 3H~2~O → 2NaAl(OH)~4~; P~4~O~10~ is covalent and acidic: P~4~O~10~ + 6H~2~O → 4H~3~PO~4~ (or reacts with NaOH); SO~2~ is covalent and acidic: SO~2~ + H~2~O → H~2~SO~3~ (pH about 2–3), or SO~2~ + 2NaOH → Na~2~SO~3~ + H~2~O."
+       },
+       "print": {
+        "answerLines": 18
+       },
+       "stretch": "extended"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
