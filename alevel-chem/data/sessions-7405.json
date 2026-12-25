@@ -6377,6 +6377,6526 @@
      ]
     }
    ]
+  },
+  {
+   "n": 23,
+   "id": "S023",
+   "title": "Synthesis routes and overall yield",
+   "intro": "Coverage cycle starts. Synthesis questions link everything you know about organic reactions, so keep a reaction map beside you.",
+   "specCodes": [
+    "3.3.14",
+    "3.1.2"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "moles"
+   ],
+   "blocks": [
+    {
+     "blockId": "S023-main",
+     "kind": "main",
+     "title": "Plan the route",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S023-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.14"
+       ],
+       "marks": 1,
+       "prompt": "Which two-step route converts 1-bromopropane into propanoic acid?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Warm with NaOH(aq), then heat under reflux with acidified K~2~Cr~2~O~7~"
+        },
+        {
+         "id": "B",
+         "text": "Warm with ethanolic KOH, then heat with acidified K~2~Cr~2~O~7~",
+         "misconception": "Ethanolic KOH gives propene, which dichromate does not oxidise to the acid."
+        },
+        {
+         "id": "C",
+         "text": "React with KCN, then with NaBH~4~",
+         "misconception": "This gives a different product with four carbons."
+        },
+        {
+         "id": "D",
+         "text": "Warm with NaOH(aq), then distil with acidified K~2~Cr~2~O~7~",
+         "misconception": "Distilling gives propanal."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S023-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.14",
+        "3.3.3.1"
+       ],
+       "marks": 1,
+       "prompt": "Which reaction adds one carbon atom to a carbon chain?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Ester with sodium hydroxide",
+         "misconception": "Hydrolysis breaks the ester apart."
+        },
+        {
+         "id": "B",
+         "text": "Alcohol with acidified dichromate",
+         "misconception": "Oxidation keeps the chain length."
+        },
+        {
+         "id": "C",
+         "text": "Halogenoalkane with potassium cyanide"
+        },
+        {
+         "id": "D",
+         "text": "Alkene with steam",
+         "misconception": "Hydration keeps the chain length."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S023-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.14",
+        "3.3.11.1"
+       ],
+       "marks": 1,
+       "prompt": "Which route converts bromoethane into propylamine, CH~3~CH~2~CH~2~NH~2~?",
+       "options": [
+        {
+         "id": "A",
+         "text": "NaOH(aq), then ammonia",
+         "misconception": "Alcohols do not react with ammonia here."
+        },
+        {
+         "id": "B",
+         "text": "KCN in ethanol and water, then reduce with LiAlH~4~ (or H~2~ and a nickel catalyst)"
+        },
+        {
+         "id": "C",
+         "text": "Excess ammonia, then KCN",
+         "misconception": "Ammonia gives ethylamine, with only two carbons."
+        },
+        {
+         "id": "D",
+         "text": "KCN, then NaBH~4~",
+         "misconception": "NaBH~4~ does not reduce nitriles."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S023-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.14",
+        "3.3.10.2"
+       ],
+       "marks": 1,
+       "prompt": "Which reagents convert benzene into phenylethanone, C~6~H~5~COCH~3~?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Ethanoyl chloride with an AlCl~3~ catalyst"
+        },
+        {
+         "id": "B",
+         "text": "Chloroethane and NaOH",
+         "misconception": "Not on this route."
+        },
+        {
+         "id": "C",
+         "text": "Ethanol and concentrated sulfuric acid",
+         "misconception": "Not a reaction of benzene on this specification."
+        },
+        {
+         "id": "D",
+         "text": "Ethanoic acid with a nickel catalyst",
+         "misconception": "Not on this route."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S023-05",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.2.5",
+        "3.3.14"
+       ],
+       "marks": 1,
+       "prompt": "A three-step synthesis has yields of 80%, 65% and 90% for the three steps.\n\nCalculate the overall percentage yield.",
+       "answer": 46.8,
+       "unit": "%",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "0.80 × 0.65 × 0.90 × 100 = 46.8%",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "explanation": "Multiply the yields as decimals. Adding or averaging them is a common slip.",
+       "mathsStrand": "moles"
+      },
+      {
+       "taskId": "S023-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.14"
+       ],
+       "marks": 1,
+       "prompt": "Which reaction makes a new carbon–carbon bond?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Reduction of a ketone with NaBH~4~",
+         "misconception": "A C–H bond forms."
+        },
+        {
+         "id": "B",
+         "text": "Dehydration of an alcohol",
+         "misconception": "A C=C forms from an existing C–C."
+        },
+        {
+         "id": "C",
+         "text": "Alkaline hydrolysis of an ester",
+         "misconception": "Bonds to oxygen break; no C–C forms."
+        },
+        {
+         "id": "D",
+         "text": "Friedel–Crafts acylation of benzene"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S023-exam",
+     "kind": "exam",
+     "title": "Synthesis",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S023-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.14",
+        "3.3.4.2",
+        "3.3.5.2"
+       ],
+       "marks": 4,
+       "prompt": "Outline a two-step synthesis of propanone from propene. Give the reagents and conditions for each step and name the intermediate.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Step 1: steam with a phosphoric acid catalyst, about 300 °C and high pressure (or concentrated H~2~SO~4~ then water)",
+          "marks": 1
+         },
+         {
+          "text": "Intermediate: propan-2-ol (major product)",
+          "marks": 1
+         },
+         {
+          "text": "Step 2: acidified potassium dichromate(VI)",
+          "marks": 1
+         },
+         {
+          "text": "Heat (under reflux)",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "propan-1-ol as the intermediate"
+        ],
+        "modelAnswer": "Hydrate propene with steam over a phosphoric acid catalyst at about 300 °C and 7 MPa to give propan-2-ol, the major product because it comes from the secondary carbocation. Oxidise propan-2-ol by heating with acidified potassium dichromate(VI) to give propanone."
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "synthesis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "id": "S024",
+   "title": "NMR spectroscopy",
+   "intro": "Environments, chemical shifts, integration and splitting. Use the data sheet values, just as you will in the exam.",
+   "specCodes": [
+    "3.3.15",
+    "3.3.6"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S024-main",
+     "kind": "main",
+     "title": "Read the spectrum",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S024-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 1,
+       "prompt": "How many peaks are in the ^1^H NMR spectrum of propanone, CH~3~COCH~3~?",
+       "options": [
+        {
+         "id": "A",
+         "text": "6",
+         "misconception": "Count environments, not hydrogen atoms."
+        },
+        {
+         "id": "B",
+         "text": "3",
+         "misconception": "There are no other hydrogen atoms."
+        },
+        {
+         "id": "C",
+         "text": "2",
+         "misconception": "Both CH~3~ groups are in the same environment."
+        },
+        {
+         "id": "D",
+         "text": "1"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S024-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 1,
+       "prompt": "Which describes the ^1^H NMR spectrum of 2-chloropropane, (CH~3~)~2~CHCl?",
+       "options": [
+        {
+         "id": "A",
+         "text": "A doublet with integration 3 and a heptet with integration 1",
+         "misconception": "The two CH~3~ groups are equivalent, so the integration is 6."
+        },
+        {
+         "id": "B",
+         "text": "A triplet with integration 6 and a quartet with integration 1",
+         "misconception": "The CH~3~ groups have one neighbouring H, so they are a doublet."
+        },
+        {
+         "id": "C",
+         "text": "A doublet with integration 6 and a heptet with integration 1"
+        },
+        {
+         "id": "D",
+         "text": "A singlet with integration 7",
+         "misconception": "There are two environments."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S024-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 1,
+       "prompt": "A ^1^H NMR spectrum has a peak at δ 9.7. Which type of proton causes it?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The H of an alcohol, –OH",
+         "misconception": "Usually δ 1–5."
+        },
+        {
+         "id": "B",
+         "text": "H on a benzene ring",
+         "misconception": "Around δ 6.5–8.0."
+        },
+        {
+         "id": "C",
+         "text": "The H of an aldehyde group, –CHO"
+        },
+        {
+         "id": "D",
+         "text": "H on a carbon next to C=O, as in CH~3~CO–",
+         "misconception": "Around δ 2.1–2.6."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S024-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 1,
+       "prompt": "Why is CDCl~3~ used as a solvent for ^1^H NMR?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It makes the peaks split",
+         "misconception": "Splitting comes from neighbouring H on the sample."
+        },
+        {
+         "id": "B",
+         "text": "It has no ^1^H atoms, so it gives no peak in the spectrum"
+        },
+        {
+         "id": "C",
+         "text": "It is the reference standard",
+         "misconception": "TMS is the standard."
+        },
+        {
+         "id": "D",
+         "text": "It reacts with the sample",
+         "misconception": "Solvents must not react."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S024-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 1,
+       "prompt": "How many peaks are in the ^13^C NMR spectrum of 2-methylpropan-2-ol, (CH~3~)~3~COH?",
+       "options": [
+        {
+         "id": "A",
+         "text": "4",
+         "misconception": "The three CH~3~ carbons are equivalent."
+        },
+        {
+         "id": "B",
+         "text": "1",
+         "misconception": "The central carbon is different from the CH~3~ carbons."
+        },
+        {
+         "id": "C",
+         "text": "3",
+         "misconception": "Count carbon environments only."
+        },
+        {
+         "id": "D",
+         "text": "2"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S024-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 1,
+       "prompt": "A compound C~4~H~8~O~2~ has these ^1^H NMR peaks: δ 2.0 (singlet, 3H), δ 4.1 (quartet, 2H), δ 1.3 (triplet, 3H). Which compound is it?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Butanoic acid",
+         "misconception": "An acid would show a peak near δ 11."
+        },
+        {
+         "id": "B",
+         "text": "Methyl propanoate, CH~3~CH~2~COOCH~3~",
+         "misconception": "Its CH~2~ (next to C=O) would be near δ 2.3, and its singlet CH~3~ (on O) near δ 3.7."
+        },
+        {
+         "id": "C",
+         "text": "Propyl methanoate",
+         "misconception": "This would show a peak near δ 8 for HCOO–."
+        },
+        {
+         "id": "D",
+         "text": "Ethyl ethanoate, CH~3~COOCH~2~CH~3~"
+        }
+       ],
+       "answer": [
+        "D"
+       ],
+       "explanation": "The quartet at δ 4.1 is a CH~2~ bonded to O with a CH~3~ neighbour, so the ethyl group is on the oxygen."
+      }
+     ]
+    },
+    {
+     "blockId": "S024-exam",
+     "kind": "exam",
+     "title": "Six-mark answer",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S024-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.15",
+        "3.3.6.3",
+        "3.3.6.2"
+       ],
+       "marks": 6,
+       "prompt": "Compound X has the molecular formula C~3~H~6~O~2~.\n\nIts IR spectrum has a very broad absorption from 2500 to 3300 cm^−1^ and a strong absorption at 1715 cm^−1^.\n\nIts ^1^H NMR spectrum has three peaks: δ 11.7 (singlet, 1H), δ 2.4 (quartet, 2H) and δ 1.2 (triplet, 3H).\n\nUse all the evidence to identify X. Explain how each piece of evidence helps.",
+       "markScheme": {
+        "style": "levels",
+        "levels": [
+         {
+          "level": 3,
+          "minMarks": 5,
+          "maxMarks": 6,
+          "descriptor": "All stages covered and each explained in detail. The answer is coherent, uses the right technical terms and reaches a clear conclusion."
+         },
+         {
+          "level": 2,
+          "minMarks": 3,
+          "maxMarks": 4,
+          "descriptor": "All stages covered but one is not explained fully, or two stages covered in detail. Mostly coherent."
+         },
+         {
+          "level": 1,
+          "minMarks": 1,
+          "maxMarks": 2,
+          "descriptor": "Two stages covered with little detail, or one stage in detail. Some relevant chemistry, poorly linked."
+         }
+        ],
+        "indicative": [
+         "IR broad 2500–3300 cm^−1^: O–H of a carboxylic acid",
+         "IR 1715 cm^−1^: C=O",
+         "δ 11.7 singlet, 1H: COOH proton",
+         "δ 2.4 quartet, 2H: CH~2~ next to C=O with three neighbouring H (a CH~3~)",
+         "δ 1.2 triplet, 3H: CH~3~ with two neighbouring H (a CH~2~)",
+         "X is propanoic acid, CH~3~CH~2~COOH"
+        ],
+        "modelAnswer": "The broad IR absorption from 2500 to 3300 cm^−1^ is the O–H of a carboxylic acid and the 1715 cm^−1^ absorption is C=O, so X contains COOH. In the NMR, the singlet at δ 11.7 (1H) is the COOH proton. The quartet at δ 2.4 (2H) is a CH~2~ next to the C=O, split by three neighbouring H, and the triplet at δ 1.2 (3H) is a CH~3~ split by two neighbouring H: an ethyl group. X is propanoic acid, CH~3~CH~2~COOH, which fits C~3~H~6~O~2~."
+       },
+       "print": {
+        "answerLines": 18
+       },
+       "stretch": "extended"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "id": "S025",
+   "title": "Chromatography and amino acids",
+   "intro": "TLC, column and gas chromatography. Then required practical 12, which often turns up on Paper 3.",
+   "specCodes": [
+    "3.3.16",
+    "3.3.13"
+   ],
+   "practicalIds": [
+    12
+   ],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S025-main",
+     "kind": "main",
+     "title": "Separating mixtures",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S025-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.16"
+       ],
+       "marks": 1,
+       "prompt": "What decides how far a substance moves up a TLC plate?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Its relative affinity for the stationary phase and the mobile phase"
+        },
+        {
+         "id": "B",
+         "text": "Only its molecular mass",
+         "misconception": "Mass alone does not decide it."
+        },
+        {
+         "id": "C",
+         "text": "How much of it is spotted",
+         "misconception": "The amount changes the spot size, not R~f~."
+        },
+        {
+         "id": "D",
+         "text": "The length of the plate",
+         "misconception": "R~f~ is a ratio, so length cancels."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S025-02",
+       "type": "numeric",
+       "specCodes": [
+        "3.3.16"
+       ],
+       "marks": 1,
+       "prompt": "On a TLC plate, a spot moves 4.5 cm and the solvent front moves 7.5 cm from the origin. Calculate the R~f~ value.",
+       "answer": 0.6,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "4.5 ÷ 7.5 = 0.60",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "practicalId": 12
+      },
+      {
+       "taskId": "S025-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.16",
+        "3.3.13.1"
+       ],
+       "marks": 1,
+       "prompt": "Amino acids are separated by TLC. Why is the plate then sprayed with ninhydrin (or put under UV light)?",
+       "options": [
+        {
+         "id": "A",
+         "text": "To dry the plate",
+         "misconception": "Not its job."
+        },
+        {
+         "id": "B",
+         "text": "To measure the R~f~ values",
+         "misconception": "Measuring comes after locating the spots."
+        },
+        {
+         "id": "C",
+         "text": "Amino acids are colourless, so the spots must be made visible"
+        },
+        {
+         "id": "D",
+         "text": "To stop the solvent moving",
+         "misconception": "The plate is already out of the solvent."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S025-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.16"
+       ],
+       "marks": 1,
+       "prompt": "In gas chromatography, what is used to identify a component?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The colour of the peak",
+         "misconception": "Peaks have no colour."
+        },
+        {
+         "id": "B",
+         "text": "Its retention time, compared with a known sample under the same conditions"
+        },
+        {
+         "id": "C",
+         "text": "Its R~f~ value",
+         "misconception": "That is for TLC."
+        },
+        {
+         "id": "D",
+         "text": "The height of the peak only",
+         "misconception": "Peak area shows amount, not identity."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S025-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.16"
+       ],
+       "marks": 1,
+       "prompt": "Why is the origin line on a TLC plate drawn in pencil?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Ink reacts with silica",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "B",
+         "text": "Ink would dissolve in the solvent and move up the plate"
+        },
+        {
+         "id": "C",
+         "text": "Pencil absorbs the solvent",
+         "misconception": "Graphite does not move."
+        },
+        {
+         "id": "D",
+         "text": "Pencil is easier to see",
+         "misconception": "Not the reason."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "practicalId": 12
+      },
+      {
+       "taskId": "S025-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.13.2"
+       ],
+       "marks": 1,
+       "prompt": "Which conditions hydrolyse a protein into its amino acids?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Add Tollens' reagent",
+         "misconception": "That tests for aldehydes."
+        },
+        {
+         "id": "B",
+         "text": "Heat under reflux with 6 mol dm^−3^ hydrochloric acid for about 24 hours"
+        },
+        {
+         "id": "C",
+         "text": "Warm with dilute sodium chloride solution",
+         "misconception": "Too mild to break peptide links."
+        },
+        {
+         "id": "D",
+         "text": "Cool in ice with concentrated ammonia",
+         "misconception": "Not hydrolysis conditions."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S025-exam",
+     "kind": "exam",
+     "title": "Required practical 12",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S025-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.16"
+       ],
+       "marks": 5,
+       "prompt": "Describe how to use thin-layer chromatography to find the R~f~ value of a substance in a mixture.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Draw a pencil line about 1 cm from the bottom of the plate and spot the mixture on it with a capillary tube",
+          "marks": 1
+         },
+         {
+          "text": "Stand the plate in a beaker with solvent below the line, and cover with a lid",
+          "marks": 1
+         },
+         {
+          "text": "Remove the plate when the solvent is near the top and mark the solvent front",
+          "marks": 1
+         },
+         {
+          "text": "Dry the plate and locate the spots (UV light, iodine or a developing agent)",
+          "marks": 1
+         },
+         {
+          "text": "Measure the distance moved by the spot and by the solvent; R~f~ = spot distance ÷ solvent distance",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "solvent above the origin line",
+         "ink line"
+        ]
+       },
+       "print": {
+        "answerLines": 11
+       },
+       "practicalId": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "id": "S026",
+   "title": "Rate equations from experimental data",
+   "intro": "Initial-rates tables and clock reactions. Change one concentration at a time and see what the rate does.",
+   "specCodes": [
+    "3.1.9"
+   ],
+   "practicalIds": [
+    7
+   ],
+   "mathsStrands": [
+    "rate-eq"
+   ],
+   "blocks": [
+    {
+     "blockId": "S026-main",
+     "kind": "main",
+     "title": "Orders from data",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S026-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.9.2"
+       ],
+       "marks": 1,
+       "prompt": "Use the table. What is the order with respect to X?",
+       "options": [
+        {
+         "id": "A",
+         "text": "4",
+         "misconception": "The rate goes up by 4 = 2^2^."
+        },
+        {
+         "id": "B",
+         "text": "2"
+        },
+        {
+         "id": "C",
+         "text": "1",
+         "misconception": "Doubling [X] quadruples the rate."
+        },
+        {
+         "id": "D",
+         "text": "0",
+         "misconception": "The rate changes when [X] changes."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "stimulus": {
+        "table": {
+         "caption": "Initial rates for X + Y → products at 298 K",
+         "columns": [
+          "Experiment",
+          "[X] / mol dm^−3^",
+          "[Y] / mol dm^−3^",
+          "Initial rate / mol dm^−3^ s^−1^"
+         ],
+         "rows": [
+          [
+           "1",
+           "0.10",
+           "0.10",
+           "2.0 × 10^−4^"
+          ],
+          [
+           "2",
+           "0.20",
+           "0.10",
+           "8.0 × 10^−4^"
+          ],
+          [
+           "3",
+           "0.10",
+           "0.30",
+           "6.0 × 10^−4^"
+          ]
+         ]
+        }
+       },
+       "mathsStrand": "rate-eq"
+      },
+      {
+       "taskId": "S026-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.9.2"
+       ],
+       "marks": 1,
+       "prompt": "Use the table. What is the order with respect to Y?",
+       "options": [
+        {
+         "id": "A",
+         "text": "0",
+         "misconception": "The rate changes when [Y] changes."
+        },
+        {
+         "id": "B",
+         "text": "2",
+         "misconception": "That would make the rate go up nine times."
+        },
+        {
+         "id": "C",
+         "text": "1"
+        },
+        {
+         "id": "D",
+         "text": "3",
+         "misconception": "Tripling [Y] triples the rate: 3 = 3^1^."
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "stimulus": {
+        "table": {
+         "caption": "Initial rates for X + Y → products at 298 K",
+         "columns": [
+          "Experiment",
+          "[X] / mol dm^−3^",
+          "[Y] / mol dm^−3^",
+          "Initial rate / mol dm^−3^ s^−1^"
+         ],
+         "rows": [
+          [
+           "1",
+           "0.10",
+           "0.10",
+           "2.0 × 10^−4^"
+          ],
+          [
+           "2",
+           "0.20",
+           "0.10",
+           "8.0 × 10^−4^"
+          ],
+          [
+           "3",
+           "0.10",
+           "0.30",
+           "6.0 × 10^−4^"
+          ]
+         ]
+        }
+       },
+       "mathsStrand": "rate-eq"
+      },
+      {
+       "taskId": "S026-03",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.9.1"
+       ],
+       "marks": 2,
+       "prompt": "Use experiment 1 to calculate the rate constant, k. Units: mol^−2^ dm^6^ s^−1^",
+       "answer": 0.2,
+       "unit": "mol⁻² dm⁶ s⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "k = rate ÷ ([X]^2^[Y]) = 2.0 × 10^−4^ ÷ (0.10^2^ × 0.10)",
+         "marks": 1
+        },
+        {
+         "step": "= 0.20 mol^−2^ dm^6^ s^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "stimulus": {
+        "table": {
+         "caption": "Initial rates for X + Y → products at 298 K",
+         "columns": [
+          "Experiment",
+          "[X] / mol dm^−3^",
+          "[Y] / mol dm^−3^",
+          "Initial rate / mol dm^−3^ s^−1^"
+         ],
+         "rows": [
+          [
+           "1",
+           "0.10",
+           "0.10",
+           "2.0 × 10^−4^"
+          ],
+          [
+           "2",
+           "0.20",
+           "0.10",
+           "8.0 × 10^−4^"
+          ],
+          [
+           "3",
+           "0.10",
+           "0.30",
+           "6.0 × 10^−4^"
+          ]
+         ]
+        }
+       },
+       "mathsStrand": "rate-eq"
+      },
+      {
+       "taskId": "S026-04",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.9.1"
+       ],
+       "marks": 2,
+       "prompt": "Calculate the initial rate when [X] = 0.30 mol dm^−3^ and [Y] = 0.20 mol dm^−3^.",
+       "answer": 0.0036,
+       "unit": "mol dm⁻³ s⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "rate = 0.20 × 0.30^2^ × 0.20",
+         "marks": 1
+        },
+        {
+         "step": "= 3.6 × 10^−3^ mol dm^−3^ s^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "stimulus": {
+        "table": {
+         "caption": "Initial rates for X + Y → products at 298 K",
+         "columns": [
+          "Experiment",
+          "[X] / mol dm^−3^",
+          "[Y] / mol dm^−3^",
+          "Initial rate / mol dm^−3^ s^−1^"
+         ],
+         "rows": [
+          [
+           "1",
+           "0.10",
+           "0.10",
+           "2.0 × 10^−4^"
+          ],
+          [
+           "2",
+           "0.20",
+           "0.10",
+           "8.0 × 10^−4^"
+          ],
+          [
+           "3",
+           "0.10",
+           "0.30",
+           "6.0 × 10^−4^"
+          ]
+         ]
+        }
+       },
+       "mathsStrand": "rate-eq"
+      },
+      {
+       "taskId": "S026-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.9.2"
+       ],
+       "marks": 1,
+       "prompt": "In a clock reaction, t is the time for a colour change to appear. Which quantity is proportional to the initial rate?",
+       "options": [
+        {
+         "id": "A",
+         "text": "t",
+         "misconception": "A faster reaction gives a shorter time."
+        },
+        {
+         "id": "B",
+         "text": "t^2^",
+         "misconception": "Not proportional."
+        },
+        {
+         "id": "C",
+         "text": "1/t"
+        },
+        {
+         "id": "D",
+         "text": "ln t",
+         "misconception": "Not proportional."
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "practicalId": 7
+      },
+      {
+       "taskId": "S026-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.9.2"
+       ],
+       "marks": 1,
+       "prompt": "How is the initial rate found from a graph of concentration against time?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Find the area under the curve",
+         "misconception": "Not a rate."
+        },
+        {
+         "id": "B",
+         "text": "Divide the final concentration by the total time",
+         "misconception": "That is a mean rate."
+        },
+        {
+         "id": "C",
+         "text": "Read the concentration at t = 0",
+         "misconception": "That is the starting concentration, not a rate."
+        },
+        {
+         "id": "D",
+         "text": "Draw a tangent to the curve at t = 0 and find its gradient"
+        }
+       ],
+       "answer": [
+        "D"
+       ],
+       "mathsStrand": "rate-eq"
+      }
+     ]
+    },
+    {
+     "blockId": "S026-exam",
+     "kind": "exam",
+     "title": "Required practical 7",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S026-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.9.2"
+       ],
+       "marks": 4,
+       "prompt": "Describe how you could use an iodine clock reaction to find the order of reaction with respect to iodide ions.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Change the concentration of iodide in each run (dilute with water to keep the total volume the same) and keep everything else constant",
+          "marks": 1
+         },
+         {
+          "text": "Add the same small amount of sodium thiosulfate and some starch to each mixture",
+          "marks": 1
+         },
+         {
+          "text": "Time how long it takes for the blue-black colour to appear",
+          "marks": 1
+         },
+         {
+          "text": "Plot 1/t (rate) against [I^−^]: a straight line through the origin shows first order (or use a log graph)",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "change the volume without topping up with water"
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "practicalId": 7,
+       "mathsStrand": "rate-eq"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "id": "S027",
+   "title": "Electrochemical cells",
+   "intro": "Cell diagrams, EMF and what happens when you change the conditions. Then required practical 8.",
+   "specCodes": [
+    "3.1.11"
+   ],
+   "practicalIds": [
+    8
+   ],
+   "mathsStrands": [
+    "electrode"
+   ],
+   "blocks": [
+    {
+     "blockId": "S027-main",
+     "kind": "main",
+     "title": "Cells and EMF",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S027-01",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 1,
+       "prompt": "Calculate the EMF of a cell made from these half-cells.\n\nCl~2~ + 2e^−^ ⇌ 2Cl^−^  E° = +1.36 V\nFe^3+^ + e^−^ ⇌ Fe^2+^  E° = +0.77 V",
+       "answer": 0.59,
+       "unit": "V",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "1.36 − 0.77 = 0.59 V",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "electrode"
+      },
+      {
+       "taskId": "S027-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 1,
+       "prompt": "Which is the conventional representation of a zinc–copper cell?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Cu(s) | Cu^2+^(aq) || Zn^2+^(aq) | Zn(s)",
+         "misconception": "The more negative electrode goes on the left."
+        },
+        {
+         "id": "B",
+         "text": "Zn^2+^(aq) | Zn(s) || Cu(s) | Cu^2+^(aq)",
+         "misconception": "The order within each half-cell is wrong."
+        },
+        {
+         "id": "C",
+         "text": "Zn(s) || Cu(s)",
+         "misconception": "Both solutions must be shown."
+        },
+        {
+         "id": "D",
+         "text": "Zn(s) | Zn^2+^(aq) || Cu^2+^(aq) | Cu(s)"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S027-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 1,
+       "prompt": "In the zinc–copper cell, which way do electrons flow in the external circuit?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Through the salt bridge",
+         "misconception": "Ions move in the salt bridge, not electrons."
+        },
+        {
+         "id": "B",
+         "text": "From copper to zinc",
+         "misconception": "Zinc is oxidised and releases electrons."
+        },
+        {
+         "id": "C",
+         "text": "From zinc to copper"
+        },
+        {
+         "id": "D",
+         "text": "They do not flow",
+         "misconception": "The cell gives a current."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S027-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 1,
+       "prompt": "Which electrode is used in a half-cell of Fe^3+^(aq) and Fe^2+^(aq)?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Graphite only",
+         "misconception": "Platinum is the standard choice."
+        },
+        {
+         "id": "B",
+         "text": "Copper",
+         "misconception": "Copper would react."
+        },
+        {
+         "id": "C",
+         "text": "Iron",
+         "misconception": "Iron metal would react with Fe^3+^."
+        },
+        {
+         "id": "D",
+         "text": "Platinum"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S027-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 1,
+       "prompt": "What happens to the electrode potential of a Cu^2+^/Cu half-cell if [Cu^2+^] is increased?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It does not change",
+         "misconception": "Concentration affects the potential."
+        },
+        {
+         "id": "B",
+         "text": "It becomes more negative",
+         "misconception": "The equilibrium Cu^2+^ + 2e^−^ ⇌ Cu moves to the right."
+        },
+        {
+         "id": "C",
+         "text": "It becomes zero",
+         "misconception": "Not possible here."
+        },
+        {
+         "id": "D",
+         "text": "It becomes more positive"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S027-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.11.2"
+       ],
+       "marks": 1,
+       "prompt": "Why can some cells be recharged?",
+       "options": [
+        {
+         "id": "A",
+         "text": "They contain more electrolyte",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "B",
+         "text": "Their electrodes do not react",
+         "misconception": "The electrodes do react."
+        },
+        {
+         "id": "C",
+         "text": "They use a fuel supplied from outside",
+         "misconception": "That describes a fuel cell."
+        },
+        {
+         "id": "D",
+         "text": "The cell reactions can be reversed by applying an external current"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S027-exam",
+     "kind": "exam",
+     "title": "Required practical 8",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S027-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 4,
+       "prompt": "Describe how to set up a zinc–copper cell and measure its EMF accurately.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Clean the metal strips with emery paper",
+          "marks": 1
+         },
+         {
+          "text": "Dip them in 1.00 mol dm^−3^ solutions of their ions (ZnSO~4~ and CuSO~4~)",
+          "marks": 1
+         },
+         {
+          "text": "Connect the solutions with a salt bridge of filter paper soaked in saturated KNO~3~",
+          "marks": 1
+         },
+         {
+          "text": "Connect the metals to a high-resistance voltmeter and read the EMF (at 298 K)",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "salt bridge of KCl with silver ions present",
+         "ammeter"
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "practicalId": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "id": "S028",
+   "title": "Lattice enthalpy, entropy and polarity",
+   "intro": "Thermodynamics and bonding together. Both rely on charge, size and how particles are arranged.",
+   "specCodes": [
+    "3.1.8",
+    "3.1.3"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "thermo"
+   ],
+   "blocks": [
+    {
+     "blockId": "S028-main",
+     "kind": "main",
+     "title": "Energy and bonding",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S028-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.8.1"
+       ],
+       "marks": 1,
+       "prompt": "Why is the lattice enthalpy of formation of MgO much more exothermic than that of NaF?",
+       "options": [
+        {
+         "id": "A",
+         "text": "MgO is covalent",
+         "misconception": "Both are ionic."
+        },
+        {
+         "id": "B",
+         "text": "Mg^2+^ and O^2−^ have larger charges than Na^+^ and F^−^"
+        },
+        {
+         "id": "C",
+         "text": "MgO has more ions per formula",
+         "misconception": "Both have two ions per formula."
+        },
+        {
+         "id": "D",
+         "text": "MgO has larger ions",
+         "misconception": "The ions are similar in size."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S028-02",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.8.1"
+       ],
+       "marks": 3,
+       "prompt": "Calculate the enthalpy of formation of MgCl~2~ (kJ mol^−1^).\n\nAtomisation of Mg +148; first IE of Mg +738; second IE of Mg +1451; atomisation of chlorine (½Cl~2~ → Cl) +122; electron affinity of Cl −349; lattice formation of MgCl~2~ −2526",
+       "answer": -643,
+       "unit": "kJ mol⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "two Cl atoms: 2 × 122 = 244 and 2 × (−349) = −698",
+         "marks": 1
+        },
+        {
+         "step": "Δ~f~H = 148 + 738 + 1451 + 244 − 698 − 2526",
+         "marks": 1
+        },
+        {
+         "step": "= −643 kJ mol^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "thermo"
+      },
+      {
+       "taskId": "S028-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.8.2"
+       ],
+       "marks": 1,
+       "prompt": "What is the sign of ΔS when water boils?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Positive"
+        },
+        {
+         "id": "B",
+         "text": "Zero",
+         "misconception": "The state changes."
+        },
+        {
+         "id": "C",
+         "text": "It depends on the pressure",
+         "misconception": "It is positive at any pressure."
+        },
+        {
+         "id": "D",
+         "text": "Negative",
+         "misconception": "A gas is much more disordered than a liquid."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S028-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.8.2"
+       ],
+       "marks": 1,
+       "prompt": "A graph of ΔG against T is a straight line. What is its gradient?",
+       "options": [
+        {
+         "id": "A",
+         "text": "ΔH",
+         "misconception": "ΔH is the intercept."
+        },
+        {
+         "id": "B",
+         "text": "−ΔS"
+        },
+        {
+         "id": "C",
+         "text": "−ΔH",
+         "misconception": "Not the gradient."
+        },
+        {
+         "id": "D",
+         "text": "ΔS",
+         "misconception": "ΔG = ΔH − TΔS, so the gradient is −ΔS."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "mathsStrand": "thermo"
+      },
+      {
+       "taskId": "S028-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.3.6"
+       ],
+       "marks": 1,
+       "prompt": "Which molecule has polar bonds but no overall dipole?",
+       "options": [
+        {
+         "id": "A",
+         "text": "CO~2~"
+        },
+        {
+         "id": "B",
+         "text": "NH~3~",
+         "misconception": "Pyramidal, so the dipoles do not cancel."
+        },
+        {
+         "id": "C",
+         "text": "HCl",
+         "misconception": "One polar bond and nothing to cancel it."
+        },
+        {
+         "id": "D",
+         "text": "H~2~O",
+         "misconception": "Bent, so the dipoles do not cancel."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S028-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.3.2"
+       ],
+       "marks": 1,
+       "prompt": "Which species contains a co-ordinate (dative covalent) bond?",
+       "options": [
+        {
+         "id": "A",
+         "text": "H~2~O",
+         "misconception": "No dative bond."
+        },
+        {
+         "id": "B",
+         "text": "NH~4~^+^"
+        },
+        {
+         "id": "C",
+         "text": "NaCl",
+         "misconception": "Ionic."
+        },
+        {
+         "id": "D",
+         "text": "CH~4~",
+         "misconception": "All its bonds are ordinary covalent bonds."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S028-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S028-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.8.2"
+       ],
+       "marks": 3,
+       "prompt": "A reaction has ΔH negative and ΔS negative. Explain why it is feasible only at low temperatures.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "A reaction is feasible when ΔG ≤ 0, with ΔG = ΔH − TΔS",
+          "marks": 1
+         },
+         {
+          "text": "With ΔS negative, −TΔS is positive and grows as T increases",
+          "marks": 1
+         },
+         {
+          "text": "At low T, the negative ΔH outweighs −TΔS; above T = ΔH/ΔS, ΔG becomes positive",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "stretch": "explain",
+       "mathsStrand": "thermo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "id": "S029",
+   "title": "K~c~ and K~p~ calculations",
+   "intro": "Both equilibrium constants in one session. Watch the volume for K~c~ and the mole fractions for K~p~.",
+   "specCodes": [
+    "3.1.6",
+    "3.1.10"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "kc-kp"
+   ],
+   "blocks": [
+    {
+     "blockId": "S029-main",
+     "kind": "main",
+     "title": "Equilibrium constants",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S029-01",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.6.2"
+       ],
+       "marks": 3,
+       "prompt": "PCl~5~(g) ⇌ PCl~3~(g) + Cl~2~(g)\n\nA 2.00 dm^3^ flask contains 0.0400 mol PCl~5~, 0.100 mol PCl~3~ and 0.100 mol Cl~2~ at equilibrium. Calculate K~c~ in mol dm^−3^.",
+       "answer": 0.125,
+       "unit": "mol dm⁻³",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "concentrations: PCl~5~ 0.0200, PCl~3~ 0.0500, Cl~2~ 0.0500 mol dm^−3^",
+         "marks": 1
+        },
+        {
+         "step": "K~c~ = [PCl~3~][Cl~2~] ÷ [PCl~5~]",
+         "marks": 1
+        },
+        {
+         "step": "= 0.0500^2^ ÷ 0.0200 = 0.125 mol dm^−3^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "kc-kp"
+      },
+      {
+       "taskId": "S029-02",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.10"
+       ],
+       "marks": 2,
+       "prompt": "2SO~2~(g) + O~2~(g) ⇌ 2SO~3~(g)\n\nAt equilibrium the partial pressures are SO~2~ 0.10 MPa, O~2~ 0.050 MPa and SO~3~ 0.85 MPa. Calculate K~p~ in MPa^−1^.",
+       "answer": 1445,
+       "unit": "MPa⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "K~p~ = p(SO~3~)^2^ ÷ [p(SO~2~)^2^ × p(O~2~)]",
+         "marks": 1
+        },
+        {
+         "step": "= 0.85^2^ ÷ (0.10^2^ × 0.050) = 1.4 × 10^3^ MPa^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "kc-kp"
+      },
+      {
+       "taskId": "S029-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.10"
+       ],
+       "marks": 1,
+       "prompt": "What is the mole fraction of a gas in a mixture?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Partial pressure × total pressure",
+         "misconception": "Partial pressure = mole fraction × total pressure."
+        },
+        {
+         "id": "B",
+         "text": "Moles of that gas ÷ total moles of gas"
+        },
+        {
+         "id": "C",
+         "text": "Moles of that gas ÷ volume",
+         "misconception": "That is a concentration."
+        },
+        {
+         "id": "D",
+         "text": "Mass of that gas ÷ total mass",
+         "misconception": "Use moles, not mass."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "mathsStrand": "kc-kp"
+      },
+      {
+       "taskId": "S029-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.10"
+       ],
+       "marks": 1,
+       "prompt": "More oxygen is added to the equilibrium in question 2 at constant temperature. What happens to K~p~?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It increases",
+         "misconception": "Only temperature changes K~p~."
+        },
+        {
+         "id": "B",
+         "text": "It decreases",
+         "misconception": "The position moves, but K~p~ stays the same."
+        },
+        {
+         "id": "C",
+         "text": "It doubles",
+         "misconception": "K~p~ does not depend on the amounts."
+        },
+        {
+         "id": "D",
+         "text": "It does not change"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S029-05",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.10"
+       ],
+       "marks": 1,
+       "prompt": "A gas has a mole fraction of 0.36 in a mixture at a total pressure of 250 kPa. Calculate its partial pressure.",
+       "answer": 90,
+       "unit": "kPa",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "0.36 × 250 = 90 kPa",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "kc-kp"
+      },
+      {
+       "taskId": "S029-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.6.2"
+       ],
+       "marks": 1,
+       "prompt": "For A ⇌ B, K~c~ = 4.0. What is K~c~ for B ⇌ A at the same temperature?",
+       "options": [
+        {
+         "id": "A",
+         "text": "−4.0",
+         "misconception": "K is never negative."
+        },
+        {
+         "id": "B",
+         "text": "4.0",
+         "misconception": "Reversing the equation inverts the expression."
+        },
+        {
+         "id": "C",
+         "text": "0.25"
+        },
+        {
+         "id": "D",
+         "text": "16",
+         "misconception": "That would be for 2A ⇌ 2B."
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "mathsStrand": "kc-kp"
+      }
+     ]
+    },
+    {
+     "blockId": "S029-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S029-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.10",
+        "3.1.6.1"
+       ],
+       "marks": 4,
+       "prompt": "N~2~O~4~(g) ⇌ 2NO~2~(g)   ΔH = +58 kJ mol^−1^\n\nExplain the effect on the yield of NO~2~ and on K~p~ of (i) increasing the total pressure and (ii) increasing the temperature.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "(i) Yield of NO~2~ decreases: equilibrium moves left, to fewer moles of gas",
+          "marks": 1
+         },
+         {
+          "text": "(i) K~p~ does not change: it only depends on temperature",
+          "marks": 1
+         },
+         {
+          "text": "(ii) Yield of NO~2~ increases: equilibrium moves in the endothermic (forward) direction",
+          "marks": 1
+         },
+         {
+          "text": "(ii) K~p~ increases",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "id": "S030",
+   "title": "Mechanisms I: radicals, substitution, elimination and addition",
+   "intro": "The AS mechanisms, because they come up again in A2 questions. Every arrow starts at a lone pair or a bond.",
+   "specCodes": [
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.4"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S030-main",
+     "kind": "main",
+     "title": "Mechanism facts",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S030-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.1.2"
+       ],
+       "marks": 1,
+       "prompt": "What is an electrophile?",
+       "options": [
+        {
+         "id": "A",
+         "text": "An electron pair acceptor"
+        },
+        {
+         "id": "B",
+         "text": "A species with an unpaired electron",
+         "misconception": "That is a radical."
+        },
+        {
+         "id": "C",
+         "text": "A negative ion",
+         "misconception": "Electrophiles are often positive or δ+."
+        },
+        {
+         "id": "D",
+         "text": "An electron pair donor",
+         "misconception": "That is a nucleophile."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S030-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.1.2"
+       ],
+       "marks": 1,
+       "prompt": "What happens in heterolytic fission?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Each atom takes one electron, forming radicals",
+         "misconception": "That is homolytic fission."
+        },
+        {
+         "id": "B",
+         "text": "Both electrons in the bond go to one atom, forming ions"
+        },
+        {
+         "id": "C",
+         "text": "Electrons are shared more equally",
+         "misconception": "Not fission."
+        },
+        {
+         "id": "D",
+         "text": "The bond becomes a double bond",
+         "misconception": "Not fission."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S030-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.4.2"
+       ],
+       "marks": 1,
+       "prompt": "In the reaction of bromine with ethene, why does the Br~2~ molecule act as an electrophile?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The high electron density of the C=C bond induces a dipole in Br~2~"
+        },
+        {
+         "id": "B",
+         "text": "Ethene donates a proton",
+         "misconception": "Not the explanation."
+        },
+        {
+         "id": "C",
+         "text": "Bromine is permanently polar",
+         "misconception": "Br~2~ has no permanent dipole."
+        },
+        {
+         "id": "D",
+         "text": "Bromine forms Br^−^ ions in water",
+         "misconception": "Not the explanation."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S030-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.2.4"
+       ],
+       "marks": 1,
+       "prompt": "Ethane reacts with chlorine in UV light. Which product shows that termination steps happen?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Chloroethane",
+         "misconception": "Formed in propagation."
+        },
+        {
+         "id": "B",
+         "text": "Dichloroethane",
+         "misconception": "Formed by further substitution."
+        },
+        {
+         "id": "C",
+         "text": "Butane"
+        },
+        {
+         "id": "D",
+         "text": "Hydrogen chloride",
+         "misconception": "Formed in propagation."
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "explanation": "Two ethyl radicals joining give butane."
+      },
+      {
+       "taskId": "S030-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.3.2"
+       ],
+       "marks": 1,
+       "prompt": "What is the role of hydroxide ions in the elimination of HBr from 2-bromopropane?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Catalyst",
+         "misconception": "It is used up."
+        },
+        {
+         "id": "B",
+         "text": "Base"
+        },
+        {
+         "id": "C",
+         "text": "Oxidising agent",
+         "misconception": "No redox happens."
+        },
+        {
+         "id": "D",
+         "text": "Nucleophile",
+         "misconception": "In elimination the OH^−^ removes an H^+^."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S030-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.4.2"
+       ],
+       "marks": 1,
+       "prompt": "Ethene reacts with concentrated sulfuric acid, then the product is warmed with water. Which intermediate forms first?",
+       "options": [
+        {
+         "id": "A",
+         "text": "An ethyl radical",
+         "misconception": "This is an ionic mechanism."
+        },
+        {
+         "id": "B",
+         "text": "A carbocation, CH~3~CH~2~^+^"
+        },
+        {
+         "id": "C",
+         "text": "Ethanol",
+         "misconception": "Ethanol is the final product."
+        },
+        {
+         "id": "D",
+         "text": "A carbanion",
+         "misconception": "The C=C attacks H^+^, so the carbon becomes positive."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S030-exam",
+     "kind": "exam",
+     "title": "Six-mark answer",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S030-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.3.1",
+        "3.3.3.2",
+        "3.3.1.2"
+       ],
+       "marks": 6,
+       "prompt": "2-bromopropane reacts with sodium hydroxide in two different ways depending on the conditions.\n\nCompare the two reactions. For each, give the conditions, the type of mechanism, the role of the hydroxide ion and the organic product, and describe the curly arrows.",
+       "markScheme": {
+        "style": "levels",
+        "levels": [
+         {
+          "level": 3,
+          "minMarks": 5,
+          "maxMarks": 6,
+          "descriptor": "All stages covered and each explained in detail. The answer is coherent, uses the right technical terms and reaches a clear conclusion."
+         },
+         {
+          "level": 2,
+          "minMarks": 3,
+          "maxMarks": 4,
+          "descriptor": "All stages covered but one is not explained fully, or two stages covered in detail. Mostly coherent."
+         },
+         {
+          "level": 1,
+          "minMarks": 1,
+          "maxMarks": 2,
+          "descriptor": "Two stages covered with little detail, or one stage in detail. Some relevant chemistry, poorly linked."
+         }
+        ],
+        "indicative": [
+         "Aqueous NaOH, warm: nucleophilic substitution",
+         "OH^−^ acts as a nucleophile; arrow from its lone pair to the δ+ carbon; C–Br bond arrow to Br",
+         "Product: propan-2-ol",
+         "Ethanolic KOH/NaOH, hot: elimination",
+         "OH^−^ acts as a base; arrow from its lone pair to an H on the carbon next to C–Br; C–H bond electrons form C=C; C–Br breaks",
+         "Product: propene (and water and Br^−^)"
+        ],
+        "modelAnswer": "Indicative content: Aqueous NaOH, warm: nucleophilic substitution; OH^−^ acts as a nucleophile; arrow from its lone pair to the δ+ carbon; C–Br bond arrow to Br; Product: propan-2-ol; Ethanolic KOH/NaOH, hot: elimination; OH^−^ acts as a base; arrow from its lone pair to an H on the carbon next to C–Br; C–H bond electrons form C=C; C–Br breaks; Product: propene (and water and Br^−^)."
+       },
+       "print": {
+        "answerLines": 18
+       },
+       "stretch": "mechanism"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "id": "S031",
+   "title": "Mechanisms II: carbonyls, acylation and arenes",
+   "intro": "The A2 mechanisms. Addition–elimination is the one most often drawn badly, so practise it.",
+   "specCodes": [
+    "3.3.8",
+    "3.3.9",
+    "3.3.10"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S031-main",
+     "kind": "main",
+     "title": "Mechanism facts",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S031-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.9.2"
+       ],
+       "marks": 1,
+       "prompt": "What shape is the carbon at the centre of the intermediate in nucleophilic addition–elimination?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Trigonal planar",
+         "misconception": "That is the acyl chloride before attack."
+        },
+        {
+         "id": "B",
+         "text": "Tetrahedral"
+        },
+        {
+         "id": "C",
+         "text": "Octahedral",
+         "misconception": "Carbon has four groups here."
+        },
+        {
+         "id": "D",
+         "text": "Linear",
+         "misconception": "Not possible with four groups."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S031-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.9.2"
+       ],
+       "marks": 1,
+       "prompt": "Why are acyl chlorides more reactive towards nucleophiles than carboxylic acids?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Acyl chlorides have no C=O",
+         "misconception": "They do."
+        },
+        {
+         "id": "B",
+         "text": "Chlorine is a nucleophile",
+         "misconception": "Chlorine is the leaving group here."
+        },
+        {
+         "id": "C",
+         "text": "Carboxylic acids are gases",
+         "misconception": "They are not."
+        },
+        {
+         "id": "D",
+         "text": "The carbonyl carbon is more δ+ (bonded to O and Cl) and Cl^−^ is a good leaving group"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S031-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.8"
+       ],
+       "marks": 1,
+       "prompt": "In nucleophilic addition to a C=O group, why does the nucleophile attack the carbon atom?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Oxygen is more electronegative, so the carbon is δ+"
+        },
+        {
+         "id": "B",
+         "text": "Oxygen is δ+",
+         "misconception": "Oxygen is δ−."
+        },
+        {
+         "id": "C",
+         "text": "Carbon has a lone pair",
+         "misconception": "It does not."
+        },
+        {
+         "id": "D",
+         "text": "The carbon is a radical",
+         "misconception": "It is not."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S031-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.10.2"
+       ],
+       "marks": 1,
+       "prompt": "How is the AlCl~3~ catalyst regenerated in Friedel–Crafts acylation?",
+       "options": [
+        {
+         "id": "A",
+         "text": "AlCl~3~ is never used",
+         "misconception": "It reacts with the acyl chloride first."
+        },
+        {
+         "id": "B",
+         "text": "Cl^−^ + Al^3+^ → AlCl~3~",
+         "misconception": "Not the equation used."
+        },
+        {
+         "id": "C",
+         "text": "By adding water",
+         "misconception": "Water destroys it."
+        },
+        {
+         "id": "D",
+         "text": "H^+^ + AlCl~4~^−^ → AlCl~3~ + HCl"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S031-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.9.2"
+       ],
+       "marks": 1,
+       "prompt": "What is seen when ethanoyl chloride is added to water?",
+       "options": [
+        {
+         "id": "A",
+         "text": "No reaction",
+         "misconception": "It reacts vigorously."
+        },
+        {
+         "id": "B",
+         "text": "A silver mirror",
+         "misconception": "That is Tollens'."
+        },
+        {
+         "id": "C",
+         "text": "A white precipitate",
+         "misconception": "No solid forms."
+        },
+        {
+         "id": "D",
+         "text": "Steamy (misty) fumes of HCl and the reaction gets hot"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S031-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.9.2"
+       ],
+       "marks": 1,
+       "prompt": "What is the product of propanoyl chloride and ethanol?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Propyl ethanoate",
+         "misconception": "The acyl part comes from propanoyl chloride."
+        },
+        {
+         "id": "B",
+         "text": "Propanamide",
+         "misconception": "That forms with ammonia."
+        },
+        {
+         "id": "C",
+         "text": "Ethyl propanoate"
+        },
+        {
+         "id": "D",
+         "text": "Propanoic acid",
+         "misconception": "That forms with water."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S031-exam",
+     "kind": "exam",
+     "title": "Curly arrows",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S031-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.9.2",
+        "3.3.11.3"
+       ],
+       "marks": 5,
+       "prompt": "Name and outline the mechanism for the reaction of ethanoyl chloride with methylamine, CH~3~NH~2~.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Nucleophilic addition–elimination",
+          "marks": 1
+         },
+         {
+          "text": "Curly arrow from the lone pair on N to the δ+ carbonyl carbon, and from the C=O bond to O",
+          "marks": 1
+         },
+         {
+          "text": "Tetrahedral intermediate with O^−^ and N^+^H~2~CH~3~",
+          "marks": 1
+         },
+         {
+          "text": "Curly arrow from O^−^ reforming C=O, and from the C–Cl bond to Cl",
+          "marks": 1
+         },
+         {
+          "text": "Removal of H^+^ from N (by Cl^−^ or a second methylamine) to give N-methylethanamide",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "nucleophilic substitution"
+        ]
+       },
+       "print": {
+        "answerLines": 11
+       },
+       "stretch": "mechanism"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "id": "S032",
+   "title": "Periodicity, Group 2 and the halogens",
+   "intro": "Year 12 inorganic for Paper 1. Explain trends with nuclear charge, shielding and distance.",
+   "specCodes": [
+    "3.2.1",
+    "3.2.2",
+    "3.2.3"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S032-main",
+     "kind": "main",
+     "title": "Trends",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S032-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.1.2"
+       ],
+       "marks": 1,
+       "prompt": "Why does atomic radius decrease across Period 3?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Nuclear charge increases while shielding stays about the same"
+        },
+        {
+         "id": "B",
+         "text": "Shielding increases",
+         "misconception": "Electrons are added to the same shell."
+        },
+        {
+         "id": "C",
+         "text": "The number of shells increases",
+         "misconception": "The shells stay the same across a period."
+        },
+        {
+         "id": "D",
+         "text": "Atoms lose electrons",
+         "misconception": "Not the reason."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S032-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.1.2"
+       ],
+       "marks": 1,
+       "prompt": "Why is the first ionisation energy of sulfur lower than that of phosphorus?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The electron is removed from 3s",
+         "misconception": "It comes from 3p."
+        },
+        {
+         "id": "B",
+         "text": "In sulfur, two electrons share a 3p orbital and repel each other"
+        },
+        {
+         "id": "C",
+         "text": "Sulfur has an extra shell",
+         "misconception": "Both are in Period 3."
+        },
+        {
+         "id": "D",
+         "text": "Sulfur has a lower nuclear charge",
+         "misconception": "Sulfur has one more proton."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S032-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.2"
+       ],
+       "marks": 1,
+       "prompt": "Which use of a Group 2 compound is correct?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Magnesium hydroxide is used in X-ray meals",
+         "misconception": "It is an antacid."
+        },
+        {
+         "id": "B",
+         "text": "Calcium hydroxide is used to make titanium",
+         "misconception": "Magnesium is used."
+        },
+        {
+         "id": "C",
+         "text": "Barium sulfate neutralises stomach acid",
+         "misconception": "BaSO~4~ is used in X-ray meals because it is insoluble."
+        },
+        {
+         "id": "D",
+         "text": "Calcium oxide or carbonate removes SO~2~ from flue gases"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S032-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.3.1"
+       ],
+       "marks": 1,
+       "prompt": "How does electronegativity change down Group 7?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It increases",
+         "misconception": "The bonding electrons are further from the nucleus."
+        },
+        {
+         "id": "B",
+         "text": "It stays the same",
+         "misconception": "It changes."
+        },
+        {
+         "id": "C",
+         "text": "It increases, then decreases",
+         "misconception": "It falls steadily."
+        },
+        {
+         "id": "D",
+         "text": "It decreases"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S032-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.3.2"
+       ],
+       "marks": 1,
+       "prompt": "Why is chlorine added to drinking water, even though it is toxic?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It kills bacteria, and the benefit outweighs the small risk at low concentration"
+        },
+        {
+         "id": "B",
+         "text": "It makes the water taste better",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "C",
+         "text": "It removes calcium ions",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "D",
+         "text": "It is not toxic at all",
+         "misconception": "It is toxic in larger amounts."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "explanation": "Cl~2~ + H~2~O ⇌ HCl + HClO. Chloric(I) acid, HClO, kills the bacteria."
+      },
+      {
+       "taskId": "S032-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.2"
+       ],
+       "marks": 1,
+       "prompt": "Which Group 2 sulfate is the least soluble?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Magnesium sulfate",
+         "misconception": "Sulfate solubility decreases down the group."
+        },
+        {
+         "id": "B",
+         "text": "Barium sulfate"
+        },
+        {
+         "id": "C",
+         "text": "Calcium sulfate",
+         "misconception": "Barium sulfate is less soluble."
+        },
+        {
+         "id": "D",
+         "text": "Strontium sulfate",
+         "misconception": "Barium sulfate is less soluble."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S032-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S032-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.2.1.2",
+        "3.1.3.3"
+       ],
+       "marks": 4,
+       "prompt": "Explain why the melting point increases from sodium to magnesium to aluminium.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "All three have metallic bonding",
+          "marks": 1
+         },
+         {
+          "text": "The number of delocalised electrons per atom increases (1, 2, 3)",
+          "marks": 1
+         },
+         {
+          "text": "The charge on the metal ion increases and the ions get smaller",
+          "marks": 1
+         },
+         {
+          "text": "So the attraction between the ions and the delocalised electrons gets stronger, needing more energy to overcome",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "intermolecular forces",
+         "ionic bonding"
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "id": "S033",
+   "title": "Electron configurations and shapes",
+   "intro": "Electron configurations, ionisation energies and electron-pair repulsion. These are dependable marks.",
+   "specCodes": [
+    "3.1.1",
+    "3.1.3"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S033-main",
+     "kind": "main",
+     "title": "Electrons and shapes",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S033-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.1.3"
+       ],
+       "marks": 1,
+       "prompt": "What is the electron configuration of Fe^3+^?",
+       "options": [
+        {
+         "id": "A",
+         "text": "[Ar] 3d^6^ 4s^2^",
+         "misconception": "That is the Fe atom."
+        },
+        {
+         "id": "B",
+         "text": "[Ar] 3d^6^",
+         "misconception": "That is Fe^2+^."
+        },
+        {
+         "id": "C",
+         "text": "[Ar] 3d^3^ 4s^2^",
+         "misconception": "4s electrons are lost first."
+        },
+        {
+         "id": "D",
+         "text": "[Ar] 3d^5^"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S033-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.1.3"
+       ],
+       "marks": 1,
+       "prompt": "Why does the first ionisation energy decrease down Group 2?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The nuclear charge decreases",
+         "misconception": "It increases down the group."
+        },
+        {
+         "id": "B",
+         "text": "The atoms have fewer electrons",
+         "misconception": "They have more."
+        },
+        {
+         "id": "C",
+         "text": "The outer electron is in a p orbital",
+         "misconception": "It is in an s orbital."
+        },
+        {
+         "id": "D",
+         "text": "The outer electron is further from the nucleus and more shielded"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S033-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.3.5"
+       ],
+       "marks": 1,
+       "prompt": "What is the shape of the ICl~4~^−^ ion?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Octahedral",
+         "misconception": "That would need six bonding pairs."
+        },
+        {
+         "id": "B",
+         "text": "Square planar"
+        },
+        {
+         "id": "C",
+         "text": "Square pyramidal",
+         "misconception": "That needs five bonding pairs and one lone pair."
+        },
+        {
+         "id": "D",
+         "text": "Tetrahedral",
+         "misconception": "Iodine has two lone pairs as well as four bonding pairs."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S033-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.3.5"
+       ],
+       "marks": 1,
+       "prompt": "What is the bond angle in the NH~2~^−^ ion?",
+       "options": [
+        {
+         "id": "A",
+         "text": "About 107°",
+         "misconception": "NH~2~^−^ has two lone pairs."
+        },
+        {
+         "id": "B",
+         "text": "180°",
+         "misconception": "The lone pairs bend the ion."
+        },
+        {
+         "id": "C",
+         "text": "About 104.5°"
+        },
+        {
+         "id": "D",
+         "text": "120°",
+         "misconception": "There are four electron pairs."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S033-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.3.6"
+       ],
+       "marks": 1,
+       "prompt": "What is electronegativity?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The power of an atom to attract the pair of electrons in a covalent bond"
+        },
+        {
+         "id": "B",
+         "text": "The charge on an ion",
+         "misconception": "Not a definition of electronegativity."
+        },
+        {
+         "id": "C",
+         "text": "The energy needed to remove an electron",
+         "misconception": "That is ionisation energy."
+        },
+        {
+         "id": "D",
+         "text": "The energy released when an atom gains an electron",
+         "misconception": "That is electron affinity."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S033-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.3.7"
+       ],
+       "marks": 1,
+       "prompt": "Why is ice less dense than liquid water?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Ice contains trapped air",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "B",
+         "text": "Hydrogen bonds hold the molecules in an open lattice"
+        },
+        {
+         "id": "C",
+         "text": "Ice molecules are larger",
+         "misconception": "The molecules are the same."
+        },
+        {
+         "id": "D",
+         "text": "Ice has no hydrogen bonds",
+         "misconception": "Ice has more regular hydrogen bonding."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S033-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S033-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.3.5"
+       ],
+       "marks": 4,
+       "prompt": "Explain the shape of an ammonia molecule and why its bond angle is smaller than in methane.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Nitrogen has four pairs of electrons around it",
+          "marks": 1
+         },
+         {
+          "text": "Three bonding pairs and one lone pair",
+          "marks": 1
+         },
+         {
+          "text": "Lone pairs repel more strongly than bonding pairs",
+          "marks": 1
+         },
+         {
+          "text": "So the shape is pyramidal with a bond angle of about 107° (less than 109.5°)",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "lone pair takes up less space",
+         "trigonal planar"
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "id": "S034",
+   "title": "Energetics: calculation practice",
+   "intro": "Six enthalpy calculations, each a different shape. Check every sign before you move on.",
+   "specCodes": [
+    "3.1.4"
+   ],
+   "practicalIds": [
+    2
+   ],
+   "mathsStrands": [
+    "thermo"
+   ],
+   "blocks": [
+    {
+     "blockId": "S034-main",
+     "kind": "main",
+     "title": "Calculations",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S034-01",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.4.3"
+       ],
+       "marks": 2,
+       "prompt": "Use the enthalpies of formation to calculate ΔH for CH~4~(g) + 2O~2~(g) → CO~2~(g) + 2H~2~O(l).\n\nΔ~f~H (kJ mol^−1^): CH~4~ −75; CO~2~ −394; H~2~O(l) −286",
+       "answer": -891,
+       "unit": "kJ mol⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "ΔH = Σ products − Σ reactants = [−394 + 2(−286)] − (−75)",
+         "marks": 1
+        },
+        {
+         "step": "= −891 kJ mol^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "thermo"
+      },
+      {
+       "taskId": "S034-02",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.4.4"
+       ],
+       "marks": 2,
+       "prompt": "H~2~(g) + Cl~2~(g) → 2HCl(g)   ΔH = −184 kJ mol^−1^\n\nH–H = 436 kJ mol^−1^ and Cl–Cl = 243 kJ mol^−1^. Calculate the H–Cl bond enthalpy.",
+       "answer": 432,
+       "unit": "kJ mol⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "2(H–Cl) = 436 + 243 + 184 = 863",
+         "marks": 1
+        },
+        {
+         "step": "H–Cl = 431.5 ≈ 432 kJ mol^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       }
+      },
+      {
+       "taskId": "S034-03",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.4.2"
+       ],
+       "marks": 3,
+       "prompt": "50.0 cm^3^ of 1.00 mol dm^−3^ HCl is mixed with 50.0 cm^3^ of 1.00 mol dm^−3^ NaOH. The temperature rises by 6.8 K. Assume the solution has a density of 1.00 g cm^−3^ and c = 4.18 J g^−1^ K^−1^.\n\nCalculate the enthalpy of neutralisation.",
+       "answer": -56.8,
+       "unit": "kJ mol⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "q = 100 × 4.18 × 6.8 = 2842 J",
+         "marks": 1
+        },
+        {
+         "step": "moles of water formed = 0.0500 mol",
+         "marks": 1
+        },
+        {
+         "step": "ΔH = −2.842 ÷ 0.0500 = −56.8 kJ mol^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "practicalId": 2
+      },
+      {
+       "taskId": "S034-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.4.1"
+       ],
+       "marks": 1,
+       "prompt": "What are standard conditions for enthalpy changes?",
+       "options": [
+        {
+         "id": "A",
+         "text": "1 atm and 0 °C",
+         "misconception": "Not the standard used."
+        },
+        {
+         "id": "B",
+         "text": "Any pressure, 298 K",
+         "misconception": "The pressure must be 100 kPa."
+        },
+        {
+         "id": "C",
+         "text": "100 kPa and a stated temperature, usually 298 K, with solutions at 1 mol dm^−3^"
+        },
+        {
+         "id": "D",
+         "text": "101 kPa and 273 K",
+         "misconception": "That is close to STP for gases, not the thermodynamic standard."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S034-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.4.3"
+       ],
+       "marks": 1,
+       "prompt": "Why is the standard enthalpy of formation of O~2~(g) zero?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Oxygen does not react",
+         "misconception": "It reacts with many substances."
+        },
+        {
+         "id": "B",
+         "text": "O~2~(g) is an element in its standard state, so forming it from itself involves no change"
+        },
+        {
+         "id": "C",
+         "text": "It is a gas",
+         "misconception": "Being a gas is not the reason."
+        },
+        {
+         "id": "D",
+         "text": "It is measured that way by experiment",
+         "misconception": "It is zero by definition."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S034-06",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.4.2"
+       ],
+       "marks": 3,
+       "prompt": "Propane (M~r~ 44.0) has Δ~c~H = −2220 kJ mol^−1^. What mass of propane must burn to heat 150 g of water by 20.0 K, assuming no heat is lost? c = 4.18 J g^−1^ K^−1^",
+       "answer": 0.249,
+       "unit": "g",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "q = 150 × 4.18 × 20.0 = 12 540 J",
+         "marks": 1
+        },
+        {
+         "step": "moles = 12.54 ÷ 2220 = 5.65 × 10^−3^ mol",
+         "marks": 1
+        },
+        {
+         "step": "mass = 5.65 × 10^−3^ × 44.0 = 0.249 g",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       }
+      }
+     ]
+    },
+    {
+     "blockId": "S034-exam",
+     "kind": "exam",
+     "title": "Practical skills",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S034-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.4.2"
+       ],
+       "marks": 3,
+       "prompt": "A student heats water in a copper can with a spirit burner to measure an enthalpy of combustion. Suggest three changes to the method that would reduce heat loss.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Put a lid on the copper can",
+          "marks": 1
+         },
+         {
+          "text": "Use a draught shield or insulate the can",
+          "marks": 1
+         },
+         {
+          "text": "Reduce the distance between the flame and the can",
+          "marks": 1
+         },
+         {
+          "text": "Stir the water so the temperature reading is even",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "practicalId": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "id": "S035",
+   "title": "Working out structures from spectra",
+   "intro": "Put mass spectrometry, IR and NMR together. Start with the molecular formula, then use each technique to narrow it down.",
+   "specCodes": [
+    "3.3.6",
+    "3.3.15"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S035-main",
+     "kind": "main",
+     "title": "Spectra together",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S035-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 1,
+       "prompt": "A compound C~4~H~8~O has three peaks in its ^1^H NMR spectrum: δ 2.1 (singlet, 3H), δ 2.4 (quartet, 2H), δ 1.0 (triplet, 3H). Which compound is it?",
+       "options": [
+        {
+         "id": "A",
+         "text": "2-methylpropanal",
+         "misconception": "That would give a doublet (6H)."
+        },
+        {
+         "id": "B",
+         "text": "Butan-2-ol",
+         "misconception": "That has formula C~4~H~10~O."
+        },
+        {
+         "id": "C",
+         "text": "Butanal",
+         "misconception": "An aldehyde would show a peak near δ 9.5."
+        },
+        {
+         "id": "D",
+         "text": "Butanone"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S035-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 1,
+       "prompt": "How many peaks are in the ^13^C NMR spectrum of butanone, CH~3~COCH~2~CH~3~?",
+       "options": [
+        {
+         "id": "A",
+         "text": "5",
+         "misconception": "There are only four carbons."
+        },
+        {
+         "id": "B",
+         "text": "4"
+        },
+        {
+         "id": "C",
+         "text": "3",
+         "misconception": "The two CH~3~ carbons are in different environments."
+        },
+        {
+         "id": "D",
+         "text": "2",
+         "misconception": "Every carbon here is different."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S035-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 1,
+       "prompt": "A ^1^H NMR spectrum has a singlet at δ 3.7 with integration 3. Which group is most likely?",
+       "options": [
+        {
+         "id": "A",
+         "text": "A CH~3~ in an alkyl chain",
+         "misconception": "That is near δ 0.9."
+        },
+        {
+         "id": "B",
+         "text": "A CH~3~ bonded to an oxygen atom, as in –COOCH~3~"
+        },
+        {
+         "id": "C",
+         "text": "A CH~3~ next to a C=O, as in CH~3~CO–",
+         "misconception": "That is near δ 2.1."
+        },
+        {
+         "id": "D",
+         "text": "An aldehyde H",
+         "misconception": "That is near δ 9.5."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S035-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.6.2"
+       ],
+       "marks": 1,
+       "prompt": "A high-resolution mass spectrum shows a peak at m/z = 28.0312. Which molecule gives it?\n\nPrecise masses: ^1^H 1.0078, ^12^C 12.0000, ^14^N 14.0031, ^16^O 15.9949",
+       "options": [
+        {
+         "id": "A",
+         "text": "C~2~H~4~"
+        },
+        {
+         "id": "B",
+         "text": "CO",
+         "misconception": "Precise mass 27.9949."
+        },
+        {
+         "id": "C",
+         "text": "N~2~",
+         "misconception": "Precise mass 28.0062."
+        },
+        {
+         "id": "D",
+         "text": "CH~2~N",
+         "misconception": "Precise mass 28.0187."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S035-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.6.3"
+       ],
+       "marks": 1,
+       "prompt": "Which bond absorbs in the IR range 1620–1680 cm^−1^?",
+       "options": [
+        {
+         "id": "A",
+         "text": "O–H (alcohol)",
+         "misconception": "That absorbs at 3230–3550 cm^−1^."
+        },
+        {
+         "id": "B",
+         "text": "C–H",
+         "misconception": "That absorbs at 2850–3300 cm^−1^."
+        },
+        {
+         "id": "C",
+         "text": "C=C"
+        },
+        {
+         "id": "D",
+         "text": "C=O",
+         "misconception": "C=O absorbs at 1680–1750 cm^−1^."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S035-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.15"
+       ],
+       "marks": 1,
+       "prompt": "A compound C~3~H~8~O has these ^1^H NMR peaks: a doublet (6H), a heptet (1H) and a singlet (1H). Which compound is it?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Propanal",
+         "misconception": "That has formula C~3~H~6~O."
+        },
+        {
+         "id": "B",
+         "text": "Propan-1-ol",
+         "misconception": "That would have four peaks."
+        },
+        {
+         "id": "C",
+         "text": "Methoxyethane",
+         "misconception": "That would show a singlet (3H) near δ 3.3."
+        },
+        {
+         "id": "D",
+         "text": "Propan-2-ol"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S035-exam",
+     "kind": "exam",
+     "title": "Six-mark answer",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S035-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.15",
+        "3.3.6.3"
+       ],
+       "marks": 6,
+       "prompt": "Compound Y, C~4~H~8~O~2~, is a sweet-smelling liquid. Its IR spectrum has a strong absorption at 1740 cm^−1^ and no broad absorption above 2500 cm^−1^.\n\nIts ^1^H NMR spectrum has three peaks: δ 3.7 (singlet, 3H), δ 2.3 (quartet, 2H) and δ 1.1 (triplet, 3H).\n\nIdentify Y and explain how each piece of evidence supports your answer.",
+       "markScheme": {
+        "style": "levels",
+        "levels": [
+         {
+          "level": 3,
+          "minMarks": 5,
+          "maxMarks": 6,
+          "descriptor": "All stages covered and each explained in detail. The answer is coherent, uses the right technical terms and reaches a clear conclusion."
+         },
+         {
+          "level": 2,
+          "minMarks": 3,
+          "maxMarks": 4,
+          "descriptor": "All stages covered but one is not explained fully, or two stages covered in detail. Mostly coherent."
+         },
+         {
+          "level": 1,
+          "minMarks": 1,
+          "maxMarks": 2,
+          "descriptor": "Two stages covered with little detail, or one stage in detail. Some relevant chemistry, poorly linked."
+         }
+        ],
+        "indicative": [
+         "IR 1740 cm^−1^: C=O",
+         "No broad O–H: not a carboxylic acid, so an ester (sweet smell fits)",
+         "δ 3.7 singlet, 3H: CH~3~ bonded to O with no neighbouring H",
+         "δ 2.3 quartet, 2H: CH~2~ next to C=O with three neighbouring H",
+         "δ 1.1 triplet, 3H: CH~3~ with two neighbouring H",
+         "Y is methyl propanoate, CH~3~CH~2~COOCH~3~"
+        ],
+        "modelAnswer": "The absorption at 1740 cm^−1^ shows C=O, and with no broad O–H it is not an acid: with the formula C~4~H~8~O~2~ and a sweet smell, Y is an ester. The singlet at δ 3.7 (3H) is a CH~3~ on the oxygen with no neighbouring H. The quartet at δ 2.3 (2H) is a CH~2~ next to C=O with a CH~3~ neighbour, and the triplet at δ 1.1 (3H) is that CH~3~. Y is methyl propanoate, CH~3~CH~2~COOCH~3~."
+       },
+       "print": {
+        "answerLines": 18
+       },
+       "stretch": "extended"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "id": "S036",
+   "title": "Amines, condensation polymers and amino acids",
+   "intro": "Lone pairs on nitrogen explain most of this topic, from base strength to the peptide link.",
+   "specCodes": [
+    "3.3.11",
+    "3.3.12",
+    "3.3.13"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S036-main",
+     "kind": "main",
+     "title": "Nitrogen compounds",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S036-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.11.2"
+       ],
+       "marks": 1,
+       "prompt": "Why do amines act as Brønsted–Lowry bases?",
+       "options": [
+        {
+         "id": "A",
+         "text": "They contain OH^−^ ions",
+         "misconception": "They do not."
+        },
+        {
+         "id": "B",
+         "text": "Nitrogen is more electronegative than carbon",
+         "misconception": "Not the reason they are bases."
+        },
+        {
+         "id": "C",
+         "text": "The lone pair on the nitrogen can accept a proton"
+        },
+        {
+         "id": "D",
+         "text": "They donate a proton",
+         "misconception": "That is an acid."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S036-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.11.2"
+       ],
+       "marks": 1,
+       "prompt": "Why is phenylamine a weaker base than ammonia?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Phenylamine is insoluble",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "B",
+         "text": "The benzene ring pushes electrons onto the nitrogen",
+         "misconception": "Alkyl groups do that; the ring draws them away."
+        },
+        {
+         "id": "C",
+         "text": "The lone pair on nitrogen is delocalised into the benzene ring, so it is less available"
+        },
+        {
+         "id": "D",
+         "text": "Phenylamine has no lone pair",
+         "misconception": "It has one, but it is delocalised."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S036-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.12.1"
+       ],
+       "marks": 1,
+       "prompt": "Ethane-1,2-diol and benzene-1,4-dicarboxylic acid form a condensation polymer. Which small molecule is lost?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Water"
+        },
+        {
+         "id": "B",
+         "text": "Nothing",
+         "misconception": "Condensation always releases a small molecule."
+        },
+        {
+         "id": "C",
+         "text": "Hydrogen chloride",
+         "misconception": "That is lost when a diacyl chloride is used."
+        },
+        {
+         "id": "D",
+         "text": "Ammonia",
+         "misconception": "Not here."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S036-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.12.1"
+       ],
+       "marks": 1,
+       "prompt": "Why is Kevlar so strong?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It has ionic bonds between chains",
+         "misconception": "It does not."
+        },
+        {
+         "id": "B",
+         "text": "It is an addition polymer",
+         "misconception": "It is a polyamide."
+        },
+        {
+         "id": "C",
+         "text": "Hydrogen bonds form between the chains, which are rigid and lie side by side"
+        },
+        {
+         "id": "D",
+         "text": "It has cross-links of disulfide bridges",
+         "misconception": "That is in proteins."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S036-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.13.1"
+       ],
+       "marks": 1,
+       "prompt": "What is a zwitterion?",
+       "options": [
+        {
+         "id": "A",
+         "text": "An ion with both a positive and a negative charge, such as H~3~N^+^CH~2~COO^−^"
+        },
+        {
+         "id": "B",
+         "text": "An amino acid in strong acid",
+         "misconception": "That has only a positive charge."
+        },
+        {
+         "id": "C",
+         "text": "A dipeptide",
+         "misconception": "Not a definition."
+        },
+        {
+         "id": "D",
+         "text": "An ion with a 2− charge",
+         "misconception": "Not a definition."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S036-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.13.2"
+       ],
+       "marks": 1,
+       "prompt": "How many different dipeptides can form from one glycine and one alanine molecule?",
+       "options": [
+        {
+         "id": "A",
+         "text": "1",
+         "misconception": "Gly–Ala and Ala–Gly are different."
+        },
+        {
+         "id": "B",
+         "text": "3",
+         "misconception": "Count the orders."
+        },
+        {
+         "id": "C",
+         "text": "2"
+        },
+        {
+         "id": "D",
+         "text": "4",
+         "misconception": "Only if two of the same amino acid can join."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S036-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S036-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.12.1"
+       ],
+       "marks": 3,
+       "prompt": "Hexane-1,6-diamine reacts with hexanedioyl dichloride, ClCO(CH~2~)~4~COCl, to form a polyamide.\n\nDescribe the repeating unit of the polymer and name the other product.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Repeating unit –NH(CH~2~)~6~NH–CO(CH~2~)~4~CO–",
+          "marks": 1
+         },
+         {
+          "text": "Amide link –CONH– shown correctly between the two monomer units",
+          "marks": 1
+         },
+         {
+          "text": "Other product: hydrogen chloride (HCl)",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "water as the other product"
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "stretch": "structure"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "id": "S037",
+   "title": "Redox equations and titration calculations",
+   "intro": "Combine half-equations, then work through titration and back-titration calculations step by step.",
+   "specCodes": [
+    "3.1.7",
+    "3.1.2"
+   ],
+   "practicalIds": [
+    1
+   ],
+   "mathsStrands": [
+    "moles"
+   ],
+   "blocks": [
+    {
+     "blockId": "S037-main",
+     "kind": "main",
+     "title": "Redox and titrations",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S037-01",
+       "type": "cloze",
+       "specCodes": [
+        "3.1.7"
+       ],
+       "marks": 2,
+       "prompt": "Combine the half-equations to give the overall equation.\n\nCr~2~O~7~^2−^ + 14H^+^ + 6e^−^ → 2Cr^3+^ + 7H~2~O\nFe^2+^ → Fe^3+^ + e^−^",
+       "text": "Cr~2~O~7~^2−^ + 14H^+^ + [[1]]Fe^2+^ → 2Cr^3+^ + 7H~2~O + [[2]]Fe^3+^",
+       "gaps": [
+        {
+         "gap": 1,
+         "accept": [
+          "6"
+         ]
+        },
+        {
+         "gap": 2,
+         "accept": [
+          "6"
+         ]
+        }
+       ],
+       "explanation": "Multiply the iron half-equation by 6 so that the electrons cancel."
+      },
+      {
+       "taskId": "S037-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.7"
+       ],
+       "marks": 1,
+       "prompt": "Zn(s) + Cu^2+^(aq) → Zn^2+^(aq) + Cu(s)\n\nWhich species is the oxidising agent?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Cu",
+         "misconception": "A product."
+        },
+        {
+         "id": "B",
+         "text": "Cu^2+^"
+        },
+        {
+         "id": "C",
+         "text": "Zn",
+         "misconception": "Zinc is oxidised, so it is the reducing agent."
+        },
+        {
+         "id": "D",
+         "text": "Zn^2+^",
+         "misconception": "A product."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S037-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.7"
+       ],
+       "marks": 1,
+       "prompt": "What is the oxidation state of sulfur in the thiosulfate ion, S~2~O~3~^2−^?",
+       "options": [
+        {
+         "id": "A",
+         "text": "+2"
+        },
+        {
+         "id": "B",
+         "text": "−2",
+         "misconception": "That is in sulfide."
+        },
+        {
+         "id": "C",
+         "text": "+4",
+         "misconception": "Three oxygens at −2 make −6; the ion has charge −2, so 2S = +4."
+        },
+        {
+         "id": "D",
+         "text": "+6",
+         "misconception": "That is in sulfate."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S037-04",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.2.5"
+       ],
+       "marks": 3,
+       "prompt": "25.0 cm^3^ of sodium hydroxide solution is neutralised by 18.40 cm^3^ of 0.100 mol dm^−3^ sulfuric acid.\n\nCalculate the concentration of the sodium hydroxide.",
+       "answer": 0.147,
+       "unit": "mol dm⁻³",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "moles H~2~SO~4~ = 0.100 × 18.40/1000 = 1.84 × 10^−3^ mol",
+         "marks": 1
+        },
+        {
+         "step": "moles NaOH = 2 × 1.84 × 10^−3^ = 3.68 × 10^−3^ mol",
+         "marks": 1
+        },
+        {
+         "step": "concentration = 3.68 × 10^−3^ ÷ 0.0250 = 0.147 mol dm^−3^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "practicalId": 1,
+       "mathsStrand": "moles"
+      },
+      {
+       "taskId": "S037-05",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.2.5"
+       ],
+       "marks": 4,
+       "prompt": "0.500 g of a Group 2 carbonate, MCO~3~, is added to 50.0 cm^3^ of 0.250 mol dm^−3^ HCl (an excess). The excess acid needs 25.0 cm^3^ of 0.100 mol dm^−3^ NaOH to neutralise it.\n\nMCO~3~ + 2HCl → MCl~2~ + H~2~O + CO~2~\n\nCalculate the M~r~ of MCO~3~.",
+       "answer": 100,
+       "unit": "",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "moles HCl at start = 0.250 × 0.0500 = 0.0125 mol",
+         "marks": 1
+        },
+        {
+         "step": "excess HCl = moles NaOH = 0.100 × 0.0250 = 0.00250 mol",
+         "marks": 1
+        },
+        {
+         "step": "HCl that reacted = 0.0100 mol, so MCO~3~ = 0.00500 mol",
+         "marks": 1
+        },
+        {
+         "step": "M~r~ = 0.500 ÷ 0.00500 = 100 (calcium carbonate)",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "moles",
+       "stretch": "multi-step"
+      },
+      {
+       "taskId": "S037-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.7"
+       ],
+       "marks": 1,
+       "prompt": "Which half-equation shows an oxidation?",
+       "options": [
+        {
+         "id": "A",
+         "text": "2I^−^ → I~2~ + 2e^−^"
+        },
+        {
+         "id": "B",
+         "text": "Cu^2+^ + 2e^−^ → Cu",
+         "misconception": "Gaining electrons is reduction."
+        },
+        {
+         "id": "C",
+         "text": "Fe^3+^ + e^−^ → Fe^2+^",
+         "misconception": "Gaining electrons is reduction."
+        },
+        {
+         "id": "D",
+         "text": "Cl~2~ + 2e^−^ → 2Cl^−^",
+         "misconception": "Gaining electrons is reduction."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S037-exam",
+     "kind": "exam",
+     "title": "Required practical 1",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S037-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.2.5"
+       ],
+       "marks": 4,
+       "prompt": "Give four things a student should do during an acid–base titration to get accurate results, and say why each one helps.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Rinse the burette with the acid it will hold, so the acid is not diluted by water left in it",
+          "marks": 1
+         },
+         {
+          "text": "Rinse the pipette with the alkali, for the same reason",
+          "marks": 1
+         },
+         {
+          "text": "Stand the flask on a white tile so the colour change is easy to see",
+          "marks": 1
+         },
+         {
+          "text": "Add the acid dropwise near the end point while swirling, so you do not overshoot",
+          "marks": 1
+         },
+         {
+          "text": "Read the burette at eye level from the bottom of the meniscus",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "practicalId": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "id": "S038",
+   "title": "Collision theory and dynamic equilibrium",
+   "intro": "The AS ideas behind rates and equilibria. Paper 1 and Paper 2 both test the definitions.",
+   "specCodes": [
+    "3.1.5",
+    "3.1.6"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S038-main",
+     "kind": "main",
+     "title": "Definitions and ideas",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S038-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.5.4"
+       ],
+       "marks": 1,
+       "prompt": "Why does increasing the concentration of a solution increase the rate of reaction?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The activation energy is lower",
+         "misconception": "Only a catalyst does that."
+        },
+        {
+         "id": "B",
+         "text": "There are more particles in the same volume, so collisions are more frequent"
+        },
+        {
+         "id": "C",
+         "text": "Each collision is more likely to succeed",
+         "misconception": "The proportion of successful collisions does not change."
+        },
+        {
+         "id": "D",
+         "text": "The particles have more energy",
+         "misconception": "Concentration does not change energy."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S038-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.5.1"
+       ],
+       "marks": 1,
+       "prompt": "What is the activation energy of a reaction?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The energy released by the reaction",
+         "misconception": "That is the enthalpy change."
+        },
+        {
+         "id": "B",
+         "text": "The minimum energy that particles need to collide and react"
+        },
+        {
+         "id": "C",
+         "text": "The average energy of the particles",
+         "misconception": "Not a definition."
+        },
+        {
+         "id": "D",
+         "text": "The energy needed to break all the bonds",
+         "misconception": "Not a definition."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S038-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.5.2"
+       ],
+       "marks": 1,
+       "prompt": "Why does the Maxwell–Boltzmann curve start at the origin?",
+       "options": [
+        {
+         "id": "A",
+         "text": "No particles have zero energy"
+        },
+        {
+         "id": "B",
+         "text": "All particles have the same energy",
+         "misconception": "They have a range of energies."
+        },
+        {
+         "id": "C",
+         "text": "The temperature is 0 K",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "D",
+         "text": "It shows the activation energy",
+         "misconception": "Not the reason."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S038-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.6.1"
+       ],
+       "marks": 1,
+       "prompt": "Which statement describes a dynamic equilibrium?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Only the forward reaction happens",
+         "misconception": "Both happen."
+        },
+        {
+         "id": "B",
+         "text": "Both reactions have stopped",
+         "misconception": "They carry on at equal rates."
+        },
+        {
+         "id": "C",
+         "text": "The concentrations of reactants and products are equal",
+         "misconception": "They are constant, not usually equal."
+        },
+        {
+         "id": "D",
+         "text": "The forward and reverse reactions happen at the same rate, so concentrations stay constant"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S038-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.6.1"
+       ],
+       "marks": 1,
+       "prompt": "A product is removed from an equilibrium mixture. What happens?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The position moves left",
+         "misconception": "The system opposes the change by making more product."
+        },
+        {
+         "id": "B",
+         "text": "K~c~ increases",
+         "misconception": "Only temperature changes K~c~."
+        },
+        {
+         "id": "C",
+         "text": "The position of equilibrium moves to the right to replace it"
+        },
+        {
+         "id": "D",
+         "text": "Nothing",
+         "misconception": "The position shifts."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S038-06",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.6.2"
+       ],
+       "marks": 2,
+       "prompt": "H~2~(g) + I~2~(g) ⇌ 2HI(g)   K~c~ = 50.0\n\nAt equilibrium, [H~2~] = [I~2~] = 0.0200 mol dm^−3^. Calculate [HI].",
+       "answer": 0.141,
+       "unit": "mol dm⁻³",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "[HI]^2^ = 50.0 × 0.0200 × 0.0200 = 0.0200",
+         "marks": 1
+        },
+        {
+         "step": "[HI] = √0.0200 = 0.141 mol dm^−3^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "kc-kp"
+      }
+     ]
+    },
+    {
+     "blockId": "S038-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S038-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.5.2",
+        "3.1.5.5"
+       ],
+       "marks": 4,
+       "prompt": "Describe the Maxwell–Boltzmann distribution for a gas and use it to explain how a catalyst increases the rate of reaction.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Axes: number of molecules (with energy E) against energy",
+          "marks": 1
+         },
+         {
+          "text": "Curve starts at the origin, has one peak and never meets the energy axis",
+          "marks": 1
+         },
+         {
+          "text": "A catalyst gives a route with lower activation energy, marked to the left of E~a~",
+          "marks": 1
+         },
+         {
+          "text": "A larger area lies beyond the lower E~a~, so more molecules can react and the frequency of successful collisions increases",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "the curve moves when a catalyst is added"
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "id": "S039",
+   "title": "Synthesis routes: multi-step problems",
+   "intro": "Longer synthesis questions. Write the intermediate for each step, then the reagents and conditions.",
+   "specCodes": [
+    "3.3.14"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S039-main",
+     "kind": "main",
+     "title": "Reagents and conditions",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S039-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.14",
+        "3.3.5.2"
+       ],
+       "marks": 1,
+       "prompt": "Which reagents and conditions convert ethanol into ethanoic acid?",
+       "options": [
+        {
+         "id": "A",
+         "text": "NaBH~4~",
+         "misconception": "That is a reducing agent."
+        },
+        {
+         "id": "B",
+         "text": "Acidified potassium dichromate(VI), distil as it forms",
+         "misconception": "That gives ethanal."
+        },
+        {
+         "id": "C",
+         "text": "Excess acidified potassium dichromate(VI), heated under reflux"
+        },
+        {
+         "id": "D",
+         "text": "Concentrated sulfuric acid, 170 °C",
+         "misconception": "That dehydrates ethanol."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S039-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.14",
+        "3.3.4.2"
+       ],
+       "marks": 1,
+       "prompt": "Which reagent converts propene into 2-bromopropane?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Bromine water",
+         "misconception": "That gives a dibromo or bromohydrin product."
+        },
+        {
+         "id": "B",
+         "text": "Hydrogen bromide"
+        },
+        {
+         "id": "C",
+         "text": "Sodium bromide solution",
+         "misconception": "Not reactive with alkenes."
+        },
+        {
+         "id": "D",
+         "text": "Bromine in UV light",
+         "misconception": "That is for alkanes."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S039-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.14",
+        "3.3.8"
+       ],
+       "marks": 1,
+       "prompt": "Butanone is treated with KCN followed by dilute acid. What is the product?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Butanenitrile",
+         "misconception": "The oxygen stays as OH."
+        },
+        {
+         "id": "B",
+         "text": "2-methylbutanoic acid",
+         "misconception": "No hydrolysis happens."
+        },
+        {
+         "id": "C",
+         "text": "2-hydroxy-2-methylbutanenitrile"
+        },
+        {
+         "id": "D",
+         "text": "2-hydroxypentanenitrile",
+         "misconception": "The CN joins the carbonyl carbon, carbon 2."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S039-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.14",
+        "3.3.11.1"
+       ],
+       "marks": 1,
+       "prompt": "Which two steps convert benzene into phenylamine?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Concentrated HNO~3~ and H~2~SO~4~, then NaBH~4~",
+         "misconception": "NaBH~4~ does not reduce nitro groups."
+        },
+        {
+         "id": "B",
+         "text": "Concentrated HNO~3~ and H~2~SO~4~, then tin and concentrated HCl followed by NaOH"
+        },
+        {
+         "id": "C",
+         "text": "Ammonia, then tin and HCl",
+         "misconception": "Benzene does not react with ammonia."
+        },
+        {
+         "id": "D",
+         "text": "Chlorine with AlCl~3~, then ammonia",
+         "misconception": "Not on this route."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S039-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.14",
+        "3.3.9.1"
+       ],
+       "marks": 1,
+       "prompt": "Which conditions convert methyl ethanoate into sodium ethanoate and methanol?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Add concentrated sulfuric acid",
+         "misconception": "Acid hydrolysis gives ethanoic acid, not its salt."
+        },
+        {
+         "id": "B",
+         "text": "Warm with acidified dichromate",
+         "misconception": "That is an oxidation."
+        },
+        {
+         "id": "C",
+         "text": "Heat under reflux with sodium hydroxide solution"
+        },
+        {
+         "id": "D",
+         "text": "Add NaBH~4~",
+         "misconception": "Not a hydrolysis."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S039-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.14",
+        "3.3.2.4"
+       ],
+       "marks": 1,
+       "prompt": "Which reagent and condition convert ethane into chloroethane?",
+       "options": [
+        {
+         "id": "A",
+         "text": "NaCl solution",
+         "misconception": "No reaction."
+        },
+        {
+         "id": "B",
+         "text": "Chlorine in UV light"
+        },
+        {
+         "id": "C",
+         "text": "Chlorine with an AlCl~3~ catalyst",
+         "misconception": "That is for benzene."
+        },
+        {
+         "id": "D",
+         "text": "HCl at room temperature",
+         "misconception": "Alkanes do not react with HCl."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S039-exam",
+     "kind": "exam",
+     "title": "Six-mark answer",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S039-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.14",
+        "3.3.10.2",
+        "3.3.11.1",
+        "3.3.9.2"
+       ],
+       "marks": 6,
+       "prompt": "Describe a three-step synthesis of N-phenylethanamide, C~6~H~5~NHCOCH~3~, starting from benzene.\n\nFor each step give the reagents, the conditions and the product. Name the type of mechanism in the first and last steps.",
+       "markScheme": {
+        "style": "levels",
+        "levels": [
+         {
+          "level": 3,
+          "minMarks": 5,
+          "maxMarks": 6,
+          "descriptor": "All stages covered and each explained in detail. The answer is coherent, uses the right technical terms and reaches a clear conclusion."
+         },
+         {
+          "level": 2,
+          "minMarks": 3,
+          "maxMarks": 4,
+          "descriptor": "All stages covered but one is not explained fully, or two stages covered in detail. Mostly coherent."
+         },
+         {
+          "level": 1,
+          "minMarks": 1,
+          "maxMarks": 2,
+          "descriptor": "Two stages covered with little detail, or one stage in detail. Some relevant chemistry, poorly linked."
+         }
+        ],
+        "indicative": [
+         "Step 1: concentrated nitric acid and concentrated sulfuric acid, below 55 °C",
+         "Step 1 product: nitrobenzene; mechanism electrophilic substitution",
+         "Step 2: tin and concentrated hydrochloric acid, then NaOH",
+         "Step 2 product: phenylamine (reduction)",
+         "Step 3: ethanoyl chloride (or ethanoic anhydride)",
+         "Step 3 product: N-phenylethanamide; mechanism nucleophilic addition–elimination"
+        ],
+        "modelAnswer": "Indicative content: Step 1: concentrated nitric acid and concentrated sulfuric acid, below 55 °C; Step 1 product: nitrobenzene; mechanism electrophilic substitution; Step 2: tin and concentrated hydrochloric acid, then NaOH; Step 2 product: phenylamine (reduction); Step 3: ethanoyl chloride (or ethanoic anhydride); Step 3 product: N-phenylethanamide; mechanism nucleophilic addition–elimination."
+       },
+       "print": {
+        "answerLines": 18
+       },
+       "stretch": "synthesis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "id": "S040",
+   "title": "Feasibility, ΔG and hydration enthalpies",
+   "intro": "When a reaction can happen, and why it may still not happen. Then enthalpy of solution cycles.",
+   "specCodes": [
+    "3.1.8"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "thermo"
+   ],
+   "blocks": [
+    {
+     "blockId": "S040-main",
+     "kind": "main",
+     "title": "Thermodynamics",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S040-01",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.8.2"
+       ],
+       "marks": 2,
+       "prompt": "Calculate ΔS for CaCO~3~(s) → CaO(s) + CO~2~(g).\n\nS / J K^−1^ mol^−1^: CaCO~3~ 93, CaO 40, CO~2~ 214",
+       "answer": 161,
+       "unit": "J K⁻¹ mol⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "ΔS = (40 + 214) − 93",
+         "marks": 1
+        },
+        {
+         "step": "= +161 J K^−1^ mol^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "thermo"
+      },
+      {
+       "taskId": "S040-02",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.8.2"
+       ],
+       "marks": 2,
+       "prompt": "For the same reaction ΔH = +178 kJ mol^−1^. Calculate the minimum temperature at which it is feasible.",
+       "answer": 1106,
+       "unit": "K",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "T = ΔH ÷ ΔS = 178 ÷ 0.161",
+         "marks": 1
+        },
+        {
+         "step": "= 1106 K (1110 K)",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "thermo"
+      },
+      {
+       "taskId": "S040-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.8.2"
+       ],
+       "marks": 1,
+       "prompt": "ΔG for the combustion of methane is negative at room temperature, but methane does not burn until it is lit. Why?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Methane is not flammable",
+         "misconception": "It is."
+        },
+        {
+         "id": "B",
+         "text": "ΔS is negative",
+         "misconception": "It is ΔG that decides feasibility."
+        },
+        {
+         "id": "C",
+         "text": "The activation energy is high, so the reaction is very slow at room temperature"
+        },
+        {
+         "id": "D",
+         "text": "ΔG is only negative above 1000 K",
+         "misconception": "It is negative at room temperature."
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "explanation": "ΔG says whether a reaction can happen, not how fast."
+      },
+      {
+       "taskId": "S040-04",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.8.1"
+       ],
+       "marks": 2,
+       "prompt": "Use these data to calculate the enthalpy of hydration of Cl^−^ (kJ mol^−1^).\n\nEnthalpy of lattice dissociation of KCl +711; enthalpy of hydration of K^+^ −322; enthalpy of solution of KCl +17",
+       "answer": -372,
+       "unit": "kJ mol⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "Δ~sol~H = lattice dissociation + Δ~hyd~H(K^+^) + Δ~hyd~H(Cl^−^)",
+         "marks": 1
+        },
+        {
+         "step": "Δ~hyd~H(Cl^−^) = 17 − 711 + 322 = −372 kJ mol^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "thermo"
+      },
+      {
+       "taskId": "S040-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.8.1"
+       ],
+       "marks": 1,
+       "prompt": "For sodium chloride, the lattice enthalpy from a Born–Haber cycle is very close to the value from the perfect ionic model. What does this show?",
+       "options": [
+        {
+         "id": "A",
+         "text": "NaCl has a lot of covalent character",
+         "misconception": "Then the values would differ."
+        },
+        {
+         "id": "B",
+         "text": "The bonding in NaCl is almost purely ionic"
+        },
+        {
+         "id": "C",
+         "text": "The Born–Haber cycle is wrong",
+         "misconception": "Not the conclusion."
+        },
+        {
+         "id": "D",
+         "text": "The ions are not spherical",
+         "misconception": "Agreement suggests they behave as spheres."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S040-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.8.2"
+       ],
+       "marks": 1,
+       "prompt": "Which statement about entropy is correct?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Entropy is measured in kJ mol^−1^",
+         "misconception": "Units are J K^−1^ mol^−1^."
+        },
+        {
+         "id": "B",
+         "text": "Entropy always decreases in a reaction",
+         "misconception": "It can go either way."
+        },
+        {
+         "id": "C",
+         "text": "Gases have less entropy than liquids",
+         "misconception": "Gases have the most."
+        },
+        {
+         "id": "D",
+         "text": "A perfect crystal at 0 K has zero entropy"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S040-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S040-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.8.2"
+       ],
+       "marks": 4,
+       "prompt": "Ice melts at 273 K. Use ΔG = ΔH − TΔS to explain why melting is feasible above 273 K but not below.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Melting has ΔH positive and ΔS positive",
+          "marks": 1
+         },
+         {
+          "text": "At 273 K, TΔS = ΔH, so ΔG = 0",
+          "marks": 1
+         },
+         {
+          "text": "Above 273 K, TΔS > ΔH, so ΔG is negative and melting is feasible",
+          "marks": 1
+         },
+         {
+          "text": "Below 273 K, TΔS < ΔH, so ΔG is positive and melting is not feasible",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "explain",
+       "mathsStrand": "thermo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "id": "S041",
+   "title": "Benzene and carbonyl compounds",
+   "intro": "Why benzene substitutes instead of adding, and how to tell aldehydes from ketones.",
+   "specCodes": [
+    "3.3.10",
+    "3.3.8"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S041-main",
+     "kind": "main",
+     "title": "Rings and carbonyls",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S041-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.10.1"
+       ],
+       "marks": 1,
+       "prompt": "What does X-ray diffraction show about the C–C bonds in benzene?",
+       "options": [
+        {
+         "id": "A",
+         "text": "They are all single bonds",
+         "misconception": "They are shorter than C–C single bonds."
+        },
+        {
+         "id": "B",
+         "text": "Three are short and three are long",
+         "misconception": "That would fit the Kekulé structure."
+        },
+        {
+         "id": "C",
+         "text": "They are all double bonds",
+         "misconception": "They are shorter than single bonds but longer than double bonds."
+        },
+        {
+         "id": "D",
+         "text": "They are all the same length, between a single and a double bond"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S041-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.10.2"
+       ],
+       "marks": 1,
+       "prompt": "Why does benzene react by substitution rather than addition?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Substitution keeps the stable delocalised ring of electrons"
+        },
+        {
+         "id": "B",
+         "text": "Benzene has no π electrons",
+         "misconception": "It has six delocalised π electrons."
+        },
+        {
+         "id": "C",
+         "text": "Benzene is saturated",
+         "misconception": "It is not saturated."
+        },
+        {
+         "id": "D",
+         "text": "Addition would need a catalyst",
+         "misconception": "Not the reason."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S041-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.8",
+        "3.3.6.1"
+       ],
+       "marks": 1,
+       "prompt": "What happens in Tollens' test with an aldehyde?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The aldehyde is reduced to an alcohol",
+         "misconception": "Tollens' is an oxidising agent."
+        },
+        {
+         "id": "B",
+         "text": "Silver ions are oxidised",
+         "misconception": "They gain electrons."
+        },
+        {
+         "id": "C",
+         "text": "The aldehyde is oxidised and the [Ag(NH~3~)~2~]^+^ ions are reduced to silver"
+        },
+        {
+         "id": "D",
+         "text": "A brick-red precipitate forms",
+         "misconception": "That is Fehling's."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S041-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.8"
+       ],
+       "marks": 1,
+       "prompt": "What is the main hazard of using potassium cyanide in nucleophilic addition?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It is flammable",
+         "misconception": "Not the main hazard."
+        },
+        {
+         "id": "B",
+         "text": "It is explosive",
+         "misconception": "Not the main hazard."
+        },
+        {
+         "id": "C",
+         "text": "It is highly toxic, and acid releases toxic HCN gas"
+        },
+        {
+         "id": "D",
+         "text": "It is a strong oxidising agent",
+         "misconception": "It is not."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S041-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.10.2"
+       ],
+       "marks": 1,
+       "prompt": "Why is the nitration of benzene kept below about 55 °C?",
+       "options": [
+        {
+         "id": "A",
+         "text": "To make the nitronium ion",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "B",
+         "text": "To reduce further nitration (more than one NO~2~ group)"
+        },
+        {
+         "id": "C",
+         "text": "Because the reaction is endothermic",
+         "misconception": "It is exothermic."
+        },
+        {
+         "id": "D",
+         "text": "To stop benzene boiling away completely",
+         "misconception": "Not the main reason."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S041-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.8"
+       ],
+       "marks": 1,
+       "prompt": "Which compound is reduced by NaBH~4~?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Propanoic acid",
+         "misconception": "NaBH~4~ does not reduce acids on this specification."
+        },
+        {
+         "id": "B",
+         "text": "Propanal"
+        },
+        {
+         "id": "C",
+         "text": "Propan-2-ol",
+         "misconception": "Already reduced."
+        },
+        {
+         "id": "D",
+         "text": "Propene",
+         "misconception": "NaBH~4~ does not reduce C=C."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S041-exam",
+     "kind": "exam",
+     "title": "Curly arrows",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S041-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.10.2"
+       ],
+       "marks": 5,
+       "prompt": "Benzene reacts with propanoyl chloride in the presence of AlCl~3~.\n\nWrite an equation for the formation of the electrophile and outline the mechanism of the reaction.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "CH~3~CH~2~COCl + AlCl~3~ → CH~3~CH~2~CO^+^ + AlCl~4~^−^",
+          "marks": 1
+         },
+         {
+          "text": "Curly arrow from the delocalised ring to the carbon of the acylium ion",
+          "marks": 1
+         },
+         {
+          "text": "Intermediate with a broken ring and a positive charge, H and COCH~2~CH~3~ on the same carbon",
+          "marks": 1
+         },
+         {
+          "text": "Curly arrow from the C–H bond back into the ring",
+          "marks": 1
+         },
+         {
+          "text": "Products: phenylpropanone and H^+^, with H^+^ + AlCl~4~^−^ → AlCl~3~ + HCl",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 11
+       },
+       "stretch": "mechanism"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "id": "S042",
+   "title": "Practical skills: uncertainty and errors",
+   "intro": "Paper 3 style. About 15% of the marks in the whole A-level are for practical skills, so these points matter.",
+   "specCodes": [
+    "3.1.2",
+    "3.1.4"
+   ],
+   "practicalIds": [
+    1,
+    2
+   ],
+   "mathsStrands": [
+    "uncertainty"
+   ],
+   "blocks": [
+    {
+     "blockId": "S042-main",
+     "kind": "main",
+     "title": "Uncertainty and errors",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S042-01",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.2.5"
+       ],
+       "marks": 2,
+       "prompt": "A balance reads to ±0.001 g. A sample is weighed by difference: 0.250 g is transferred, found from two readings.\n\nCalculate the percentage uncertainty in the mass.",
+       "answer": 0.8,
+       "unit": "%",
+       "tolerance": {
+        "mode": "percent",
+        "value": 2
+       },
+       "method": [
+        {
+         "step": "uncertainty = 2 × 0.001 = 0.002 g",
+         "marks": 1
+        },
+        {
+         "step": "0.002 ÷ 0.250 × 100 = 0.80%",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "uncertainty"
+      },
+      {
+       "taskId": "S042-02",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.2.5"
+       ],
+       "marks": 1,
+       "prompt": "A 25.0 cm^3^ pipette has an uncertainty of ±0.06 cm^3^. Calculate the percentage uncertainty.",
+       "answer": 0.24,
+       "unit": "%",
+       "tolerance": {
+        "mode": "percent",
+        "value": 2
+       },
+       "method": [
+        {
+         "step": "0.06 ÷ 25.0 × 100 = 0.24%",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "uncertainty",
+       "practicalId": 1
+      },
+      {
+       "taskId": "S042-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.4.2"
+       ],
+       "marks": 1,
+       "prompt": "A thermometer always reads 1 °C too high. What kind of error is this?",
+       "options": [
+        {
+         "id": "A",
+         "text": "No error, because ΔT is unaffected",
+         "misconception": "ΔT is unaffected, but each reading is still wrong: it is still a systematic error."
+        },
+        {
+         "id": "B",
+         "text": "Random error",
+         "misconception": "A random error would vary each time."
+        },
+        {
+         "id": "C",
+         "text": "Parallax error",
+         "misconception": "That is from the reading angle."
+        },
+        {
+         "id": "D",
+         "text": "Systematic error"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S042-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.2.5"
+       ],
+       "marks": 1,
+       "prompt": "What does it mean when repeat results are precise?",
+       "options": [
+        {
+         "id": "A",
+         "text": "They are close to the true value",
+         "misconception": "That is accuracy."
+        },
+        {
+         "id": "B",
+         "text": "They have many significant figures",
+         "misconception": "Not the meaning."
+        },
+        {
+         "id": "C",
+         "text": "They are close to each other"
+        },
+        {
+         "id": "D",
+         "text": "They have no errors",
+         "misconception": "Not the meaning."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S042-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.2.5"
+       ],
+       "marks": 1,
+       "prompt": "How can the percentage uncertainty in a titre be reduced?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Use a smaller sample",
+         "misconception": "A smaller titre increases the percentage uncertainty."
+        },
+        {
+         "id": "B",
+         "text": "Do the titration at a higher temperature",
+         "misconception": "Not relevant."
+        },
+        {
+         "id": "C",
+         "text": "Use a burette with the same resolution but read it faster",
+         "misconception": "Does not change the uncertainty."
+        },
+        {
+         "id": "D",
+         "text": "Use a larger titre, for example by using a more dilute titrant"
+        }
+       ],
+       "answer": [
+        "D"
+       ],
+       "practicalId": 1
+      },
+      {
+       "taskId": "S042-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.2.5"
+       ],
+       "marks": 1,
+       "prompt": "Data in a calculation are given to 3, 3 and 2 significant figures. How many significant figures should the answer have?",
+       "options": [
+        {
+         "id": "A",
+         "text": "1",
+         "misconception": "Too few."
+        },
+        {
+         "id": "B",
+         "text": "3",
+         "misconception": "Use the least precise data."
+        },
+        {
+         "id": "C",
+         "text": "4",
+         "misconception": "Too many."
+        },
+        {
+         "id": "D",
+         "text": "2"
+        }
+       ],
+       "answer": [
+        "D"
+       ],
+       "mathsStrand": "uncertainty"
+      }
+     ]
+    },
+    {
+     "blockId": "S042-exam",
+     "kind": "exam",
+     "title": "Paper 3 style",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S042-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.4.2"
+       ],
+       "marks": 3,
+       "prompt": "In a calorimetry experiment, the volume of solution has an uncertainty of 1.0% and the temperature rise of 6.0 °C has an uncertainty of 3.3%.\n\nWhich measurement limits the accuracy most? Suggest two ways to reduce its percentage uncertainty.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "The temperature rise (larger percentage uncertainty)",
+          "marks": 1
+         },
+         {
+          "text": "Use a thermometer with a higher resolution (e.g. ±0.1 °C) or a data logger",
+          "marks": 1
+         },
+         {
+          "text": "Use more concentrated solutions (or more reactant) so the temperature rise is larger",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "practicalId": 2,
+       "mathsStrand": "uncertainty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "id": "S043",
+   "title": "Electrode potentials, fuel cells and redox",
+   "intro": "Predicting reactions from E° values, and the commercial cells on the specification.",
+   "specCodes": [
+    "3.1.11",
+    "3.1.7"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "electrode"
+   ],
+   "blocks": [
+    {
+     "blockId": "S043-main",
+     "kind": "main",
+     "title": "Cells and redox",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S043-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 1,
+       "prompt": "Zn^2+^ + 2e^−^ ⇌ Zn  −0.76 V; Fe^2+^ + 2e^−^ ⇌ Fe  −0.44 V\n\nWhat happens when zinc is placed in Fe^2+^(aq)?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Fe^2+^ reduces Zn^2+^",
+         "misconception": "There is no Zn^2+^ at the start."
+        },
+        {
+         "id": "B",
+         "text": "Zinc reduces Fe^2+^ to iron"
+        },
+        {
+         "id": "C",
+         "text": "Nothing: zinc is less reactive",
+         "misconception": "Zinc has the more negative E°, so it is the stronger reducing agent."
+        },
+        {
+         "id": "D",
+         "text": "Iron oxidises zinc ions",
+         "misconception": "Not possible here."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "mathsStrand": "electrode"
+      },
+      {
+       "taskId": "S043-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 1,
+       "prompt": "E° values predict that a reaction is feasible, but no reaction is seen. Which is a possible reason?",
+       "options": [
+        {
+         "id": "A",
+         "text": "E° values are always wrong",
+         "misconception": "They are reliable under standard conditions."
+        },
+        {
+         "id": "B",
+         "text": "The activation energy is high, so the reaction is very slow"
+        },
+        {
+         "id": "C",
+         "text": "The reaction is endothermic",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "D",
+         "text": "The cell has no salt bridge",
+         "misconception": "There is no cell here."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "explanation": "Non-standard concentrations can also change the electrode potentials."
+      },
+      {
+       "taskId": "S043-03",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 1,
+       "prompt": "Calculate the EMF of a cell made from Ag^+^/Ag (E° = +0.80 V) and Zn^2+^/Zn (E° = −0.76 V).",
+       "answer": 1.56,
+       "unit": "V",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "0.80 − (−0.76) = 1.56 V",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "electrode"
+      },
+      {
+       "taskId": "S043-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.11.2"
+       ],
+       "marks": 1,
+       "prompt": "Which half-equation happens at the positive electrode of an alkaline hydrogen–oxygen fuel cell?",
+       "options": [
+        {
+         "id": "A",
+         "text": "H~2~ + 2OH^−^ → 2H~2~O + 2e^−^",
+         "misconception": "That is at the negative electrode."
+        },
+        {
+         "id": "B",
+         "text": "4OH^−^ → O~2~ + 2H~2~O + 4e^−^",
+         "misconception": "That would release oxygen."
+        },
+        {
+         "id": "C",
+         "text": "O~2~ + 2H~2~O + 4e^−^ → 4OH^−^"
+        },
+        {
+         "id": "D",
+         "text": "2H^+^ + 2e^−^ → H~2~",
+         "misconception": "Hydrogen is the fuel, not a product."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S043-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.7"
+       ],
+       "marks": 1,
+       "prompt": "Which reaction is a disproportionation?",
+       "options": [
+        {
+         "id": "A",
+         "text": "2Mg + O~2~ → 2MgO",
+         "misconception": "Two different elements change oxidation state."
+        },
+        {
+         "id": "B",
+         "text": "Zn + Cu^2+^ → Zn^2+^ + Cu",
+         "misconception": "Two different elements change."
+        },
+        {
+         "id": "C",
+         "text": "NaOH + HCl → NaCl + H~2~O",
+         "misconception": "Not redox."
+        },
+        {
+         "id": "D",
+         "text": "2H~2~O~2~ → 2H~2~O + O~2~"
+        }
+       ],
+       "answer": [
+        "D"
+       ],
+       "explanation": "Oxygen goes from −1 to −2 in water and to 0 in O~2~."
+      },
+      {
+       "taskId": "S043-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.11.1"
+       ],
+       "marks": 1,
+       "prompt": "A Cu^2+^/Cu half-cell is connected to a standard hydrogen electrode. The voltmeter reads 0.34 V and the copper is the positive electrode. What is E° for Cu^2+^/Cu?",
+       "options": [
+        {
+         "id": "A",
+         "text": "−0.34 V",
+         "misconception": "Copper is the positive electrode."
+        },
+        {
+         "id": "B",
+         "text": "+0.34 V"
+        },
+        {
+         "id": "C",
+         "text": "+0.68 V",
+         "misconception": "Not doubled."
+        },
+        {
+         "id": "D",
+         "text": "0.00 V",
+         "misconception": "That is the SHE."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "mathsStrand": "electrode"
+      }
+     ]
+    },
+    {
+     "blockId": "S043-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S043-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.1.11.2"
+       ],
+       "marks": 4,
+       "prompt": "Hydrogen fuel cells are described as \"zero emission\". Evaluate this claim.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "The only product of the cell reaction is water",
+          "marks": 1
+         },
+         {
+          "text": "Fuel cells are more efficient than burning hydrogen or petrol",
+          "marks": 1
+         },
+         {
+          "text": "But hydrogen is mostly made from fossil fuels or by electrolysis using electricity, which may come from fossil fuels",
+          "marks": 1
+         },
+         {
+          "text": "Storing and transporting hydrogen is difficult and needs energy (it is flammable and needs high pressure)",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 9
+       },
+       "stretch": "evaluate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "id": "S044",
+   "title": "Isomerism and naming",
+   "intro": "Structural, E/Z and optical isomers. Name compounds carefully: the exam rewards IUPAC names exactly.",
+   "specCodes": [
+    "3.3.1",
+    "3.3.7"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [],
+   "blocks": [
+    {
+     "blockId": "S044-main",
+     "kind": "main",
+     "title": "Isomers and names",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S044-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.1.1"
+       ],
+       "marks": 1,
+       "prompt": "What is the IUPAC name of (CH~3~)~2~CHCH~2~CHO?",
+       "options": [
+        {
+         "id": "A",
+         "text": "3-methylbutan-1-one",
+         "misconception": "An aldehyde ends in -al."
+        },
+        {
+         "id": "B",
+         "text": "2-methylbutanal",
+         "misconception": "Number from the CHO carbon: the methyl is on carbon 3."
+        },
+        {
+         "id": "C",
+         "text": "3-methylbutanal"
+        },
+        {
+         "id": "D",
+         "text": "Pentanal",
+         "misconception": "The chain is branched."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S044-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.1.3"
+       ],
+       "marks": 1,
+       "prompt": "How many structural isomers have the formula C~4~H~9~Br?",
+       "options": [
+        {
+         "id": "A",
+         "text": "4"
+        },
+        {
+         "id": "B",
+         "text": "5",
+         "misconception": "There are only four."
+        },
+        {
+         "id": "C",
+         "text": "2",
+         "misconception": "There are two chain shapes and two positions on each."
+        },
+        {
+         "id": "D",
+         "text": "3",
+         "misconception": "Count 1-bromobutane, 2-bromobutane, 1-bromo-2-methylpropane, 2-bromo-2-methylpropane."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S044-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.1.3"
+       ],
+       "marks": 1,
+       "prompt": "What type of isomers are propanal and propanone?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Position isomers",
+         "misconception": "The functional groups differ."
+        },
+        {
+         "id": "B",
+         "text": "Chain isomers",
+         "misconception": "The chain is the same length."
+        },
+        {
+         "id": "C",
+         "text": "Functional group isomers"
+        },
+        {
+         "id": "D",
+         "text": "Stereoisomers",
+         "misconception": "They have different structural formulae."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S044-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.1.3"
+       ],
+       "marks": 1,
+       "prompt": "What does Z mean in E/Z isomerism?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The two hydrogen atoms are on opposite sides",
+         "misconception": "Use CIP priorities, not hydrogen."
+        },
+        {
+         "id": "B",
+         "text": "The two higher-priority groups are on opposite sides",
+         "misconception": "That is E."
+        },
+        {
+         "id": "C",
+         "text": "The two higher-priority groups are on the same side of the C=C"
+        },
+        {
+         "id": "D",
+         "text": "The molecule is chiral",
+         "misconception": "Not related."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S044-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.7"
+       ],
+       "marks": 1,
+       "prompt": "What is the effect of a racemic mixture on plane-polarised light?",
+       "options": [
+        {
+         "id": "A",
+         "text": "It rotates it to the right",
+         "misconception": "Only one enantiomer would."
+        },
+        {
+         "id": "B",
+         "text": "It absorbs it",
+         "misconception": "Not the effect."
+        },
+        {
+         "id": "C",
+         "text": "No overall rotation, because the effects of the two enantiomers cancel"
+        },
+        {
+         "id": "D",
+         "text": "It rotates it twice as much",
+         "misconception": "They cancel."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S044-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.1.1"
+       ],
+       "marks": 1,
+       "prompt": "What is the IUPAC name of CH~2~=C(CH~3~)CH~2~CH~3~?",
+       "options": [
+        {
+         "id": "A",
+         "text": "2-methylbut-1-ene"
+        },
+        {
+         "id": "B",
+         "text": "3-methylbut-1-ene",
+         "misconception": "The methyl is on carbon 2."
+        },
+        {
+         "id": "C",
+         "text": "2-ethylprop-1-ene",
+         "misconception": "Choose the longest chain containing C=C."
+        },
+        {
+         "id": "D",
+         "text": "2-methylbut-2-ene",
+         "misconception": "The C=C starts at carbon 1."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S044-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S044-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.1.3"
+       ],
+       "marks": 3,
+       "prompt": "Explain why but-2-ene has E and Z isomers but but-1-ene does not.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "There is restricted rotation about the C=C double bond",
+          "marks": 1
+         },
+         {
+          "text": "In but-2-ene each carbon of the C=C has two different groups (H and CH~3~)",
+          "marks": 1
+         },
+         {
+          "text": "In but-1-ene one carbon of the C=C has two identical groups (two H atoms)",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "id": "S045",
+   "title": "Mixed practice: Paper 1 style",
+   "intro": "End of the coverage cycle. Questions in no particular order, like the real paper: decide which topic each one tests.",
+   "specCodes": [
+    "3.1.2",
+    "3.2.3",
+    "3.1.1",
+    "3.1.8",
+    "3.2.2",
+    "3.1.3"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "moles",
+    "thermo"
+   ],
+   "blocks": [
+    {
+     "blockId": "S045-main",
+     "kind": "main",
+     "title": "Mixed Paper 1",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S045-01",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.2.3"
+       ],
+       "marks": 3,
+       "prompt": "2.00 g of calcium carbonate (M~r~ 100.1) is heated until it fully decomposes.\n\nCaCO~3~ → CaO + CO~2~\n\nCalculate the volume of CO~2~ formed at 298 K and 100 kPa, in cm^3^. R = 8.31 J K^−1^ mol^−1^",
+       "answer": 495,
+       "unit": "cm³",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "moles CO~2~ = 2.00 ÷ 100.1 = 0.0200 mol",
+         "marks": 1
+        },
+        {
+         "step": "V = nRT/p = 0.0200 × 8.31 × 298 ÷ 100 000 = 4.95 × 10^−4^ m^3^",
+         "marks": 1
+        },
+        {
+         "step": "= 495 cm^3^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "acceptUnits": [
+        {
+         "unit": "m³",
+         "factor": 1000000.0
+        },
+        {
+         "unit": "dm³",
+         "factor": 1000
+        }
+       ],
+       "mathsStrand": "moles"
+      },
+      {
+       "taskId": "S045-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.3.1"
+       ],
+       "marks": 1,
+       "prompt": "Why does the reducing ability of halide ions increase down Group 7?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Electronegativity increases down the group",
+         "misconception": "It decreases."
+        },
+        {
+         "id": "B",
+         "text": "The ions get larger, so the outer electrons are further from the nucleus and more easily lost"
+        },
+        {
+         "id": "C",
+         "text": "The nuclear charge decreases",
+         "misconception": "It increases."
+        },
+        {
+         "id": "D",
+         "text": "The ions get smaller",
+         "misconception": "They get larger."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S045-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.1.3"
+       ],
+       "marks": 1,
+       "prompt": "Which element shows a large jump between its third and fourth ionisation energies?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Aluminium"
+        },
+        {
+         "id": "B",
+         "text": "Silicon",
+         "misconception": "The jump is after the 4th."
+        },
+        {
+         "id": "C",
+         "text": "Sodium",
+         "misconception": "The jump is after the 1st."
+        },
+        {
+         "id": "D",
+         "text": "Magnesium",
+         "misconception": "The jump is after the 2nd."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S045-04",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.8.2"
+       ],
+       "marks": 2,
+       "prompt": "C(s) + H~2~O(g) → CO(g) + H~2~(g)   ΔH = +131 kJ mol^−1^, ΔS = +134 J K^−1^ mol^−1^\n\nCalculate ΔG at 1000 K.",
+       "answer": -3.0,
+       "unit": "kJ mol⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 2
+       },
+       "method": [
+        {
+         "step": "ΔG = 131 − 1000 × 0.134",
+         "marks": 1
+        },
+        {
+         "step": "= −3.0 kJ mol^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "thermo"
+      },
+      {
+       "taskId": "S045-05",
+       "type": "mcq",
+       "specCodes": [
+        "3.2.2"
+       ],
+       "marks": 1,
+       "prompt": "Which equation shows calcium reacting with water?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Ca + 2H~2~O → CaO~2~ + 2H~2~",
+         "misconception": "Not a real product."
+        },
+        {
+         "id": "B",
+         "text": "Ca + 2H~2~O → Ca(OH)~2~ + H~2~"
+        },
+        {
+         "id": "C",
+         "text": "2Ca + 2H~2~O → 2CaOH + H~2~",
+         "misconception": "Calcium forms Ca^2+^."
+        },
+        {
+         "id": "D",
+         "text": "Ca + H~2~O → CaO + H~2~",
+         "misconception": "That is with steam, like magnesium."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S045-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.3.4"
+       ],
+       "marks": 1,
+       "prompt": "Which substance conducts electricity when molten but not when solid?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Sulfur",
+         "misconception": "Sulfur does not conduct."
+        },
+        {
+         "id": "B",
+         "text": "Copper",
+         "misconception": "Copper conducts as a solid."
+        },
+        {
+         "id": "C",
+         "text": "Graphite",
+         "misconception": "Graphite conducts as a solid."
+        },
+        {
+         "id": "D",
+         "text": "Sodium chloride"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S045-exam",
+     "kind": "exam",
+     "title": "Explain it",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S045-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.2.3.1",
+        "3.1.3.7"
+       ],
+       "marks": 3,
+       "prompt": "Explain the trend in the boiling points of the halogens from fluorine to iodine.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Boiling point increases down the group",
+          "marks": 1
+         },
+         {
+          "text": "The molecules get larger with more electrons, so van der Waals forces between molecules get stronger",
+          "marks": 1
+         },
+         {
+          "text": "More energy is needed to overcome these forces",
+          "marks": 1
+         }
+        ],
+        "doNotAccept": [
+         "covalent bonds break",
+         "stronger bonds"
+        ]
+       },
+       "print": {
+        "answerLines": 7
+       },
+       "stretch": "explain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "id": "S046",
+   "title": "Mixed practice: Paper 2 style",
+   "intro": "Organic chemistry with kinetics, as on Paper 2. Next week starts the Easter break; acids and bases and inorganic join after it.",
+   "specCodes": [
+    "3.1.9",
+    "3.3.5",
+    "3.3.3",
+    "3.3.4",
+    "3.3.9"
+   ],
+   "practicalIds": [],
+   "mathsStrands": [
+    "rate-eq"
+   ],
+   "blocks": [
+    {
+     "blockId": "S046-main",
+     "kind": "main",
+     "title": "Mixed Paper 2",
+     "minutes": 20,
+     "tasks": [
+      {
+       "taskId": "S046-01",
+       "type": "mcq",
+       "specCodes": [
+        "3.1.9.2"
+       ],
+       "marks": 1,
+       "prompt": "What is the rate-determining step in a mechanism?",
+       "options": [
+        {
+         "id": "A",
+         "text": "The fastest step",
+         "misconception": "The slowest step limits the rate."
+        },
+        {
+         "id": "B",
+         "text": "The slowest step"
+        },
+        {
+         "id": "C",
+         "text": "The step with the most reactants",
+         "misconception": "Not the definition."
+        },
+        {
+         "id": "D",
+         "text": "The first step",
+         "misconception": "It is not always first."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      },
+      {
+       "taskId": "S046-02",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.5.2"
+       ],
+       "marks": 1,
+       "prompt": "What is formed when butan-2-ol is heated under reflux with acidified potassium dichromate(VI)?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Butanoic acid",
+         "misconception": "Secondary alcohols give ketones."
+        },
+        {
+         "id": "B",
+         "text": "Butanal",
+         "misconception": "Butanal comes from butan-1-ol."
+        },
+        {
+         "id": "C",
+         "text": "But-2-ene",
+         "misconception": "That is dehydration."
+        },
+        {
+         "id": "D",
+         "text": "Butanone"
+        }
+       ],
+       "answer": [
+        "D"
+       ]
+      },
+      {
+       "taskId": "S046-03",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.3.3"
+       ],
+       "marks": 1,
+       "prompt": "Why are HFCs used to replace CFCs?",
+       "options": [
+        {
+         "id": "A",
+         "text": "HFCs have no C–Cl bonds, so they do not release chlorine radicals that destroy ozone"
+        },
+        {
+         "id": "B",
+         "text": "HFCs contain more chlorine",
+         "misconception": "They contain none."
+        },
+        {
+         "id": "C",
+         "text": "HFCs are more reactive",
+         "misconception": "Not the reason."
+        },
+        {
+         "id": "D",
+         "text": "HFCs are not greenhouse gases",
+         "misconception": "They are greenhouse gases."
+        }
+       ],
+       "answer": [
+        "A"
+       ]
+      },
+      {
+       "taskId": "S046-04",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.4.3"
+       ],
+       "marks": 1,
+       "prompt": "Why are poly(alkenes) unreactive?",
+       "options": [
+        {
+         "id": "A",
+         "text": "They have C=C bonds",
+         "misconception": "Polymerisation uses up the C=C."
+        },
+        {
+         "id": "B",
+         "text": "They contain oxygen",
+         "misconception": "They do not."
+        },
+        {
+         "id": "C",
+         "text": "They are saturated, with strong non-polar C–C and C–H bonds"
+        },
+        {
+         "id": "D",
+         "text": "They are ionic",
+         "misconception": "They are covalent."
+        }
+       ],
+       "answer": [
+        "C"
+       ]
+      },
+      {
+       "taskId": "S046-05",
+       "type": "numeric",
+       "specCodes": [
+        "3.1.9.1"
+       ],
+       "marks": 1,
+       "prompt": "rate = k[A], with k = 3.0 × 10^−3^ s^−1^. Calculate the rate when [A] = 0.050 mol dm^−3^.",
+       "answer": 0.00015,
+       "unit": "mol dm⁻³ s⁻¹",
+       "tolerance": {
+        "mode": "percent",
+        "value": 1
+       },
+       "method": [
+        {
+         "step": "3.0 × 10^−3^ × 0.050 = 1.5 × 10^−4^ mol dm^−3^ s^−1^",
+         "marks": 1
+        }
+       ],
+       "print": {
+        "answerLines": 3,
+        "workingBox": true
+       },
+       "mathsStrand": "rate-eq"
+      },
+      {
+       "taskId": "S046-06",
+       "type": "mcq",
+       "specCodes": [
+        "3.3.9.1"
+       ],
+       "marks": 1,
+       "prompt": "Which catalyst is used when a carboxylic acid reacts with an alcohol to make an ester?",
+       "options": [
+        {
+         "id": "A",
+         "text": "Nickel",
+         "misconception": "That is for hydrogenation."
+        },
+        {
+         "id": "B",
+         "text": "Concentrated sulfuric acid"
+        },
+        {
+         "id": "C",
+         "text": "Yeast",
+         "misconception": "That is for fermentation."
+        },
+        {
+         "id": "D",
+         "text": "Aluminium chloride",
+         "misconception": "That is for Friedel–Crafts."
+        }
+       ],
+       "answer": [
+        "B"
+       ]
+      }
+     ]
+    },
+    {
+     "blockId": "S046-exam",
+     "kind": "exam",
+     "title": "Evaluate",
+     "minutes": 10,
+     "tasks": [
+      {
+       "taskId": "S046-07",
+       "type": "selfAssessed",
+       "specCodes": [
+        "3.3.5.1",
+        "3.3.4.2"
+       ],
+       "marks": 5,
+       "prompt": "Ethanol can be made by fermentation of glucose or by hydration of ethene.\n\nCompare the two methods.",
+       "markScheme": {
+        "style": "points",
+        "points": [
+         {
+          "text": "Fermentation uses a renewable raw material (sugar from plants)",
+          "marks": 1
+         },
+         {
+          "text": "Fermentation is slow, a batch process, and gives impure ethanol that must be distilled",
+          "marks": 1
+         },
+         {
+          "text": "Hydration is fast, continuous and gives purer ethanol",
+          "marks": 1
+         },
+         {
+          "text": "Hydration has a 100% atom economy",
+          "marks": 1
+         },
+         {
+          "text": "But hydration uses ethene from crude oil, which is finite, and needs high temperature and pressure (energy)",
+          "marks": 1
+         }
+        ]
+       },
+       "print": {
+        "answerLines": 11
+       },
+       "stretch": "evaluate"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
